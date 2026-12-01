@@ -1,0 +1,1454 @@
+{
+	"ui": {
+		"home_aria": "Page d’accueil de SampleSize_1",
+		"sub": "Apprends à reconnaître chaque race",
+		"groups_aria": "Groupes",
+		"groups_title": "Groupes",
+		"tool_name": "Dog Breeds",
+		"settings": "Réglages",
+		"how": "Comment ça marche",
+		"clean_exit": "Quitter la vue épurée",
+		"stat_acc": "Précision",
+		"stat_streak": "Série",
+		"stat_time": "Temps",
+		"done": "Terminé",
+		"mode": "Mode",
+		"set": "Races",
+		"answer": "Répondre en",
+		"answer_choose": "Choisissant",
+		"answer_type": "Tapant",
+		"restart": "Recommencer",
+		"clean_view": "Vue épurée",
+		"credit": "Photos : Wikimedia Commons et Flickr, chacune vérifiée à l’œil et créditée à son photographe sur la photo (licences libres uniquement), affichées directement depuis leur source ; photos Flickr trouvées via Openverse. Races : la nomenclature de la FCI, la liste des races de l’AKC et son classement 2025, et l’UKC. Noms, groupes et notes écrits pour cet outil. Fait par @samplesize_1.",
+		"intro_title": "Apprends chaque race de chien",
+		"intro_1": "<b>387 races</b> : toutes celles que reconnaît la FCI, toutes celles de l’AKC et quelques races courantes que seul l’United Kennel Club enregistre. Commence par <b>Populaires</b> (60), puis les 206 de l’<b>AKC</b>, puis <b>Toutes les races</b>.",
+		"intro_2": "Choisir est plus facile que taper : change <b>Répondre en</b> dans les Réglages quand tu es prêt. Les <b>Croisements</b> (Labradoodle, Cavapoo…) ne sont pas des races : là, tu nommes les deux parents.",
+		"intro_3": "Les photos viennent de Wikimedia Commons et de Flickr, chacune vérifiée à l’œil, et se chargent pendant que tu joues. Ta progression reste dans ce navigateur. Les noms des races sont en français ; les notes, en anglais.",
+		"start": "Commencer",
+		"key_space": "Espace",
+		"set.popular": "Populaires",
+		"set.akc": "AKC",
+		"set.every": "Toutes les races",
+		"set.crosses": "Croisements",
+		"set_hint.popular": "Les {n} races que tu croiseras le plus : le top 50 de l’AKC en 2025 et dix autres répandues dans le monde.",
+		"set_hint.akc": "Les {n} races que reconnaît l’American Kennel Club (son Colley, en deux variétés de poil, compte pour deux).",
+		"set_hint.every": "Les {n} : toutes les races de la FCI, toutes celles de l’AKC et sept races courantes de l’UKC comme le pitbull.",
+		"set_hint.crosses": "{n} croisements « designer ». Ce ne sont pas des races et ils varient trop pour être reconnus sur une photo : tu nommes leurs deux races parentes.",
+		"set_title.popular": "Les {n} races populaires",
+		"set_title.akc": "Les {n} races de l’AKC",
+		"set_title.every": "Les {n} races",
+		"group_title": "{group} : {n}",
+		"crosses_title": "{n} croisements « designer »",
+		"group.herding": "Chiens de berger et de bouvier",
+		"group.pinscher": "Pinschers et schnauzers",
+		"group.mastiff": "Molosses et chiens de montagne",
+		"group.terrier": "Terriers",
+		"group.spitz": "Spitz et types primitifs",
+		"group.scent": "Chiens courants",
+		"group.pointer": "Chiens d’arrêt et setters",
+		"group.retriever": "Rapporteurs et épagneuls",
+		"group.companion": "Chiens d’agrément",
+		"group.sighthound": "Lévriers",
+		"kind.herding": "chien de berger",
+		"kind.pinscher": "pinscher ou schnauzer",
+		"kind.mastiff": "molosse ou chien de montagne",
+		"kind.terrier": "terrier",
+		"kind.spitz": "spitz ou chien de type primitif",
+		"kind.scent": "chien courant",
+		"kind.pointer": "chien d’arrêt ou setter",
+		"kind.retriever": "rapporteur, épagneul ou chien d’eau",
+		"kind.companion": "chien d’agrément",
+		"kind.sighthound": "lévrier",
+		"size.T": "Toy",
+		"size.S": "Petit",
+		"size.M": "Moyen",
+		"size.L": "Grand",
+		"size.G": "Géant",
+		"all_groups": "Tous les groupes",
+		"all_crosses": "Tous les croisements",
+		"rail_path": "Les groupes suivent ceux de la FCI : les chiens sélectionnés pour le même travail se ressemblent souvent.",
+		"rail_crosses": "Premiers croisements de deux races, nommés d’après leurs parents.",
+		"mode_hint.study": "Parcours les races. Touche-en une pour ses photos, ce qu’il faut repérer et ses sosies.",
+		"mode_hint.practice": "Nomme la race sur chaque photo. Celles que tu n’as pas apprises reviennent le plus, et les erreurs reviennent.",
+		"mode_hint.test": "Les {n} une fois chacune, chronométré, sans aide. Ton meilleur score est gardé.",
+		"mode_hint_crosses.study": "Parcours les croisements. Touche-en un pour voir ses deux races parentes.",
+		"mode_hint_crosses.practice": "Nomme les deux races parentes de chaque croisement. Les erreurs reviennent.",
+		"mode_hint_crosses.test": "Les {n} croisements une fois chacun, chronométré. Ton meilleur score est gardé.",
+		"answer_hint.choose": "Choisis parmi quatre. Les mauvaises réponses sont ses sosies quand elle en a.",
+		"answer_hint.type": "Tape le nom. Les autres noms comptent (les noms anglais aussi), tout comme une petite faute dans un long nom.",
+		"answer_hint_crosses": "Les croisements se choisissent toujours : quatre paires de parents.",
+		"keys_study": "<kbd>←</kbd> <kbd>→</kbd> race précédente et suivante · <kbd>Espace</kbd> photo suivante · <kbd>B</kbd> retour à toutes · <kbd>P</kbd> s’entraîner",
+		"keys_choose": "<kbd>1</kbd>–<kbd>4</kbd> choisir · <kbd>Espace</kbd> suivant",
+		"keys_type": "<kbd>Entrée</kbd> vérifier · <kbd>Espace</kbd> suivant",
+		"best_test": "Meilleur test ici : <b>{score}/{total}</b> en {time}",
+		"no_test": "Pas encore de test ici.",
+		"which_breed": "Quelle est cette race ?",
+		"pick_meta": "Choisis son nom",
+		"type_meta": "Tape son nom",
+		"type_ph": "Nom de la race",
+		"type_aria": "Le nom de la race",
+		"check": "Vérifier",
+		"hint": "Indice",
+		"hint_1": "{kind} · taille : {size} · origine : {country}",
+		"show_answer": "Voir la réponse",
+		"skip": "Passer",
+		"which_one": "Quel {word} ?",
+		"be_specific": "Plusieurs races portent ce nom : précise laquelle",
+		"could_be": "Ça pourrait être : {names}.",
+		"cross_ask": "Quelles deux races donnent un {name} ?",
+		"cross_meta": "Choisis ses parents",
+		"cross_short": "Croisement « designer »",
+		"cross_note": "Un {name} est un premier croisement de deux races, pas une race : les chiots varient, même dans une portée.",
+		"again": "encore",
+		"n_of": "{i} sur {n}",
+		"correct": "Correct",
+		"correct_spelled": "Correct : ça s’écrit {name}",
+		"correct_hinted": "Correct, avec un indice",
+		"not_quite": "Pas tout à fait",
+		"the_answer": "La réponse",
+		"you_said": "Tu as dit {name}",
+		"you_said_short": "tu as dit {name}",
+		"not_a_breed": "« {text} » n’est pas une race que nous connaissons",
+		"that_was": "{name} : {note}",
+		"to_come_back": {
+			"one": "{n} à revoir",
+			"other": "{n} à revoir"
+		},
+		"also_called": "Aussi appelé {names}",
+		"next": "Suivant",
+		"test_was": "C’était celle-ci",
+		"result": "résultat",
+		"perfect": "Parfait !",
+		"score_line": "{score} sur {total} justes",
+		"in_time": "en {time}",
+		"new_best": "nouveau record",
+		"skipped_n": {
+			"one": "{n} photo ne s’est pas chargée",
+			"other": "{n} photos ne se sont pas chargées"
+		},
+		"missed_below": "Celles que tu as ratées sont ci-dessous. Touche-en une pour l’étudier.",
+		"nothing_missed": "Aucune erreur.",
+		"score": "Score",
+		"time": "Temps",
+		"skipped": "passée",
+		"study_it": "Étudier cette race",
+		"try_again": "Réessayer",
+		"study_tip": "Touche une race pour la voir de près. Celles cochées sont apprises : deux bonnes réponses de suite à l’entraînement, ou une bonne réponse dans un test.",
+		"crosses_tip": "Touche un croisement pour voir ses parents.",
+		"learned_n": "{n} sur {total} apprises",
+		"look_for": "Ce qu’il faut repérer",
+		"mixed_up_with": "Facile à confondre avec",
+		"wikipedia": "En savoir plus sur Wikipédia (en anglais)",
+		"all_breeds": "Toutes les races",
+		"prev_breed": "Précédente",
+		"next_breed": "Suivante",
+		"practise_these": "S’entraîner sur celles-ci",
+		"fci_no": "FCI {n}",
+		"akc_rank": "AKC n° {n} en 2025",
+		"akc_new": "AKC, nouvelle en 2026",
+		"ukc": "UKC",
+		"nothing_here": "Aucune race ici",
+		"nothing_here_meta": "Cette sélection n’a pas de race dans ce groupe. Choisis un autre groupe ou une autre sélection.",
+		"photo_loading": "Chargement de la photo",
+		"photo_alt": "Un {name}",
+		"photo_alt_quiz": "Un chien à nommer",
+		"photo_prev": "Photo précédente",
+		"photo_next": "Photo suivante",
+		"photo_credit": "Photo : {who}{licence} · {src}",
+		"photo_credit_src": "Photo{licence} · {src}",
+		"commons": "Wikimedia Commons",
+		"flickr": "Flickr",
+		"no_photo": "Aucune photo n’a pu se charger",
+		"no_photo_title": "Pas de photo"
+	},
+	"breeds": {
+		"groenendael": [
+			"Berger belge groenendael",
+			"Groenendael"
+		],
+		"tervuren": [
+			"Berger belge tervueren",
+			"Tervueren"
+		],
+		"malinois": [
+			"Berger belge malinois",
+			"Malinois"
+		],
+		"laekenois": [
+			"Berger belge laekenois",
+			"Laekenois"
+		],
+		"old-english-sheepdog": [
+			"Bobtail",
+			"Old English Sheepdog"
+		],
+		"cardigan-corgi": [
+			"Welsh corgi cardigan"
+		],
+		"pembroke-corgi": [
+			"Welsh corgi pembroke"
+		],
+		"beauceron": [
+			"Berger de Beauce",
+			"Beauceron"
+		],
+		"catalan-sheepdog": [
+			"Berger catalan"
+		],
+		"shetland-sheepdog": [
+			"Berger des Shetland",
+			"Sheltie"
+		],
+		"portuguese-sheepdog": [
+			"Berger portugais"
+		],
+		"briard": [
+			"Berger de Brie",
+			"Briard"
+		],
+		"pyrenean-shepherd": [
+			"Berger des Pyrénées"
+		],
+		"slovak-cuvac": [
+			"Tchouvatch slovaque"
+		],
+		"rough-collie": [
+			"Colley à poil long",
+			"Colley"
+		],
+		"german-shepherd": [
+			"Berger allemand"
+		],
+		"berger-picard": [
+			"Berger de Picardie"
+		],
+		"bergamasco": [
+			"Berger bergamasque"
+		],
+		"maremma": [
+			"Berger de la Maremme et des Abruzzes"
+		],
+		"dutch-shepherd": [
+			"Berger hollandais"
+		],
+		"polish-lowland-sheepdog": [
+			"Berger polonais de plaine"
+		],
+		"tatra-shepherd": [
+			"Berger polonais de Podhale"
+		],
+		"croatian-sheepdog": [
+			"Berger croate"
+		],
+		"australian-cattle-dog": [
+			"Bouvier australien"
+		],
+		"australian-kelpie": [
+			"Kelpie australien"
+		],
+		"smooth-collie": [
+			"Colley à poil court"
+		],
+		"bearded-collie": [
+			"Colley barbu",
+			"Bearded collie"
+		],
+		"saarloos-wolfdog": [
+			"Chien-loup de Saarloos"
+		],
+		"majorca-shepherd": [
+			"Berger de Majorque"
+		],
+		"south-russian-shepherd": [
+			"Berger de Russie méridionale"
+		],
+		"czechoslovakian-wolfdog": [
+			"Chien-loup tchécoslovaque"
+		],
+		"australian-shepherd": [
+			"Berger australien"
+		],
+		"white-swiss-shepherd": [
+			"Berger blanc suisse"
+		],
+		"mioritic-shepherd": [
+			"Berger roumain de Mioritza"
+		],
+		"carpathian-shepherd": [
+			"Berger roumain des Carpates"
+		],
+		"bohemian-shepherd": [
+			"Berger de Bohême"
+		],
+		"mini-american-shepherd": [
+			"Berger américain miniature"
+		],
+		"austrian-pinscher": [
+			"Pinscher autrichien"
+		],
+		"giant-schnauzer": [
+			"Schnauzer géant"
+		],
+		"standard-schnauzer": [
+			"Schnauzer moyen"
+		],
+		"miniature-schnauzer": [
+			"Schnauzer nain"
+		],
+		"german-pinscher": [
+			"Pinscher allemand"
+		],
+		"miniature-pinscher": [
+			"Pinscher nain"
+		],
+		"dutch-smoushond": [
+			"Smous des Pays-Bas"
+		],
+		"black-russian-terrier": [
+			"Terrier noir russe"
+		],
+		"bernese": [
+			"Bouvier bernois"
+		],
+		"appenzeller": [
+			"Bouvier de l’Appenzell"
+		],
+		"entlebucher": [
+			"Bouvier de l’Entlebuch"
+		],
+		"newfoundland": [
+			"Terre-neuve"
+		],
+		"greater-swiss": [
+			"Grand bouvier suisse"
+		],
+		"st-bernard": [
+			"Saint-bernard",
+			"Chien du Saint-Bernard"
+		],
+		"spanish-mastiff": [
+			"Mâtin espagnol"
+		],
+		"pyrenean-mastiff": [
+			"Mâtin des Pyrénées"
+		],
+		"dogue-de-bordeaux": [
+			"Dogue de Bordeaux"
+		],
+		"pyrenean-mountain-dog": [
+			"Montagne des Pyrénées",
+			"Patou"
+		],
+		"bulldog": [
+			"Bouledogue anglais",
+			"Bulldog"
+		],
+		"castro-laboreiro": [
+			"Chien de Castro Laboreiro"
+		],
+		"estrela-mountain-dog": [
+			"Chien de la Serra da Estrela"
+		],
+		"neapolitan-mastiff": [
+			"Mâtin napolitain"
+		],
+		"tibetan-mastiff": [
+			"Dogue du Tibet"
+		],
+		"great-dane": [
+			"Dogue allemand"
+		],
+		"ca-de-bou": [
+			"Dogue de Majorque"
+		],
+		"karst-shepherd": [
+			"Berger du Karst"
+		],
+		"dogo-argentino": [
+			"Dogue argentin"
+		],
+		"caucasian-shepherd": [
+			"Berger du Caucase"
+		],
+		"kangal": [
+			"Berger d’Anatolie kangal",
+			"Kangal"
+		],
+		"central-asian-shepherd": [
+			"Berger d’Asie centrale"
+		],
+		"cane-corso": [
+			"Cane corso",
+			"Chien de cour italien"
+		],
+		"presa-canario": [
+			"Dogue des Canaries"
+		],
+		"danish-swedish-farmdog": [
+			"Chien de ferme dano-suédois"
+		],
+		"bucovina-shepherd": [
+			"Berger roumain de Bucovine"
+		],
+		"smooth-fox-terrier": [
+			"Fox-terrier à poil lisse"
+		],
+		"wire-fox-terrier": [
+			"Fox-terrier à poil dur"
+		],
+		"german-hunting-terrier": [
+			"Terrier de chasse allemand",
+			"Jagdterrier"
+		],
+		"cesky-terrier": [
+			"Terrier tchèque"
+		],
+		"japanese-terrier": [
+			"Terrier japonais"
+		],
+		"brazilian-terrier": [
+			"Terrier brésilien"
+		],
+		"australian-terrier": [
+			"Terrier australien"
+		],
+		"miniature-bull-terrier": [
+			"Bull-terrier miniature"
+		],
+		"dachshund": [
+			"Teckel"
+		],
+		"swedish-vallhund": [
+			"Spitz des Visigoths",
+			"Vallhund suédois"
+		],
+		"karelian-bear-dog": [
+			"Chien d’ours de Carélie"
+		],
+		"finnish-spitz": [
+			"Spitz finlandais"
+		],
+		"ibizan-hound": [
+			"Podenco d’Ibiza",
+			"Chien de garenne des Baléares"
+		],
+		"portuguese-podengo": [
+			"Podengo portugais"
+		],
+		"keeshond": [
+			"Spitz loup",
+			"Keeshond"
+		],
+		"pomeranian": [
+			"Spitz nain",
+			"Poméranien"
+		],
+		"german-spitz": [
+			"Spitz allemand"
+		],
+		"swedish-lapphund": [
+			"Chien suédois de Laponie"
+		],
+		"finnish-lapphund": [
+			"Chien finnois de Laponie"
+		],
+		"volpino": [
+			"Volpino italien"
+		],
+		"chow-chow": [
+			"Chow-chow"
+		],
+		"canadian-eskimo-dog": [
+			"Chien esquimau canadien"
+		],
+		"samoyed": [
+			"Samoyède"
+		],
+		"norwegian-buhund": [
+			"Buhund norvégien"
+		],
+		"norwegian-elkhound": [
+			"Chien d’élan norvégien gris"
+		],
+		"pharaoh-hound": [
+			"Chien du pharaon"
+		],
+		"alaskan-malamute": [
+			"Malamute de l’Alaska"
+		],
+		"japanese-spitz": [
+			"Spitz japonais"
+		],
+		"lundehund": [
+			"Chien norvégien de macareux"
+		],
+		"black-norwegian-elkhound": [
+			"Chien d’élan norvégien noir"
+		],
+		"siberian-husky": [
+			"Husky sibérien"
+		],
+		"canaan-dog": [
+			"Chien de Canaan"
+		],
+		"greenland-dog": [
+			"Chien du Groenland"
+		],
+		"icelandic-sheepdog": [
+			"Chien de berger islandais"
+		],
+		"russo-european-laika": [
+			"Laïka russo-européen"
+		],
+		"east-siberian-laika": [
+			"Laïka de Sibérie orientale"
+		],
+		"west-siberian-laika": [
+			"Laïka de Sibérie occidentale"
+		],
+		"peruvian-hairless": [
+			"Chien nu du Pérou"
+		],
+		"podenco-canario": [
+			"Podenco des Canaries"
+		],
+		"jindo": [
+			"Jindo coréen"
+		],
+		"thai-ridgeback": [
+			"Chien thaïlandais à crête dorsale"
+		],
+		"american-akita": [
+			"Akita américain"
+		],
+		"taiwan-dog": [
+			"Chien de Taïwan"
+		],
+		"yakutian-laika": [
+			"Laïka de Iakoutie"
+		],
+		"american-eskimo": [
+			"Chien esquimau américain"
+		],
+		"artois-hound": [
+			"Chien d’Artois"
+		],
+		"finnish-hound": [
+			"Chien courant finlandais"
+		],
+		"polish-hound": [
+			"Chien courant polonais"
+		],
+		"swiss-hound": [
+			"Chien courant suisse"
+		],
+		"small-swiss-hound": [
+			"Petit chien courant suisse"
+		],
+		"styrian-hound": [
+			"Chien courant de Styrie à poil dur"
+		],
+		"brandlbracke": [
+			"Chien courant autrichien noir et feu"
+		],
+		"tyrolean-hound": [
+			"Chien courant du Tyrol"
+		],
+		"bloodhound": [
+			"Chien de Saint-Hubert",
+			"Bloodhound"
+		],
+		"westphalian-dachsbracke": [
+			"Basset de Westphalie"
+		],
+		"rhodesian-ridgeback": [
+			"Chien de Rhodésie à crête dorsale",
+			"Rhodesian ridgeback"
+		],
+		"serbian-hound": [
+			"Chien courant serbe"
+		],
+		"istrian-shorthaired": [
+			"Chien courant d’Istrie à poil ras"
+		],
+		"istrian-coarsehaired": [
+			"Chien courant d’Istrie à poil dur"
+		],
+		"dalmatian": [
+			"Dalmatien"
+		],
+		"english-foxhound": [
+			"Foxhound anglais"
+		],
+		"basset-hound": [
+			"Basset hound"
+		],
+		"segugio-italiano": [
+			"Chien courant italien",
+			"Segugio italiano"
+		],
+		"dunker": [
+			"Chien courant norvégien",
+			"Dunker"
+		],
+		"sabueso-espanol": [
+			"Chien courant espagnol"
+		],
+		"hanover-hound": [
+			"Limier de Hanovre"
+		],
+		"hellenic-hound": [
+			"Chien courant grec"
+		],
+		"bavarian-mountain-hound": [
+			"Chien de rouge de Bavière"
+		],
+		"french-tricolour-hound": [
+			"Français tricolore"
+		],
+		"french-white-black-hound": [
+			"Français blanc et noir"
+		],
+		"serbian-tricolour-hound": [
+			"Chien courant serbe tricolore"
+		],
+		"transylvanian-hound": [
+			"Chien courant de Transylvanie"
+		],
+		"slovak-hound": [
+			"Chien courant slovaque"
+		],
+		"alpine-dachsbracke": [
+			"Basset des Alpes"
+		],
+		"german-hound": [
+			"Chien courant allemand"
+		],
+		"black-and-tan-coonhound": [
+			"Coonhound noir et feu"
+		],
+		"american-foxhound": [
+			"Foxhound américain"
+		],
+		"french-white-orange-hound": [
+			"Français blanc et orange"
+		],
+		"anglo-francais-tricolore": [
+			"Grand anglo-français tricolore"
+		],
+		"anglo-francais-blanc-noir": [
+			"Grand anglo-français blanc et noir"
+		],
+		"anglo-francais-blanc-orange": [
+			"Grand anglo-français blanc et orange"
+		],
+		"gonczy-polski": [
+			"Chien courant polonais de chasse",
+			"Gończy polski"
+		],
+		"estonian-hound": [
+			"Chien courant estonien"
+		],
+		"pointer": [
+			"Pointer anglais",
+			"Pointer"
+		],
+		"english-setter": [
+			"Setter anglais"
+		],
+		"gordon-setter": [
+			"Setter Gordon"
+		],
+		"vizsla": [
+			"Braque hongrois à poil court",
+			"Vizsla"
+		],
+		"burgos-pointer": [
+			"Braque de Burgos"
+		],
+		"brittany": [
+			"Épagneul breton"
+		],
+		"german-wirehaired-pointer": [
+			"Braque allemand à poil dur",
+			"Drahthaar"
+		],
+		"weimaraner": [
+			"Braque de Weimar"
+		],
+		"small-munsterlander": [
+			"Petit épagneul de Münster"
+		],
+		"blue-picardy-spaniel": [
+			"Épagneul bleu de Picardie"
+		],
+		"wirehaired-pointing-griffon": [
+			"Griffon d’arrêt à poil dur Korthals",
+			"Griffon Korthals"
+		],
+		"picardy-spaniel": [
+			"Épagneul picard"
+		],
+		"pont-audemer-spaniel": [
+			"Épagneul de Pont-Audemer"
+		],
+		"german-longhaired-pointer": [
+			"Chien d’arrêt allemand à poil long"
+		],
+		"large-munsterlander": [
+			"Grand épagneul de Münster"
+		],
+		"german-shorthaired-pointer": [
+			"Braque allemand à poil court",
+			"Kurzhaar"
+		],
+		"irish-setter": [
+			"Setter irlandais rouge",
+			"Setter irlandais"
+		],
+		"braque-francais": [
+			"Braque français"
+		],
+		"spinone": [
+			"Spinone italien"
+		],
+		"french-spaniel": [
+			"Épagneul français"
+		],
+		"ariege-pointer": [
+			"Braque de l’Ariège"
+		],
+		"braque-bourbonnais": [
+			"Braque du Bourbonnais"
+		],
+		"braque-auvergne": [
+			"Braque d’Auvergne"
+		],
+		"portuguese-pointer": [
+			"Braque portugais"
+		],
+		"bracco-italiano": [
+			"Braque italien"
+		],
+		"german-roughhaired-pointer": [
+			"Chien d’arrêt allemand à poil raide"
+		],
+		"wirehaired-vizsla": [
+			"Braque hongrois à poil dur"
+		],
+		"cesky-fousek": [
+			"Chien d’arrêt à poil dur de Bohême",
+			"Cesky fousek"
+		],
+		"old-danish-pointer": [
+			"Braque danois ancestral"
+		],
+		"slovak-roughhaired-pointer": [
+			"Chien d’arrêt slovaque à poil dur"
+		],
+		"irish-red-white-setter": [
+			"Setter irlandais rouge et blanc"
+		],
+		"english-cocker": [
+			"Cocker anglais"
+		],
+		"portuguese-water-dog": [
+			"Chien d’eau portugais"
+		],
+		"german-spaniel": [
+			"Chien d’oysel allemand",
+			"Wachtelhund"
+		],
+		"curly-coated-retriever": [
+			"Retriever à poil bouclé"
+		],
+		"golden-retriever": [
+			"Golden retriever"
+		],
+		"flat-coated-retriever": [
+			"Retriever à poil plat"
+		],
+		"labrador": [
+			"Labrador retriever",
+			"Labrador"
+		],
+		"irish-water-spaniel": [
+			"Épagneul d’eau irlandais"
+		],
+		"english-springer": [
+			"Springer anglais"
+		],
+		"welsh-springer": [
+			"Springer gallois"
+		],
+		"american-cocker": [
+			"Cocker américain"
+		],
+		"chesapeake": [
+			"Retriever de la baie de Chesapeake"
+		],
+		"lagotto": [
+			"Chien d’eau romagnol",
+			"Lagotto romagnolo"
+		],
+		"american-water-spaniel": [
+			"Épagneul d’eau américain"
+		],
+		"toller": [
+			"Retriever de la Nouvelle-Écosse"
+		],
+		"kooikerhondje": [
+			"Petit chien hollandais de chasse au gibier d’eau",
+			"Kooikerhondje"
+		],
+		"spanish-water-dog": [
+			"Chien d’eau espagnol"
+		],
+		"maltese": [
+			"Bichon maltais"
+		],
+		"papillon": [
+			"Épagneul nain continental papillon",
+			"Papillon"
+		],
+		"brussels-griffon": [
+			"Griffon bruxellois"
+		],
+		"griffon-belge": [
+			"Griffon belge"
+		],
+		"petit-brabancon": [
+			"Petit brabançon"
+		],
+		"french-bulldog": [
+			"Bouledogue français"
+		],
+		"king-charles-spaniel": [
+			"King Charles"
+		],
+		"cavalier": [
+			"Cavalier King Charles"
+		],
+		"poodle": [
+			"Caniche"
+		],
+		"bolognese": [
+			"Bichon bolonais"
+		],
+		"japanese-chin": [
+			"Épagneul japonais",
+			"Chin"
+		],
+		"pekingese": [
+			"Pékinois"
+		],
+		"tibetan-terrier": [
+			"Terrier du Tibet"
+		],
+		"bichon-frise": [
+			"Bichon à poil frisé",
+			"Bichon frisé"
+		],
+		"tibetan-spaniel": [
+			"Épagneul tibétain"
+		],
+		"lowchen": [
+			"Petit chien lion",
+			"Löwchen"
+		],
+		"havanese": [
+			"Bichon havanais",
+			"Havanais"
+		],
+		"pug": [
+			"Carlin"
+		],
+		"chinese-crested": [
+			"Chien chinois à crête"
+		],
+		"russian-toy": [
+			"Petit chien russe",
+			"Russkiy toy"
+		],
+		"prague-ratter": [
+			"Ratier de Prague"
+		],
+		"bolonka": [
+			"Bolonka russe"
+		],
+		"greyhound": [
+			"Greyhound",
+			"Lévrier anglais"
+		],
+		"irish-wolfhound": [
+			"Lévrier irlandais"
+		],
+		"whippet": [
+			"Whippet"
+		],
+		"deerhound": [
+			"Lévrier écossais",
+			"Deerhound"
+		],
+		"sloughi": [
+			"Sloughi",
+			"Lévrier arabe"
+		],
+		"borzoi": [
+			"Barzoï",
+			"Lévrier russe"
+		],
+		"italian-greyhound": [
+			"Petit lévrier italien"
+		],
+		"afghan-hound": [
+			"Lévrier afghan"
+		],
+		"magyar-agar": [
+			"Lévrier hongrois",
+			"Magyar agár"
+		],
+		"saluki": [
+			"Saluki",
+			"Lévrier persan"
+		],
+		"galgo": [
+			"Lévrier espagnol",
+			"Galgo"
+		],
+		"polish-greyhound": [
+			"Lévrier polonais"
+		],
+		"kazakh-tazy": [
+			"Tazy kazakh"
+		],
+		"anatolian-shepherd": [
+			"Berger d’Anatolie"
+		],
+		"american-bulldog": [
+			"Bouledogue américain"
+		]
+	},
+	"countries": {
+		"Belgium": "Belgique",
+		"Great Britain": "Grande-Bretagne",
+		"France": "France",
+		"Hungary": "Hongrie",
+		"Spain": "Espagne",
+		"Portugal": "Portugal",
+		"Slovakia": "Slovaquie",
+		"Germany": "Allemagne",
+		"Italy": "Italie",
+		"Netherlands": "Pays-Bas",
+		"Poland": "Pologne",
+		"Croatia": "Croatie",
+		"Australia": "Australie",
+		"Russia": "Russie",
+		"Czechoslovakia": "Tchécoslovaquie",
+		"United States": "États-Unis",
+		"Switzerland": "Suisse",
+		"Romania": "Roumanie",
+		"England": "Angleterre",
+		"Czechia": "Tchéquie",
+		"Austria": "Autriche",
+		"North Macedonia": "Macédoine du Nord",
+		"Serbia": "Serbie",
+		"Canada": "Canada",
+		"Brazil": "Brésil",
+		"Tibet (China)": "Tibet (Chine)",
+		"Morocco": "Maroc",
+		"Japan": "Japon",
+		"Slovenia": "Slovénie",
+		"Argentina": "Argentine",
+		"China": "Chine",
+		"Denmark": "Danemark",
+		"Turkey": "Turquie",
+		"Uruguay": "Uruguay",
+		"Bosnia and Herzegovina": "Bosnie-Herzégovine",
+		"Sweden": "Suède",
+		"Ireland": "Irlande",
+		"Central Africa": "Afrique centrale",
+		"Finland": "Finlande",
+		"Mexico": "Mexique",
+		"Norway": "Norvège",
+		"Malta": "Malte",
+		"Israel": "Israël",
+		"Greenland": "Groenland",
+		"Iceland": "Islande",
+		"Peru": "Pérou",
+		"South Korea": "Corée du Sud",
+		"Thailand": "Thaïlande",
+		"Taiwan": "Taïwan",
+		"Indonesia": "Indonésie",
+		"South Africa": "Afrique du Sud",
+		"Greece": "Grèce",
+		"Montenegro": "Monténégro",
+		"Estonia": "Estonie",
+		"Colombia": "Colombie",
+		"Mediterranean": "Méditerranée",
+		"Cuba": "Cuba",
+		"Madagascar": "Madagascar",
+		"Afghanistan": "Afghanistan",
+		"Middle East": "Moyen-Orient",
+		"Mali": "Mali",
+		"Kazakhstan": "Kazakhstan"
+	},
+	"notes": {
+		"groenendael": "Le berger belge noir à poil long : robe noire unie avec une grande collerette, oreilles dressées et une tête fine et élégante.",
+		"tervuren": "Le berger belge fauve à poil long : robe acajou charbonnée de noir, masque noir et collerette épaisse.",
+		"malinois": "Le berger belge fauve à poil court : sec, carré et haut sur pattes, avec un masque noir et des oreilles dressées. Plus léger qu’un berger allemand, le dos droit.",
+		"laekenois": "Le berger belge à poil dur : robe fauve ébouriffée et rêche et museau barbu sur le même corps sec.",
+		"old-english-sheepdog": "Grand chien hirsute gris et blanc, poils sur les yeux et corps en forme de poire, plus haut aux hanches qu’au garrot.",
+		"cardigan-corgi": "Corgi long et bas avec une longue queue de renard, de grandes oreilles arrondies et souvent une robe bleu merle ou bringée.",
+		"pembroke-corgi": "Petit berger rouge et blanc aux pattes courtes, aux oreilles dressées et pointues, le plus souvent sans queue. Le Cardigan a une longue queue.",
+		"beauceron": "Grand berger français noir et feu aux « chaussettes rouges » feu et aux doubles ergots aux pattes arrière.",
+		"komondor": "Un énorme gardien blanc couvert de la tête à la queue de longues cordelettes feutrées, comme une serpillière qui marche.",
+		"kuvasz": "Grand gardien hongrois tout blanc au poil ondulé, à la tête en coin aux yeux sombres.",
+		"puli": "Berger hongrois moyen à poil cordé, le plus souvent noir. Bien plus petit que le komondor blanc.",
+		"pumi": "Berger hongrois à poil bouclé, à tête longue et aux oreilles dressées dont la pointe retombe.",
+		"schipperke": "Petit chien belge noir à tête de renard, oreilles dressées et collerette épaisse qui fait paraître l’avant plus gros que l’arrière.",
+		"catalan-sheepdog": "Berger moyen hirsute de Catalogne, à la robe gris fauve mêlant plusieurs nuances et aux longs poils sur la face.",
+		"shetland-sheepdog": "Ressemble à un petit colley à poil long : double robe longue, crinière, oreilles à pointe tombante et fine tête en coin.",
+		"portuguese-sheepdog": "Berger moyen hirsute à la face barbue de singe, fauve, gris ou noir.",
+		"briard": "Grand berger français au poil long et légèrement ondulé, poils sur les yeux et doubles ergots à l’arrière.",
+		"pyrenean-shepherd": "Le plus petit berger français : sec et vif, au poil hirsute et à la face triangulaire (à poil long ou à face rase).",
+		"slovak-cuvac": "Gardien de montagne slovaque blanc, comme un kuvasz plus léger à la robe épaisse et ondulée.",
+		"rough-collie": "Grand colley à la robe longue et fluide, à la crinière fournie et à la tête en coin longue et lisse (Lassie). Plus grand qu’un sheltie.",
+		"german-shepherd": "Grand berger aux oreilles dressées et au dos incliné, le plus souvent noir et feu avec un manteau. Plus long et plus profond de corps qu’un malinois.",
+		"bouvier-des-ardennes": "Bouvier belge à poil dur, plus hirsute et plus petit que le bouvier des Flandres, souvent sans queue.",
+		"berger-picard": "Berger français élancé à la robe rêche fauve ou bringée, aux grandes oreilles dressées et à la queue en crochet.",
+		"bouvier-des-flandres": "Grand bouvier carré au poil rêche, à la barbe et à la moustache fournies et à la tête massive qui semble taillée.",
+		"bergamasco": "Grand berger italien dont la robe grise forme des plaques plates et feutrées (flocs) au lieu de cordelettes rondes.",
+		"maremma": "Grand gardien de troupeau italien blanc au poil rêche, à la tête d’ours et à la crinière autour du cou.",
+		"dutch-shepherd": "Bâti comme un malinois mais toujours bringé (or ou argent), à poil court, long ou dur.",
+		"mudi": "Berger hongrois au poil ondulé, à la face courte et aux oreilles dressées, souvent merle, noir ou marron.",
+		"polish-lowland-sheepdog": "Berger moyen, compact et hirsute, poils sur les yeux, un peu comme un petit colley barbu.",
+		"tatra-shepherd": "Grand gardien de montagne polonais blanc à la robe épaisse, aux yeux sombres et à la crinière.",
+		"bearded-collie": "Berger hirsute sec et long de corps, au poil long séparé par une raie sur le dos, barbu, à l’expression vive et éveillée.",
+		"croatian-sheepdog": "Berger moyen noir au poil ondulé à bouclé sur le corps et ras sur la face.",
+		"australian-cattle-dog": "Berger musclé et compact à la robe mouchetée bleue ou rouge, au masque sur un œil ou les deux et aux oreilles dressées.",
+		"australian-kelpie": "Berger australien sec, à l’allure de renard, aux oreilles dressées et au poil court noir, rouge ou feu.",
+		"smooth-collie": "Même construction et même tête que le colley à poil long, mais au poil court et dense.",
+		"border-collie": "Berger moyen et athlétique, le plus souvent noir et blanc, au regard fixe et ramassé et aux oreilles semi-dressées.",
+		"saarloos-wolfdog": "Chien grand et dégingandé, à l’allure de loup, aux yeux jaune clair et à la robe gris loup ou rougeâtre.",
+		"schapendoes": "Berger néerlandais moyen au poil long, sec et hirsute et à la longue queue frangée portée haut.",
+		"majorca-shepherd": "Grand berger espagnol sec et tout noir, à la tête longue et au poil court ou long.",
+		"south-russian-shepherd": "Énorme gardien russe sous une longue robe blanche et hirsute qui cache les yeux.",
+		"czechoslovakian-wolfdog": "Loup croisé avec berger allemand : gris loup au masque clair, aux yeux ambrés et aux courtes oreilles dressées.",
+		"australian-shepherd": "Berger moyen, souvent bleu ou rouge merle, aux marques cuivrées et blanches, à la robe fournie et à la queue courte ou écourtée.",
+		"white-swiss-shepherd": "Bâti comme un berger allemand mais blanc pur, le dos plus droit.",
+		"mioritic-shepherd": "Grand gardien roumain hirsute, blanc ou gris pâle, comme un bobtail géant sans la queue écourtée.",
+		"carpathian-shepherd": "Grand gardien de troupeau roumain couleur loup, à la robe épaisse et au corps gris fauve plus clair.",
+		"stumpy-tail-cattle-dog": "Comme un bouvier australien plus haut sur pattes, né avec une queue naturellement courte, moucheté bleu ou rouge.",
+		"lancashire-heeler": "Petit bouvier long de corps, noir et feu, aux oreilles dressées, comme un minuscule Manchester terrier sur des pattes de corgi.",
+		"bohemian-shepherd": "Berger tchèque moyen à la longue robe noir et feu, à la collerette et aux petites oreilles dressées.",
+		"mini-american-shepherd": "Un berger australien plus petit : les mêmes robes merle, marques cuivrées et queue courte, aux deux tiers de la taille environ.",
+		"austrian-pinscher": "Chien de ferme moyen et trapu, jaune ou rouge avec des marques blanches, à la tête large et aux oreilles en rose.",
+		"dobermann": "Lisse, carré et musclé, noir (ou marron) avec des marques rouille au-dessus des yeux, sur le museau et sur la poitrine.",
+		"giant-schnauzer": "Le plus grand des schnauzers : noir ou poivre et sel, avec la barbe et les sourcils sur un corps grand et puissant.",
+		"standard-schnauzer": "Le schnauzer d’origine, de taille moyenne : poil dur poivre et sel ou noir, sourcils broussailleux et barbe.",
+		"miniature-schnauzer": "Petit schnauzer barbu aux sourcils fournis et au poil dur, souvent poivre et sel, noir et argent ou blanc.",
+		"german-pinscher": "Chien moyen à poil lisse, noir et rouge ou rouge, comme un petit dobermann.",
+		"miniature-pinscher": "Chien minuscule à l’allure haut-perchée, à la robe lisse rouge ou noir et feu. Ce n’est pas un petit dobermann, même s’il en a l’air.",
+		"affenpinscher": "Chien minuscule noir à tête de singe : sourcils broussailleux, museau court et poil rêche.",
+		"dutch-smoushond": "Petit chien jaune au poil rêche et ébouriffé, barbe et moustache, comme un terrier couleur paille.",
+		"black-russian-terrier": "Énorme chien noir au poil grossier et ondulé, barbu, bâti comme un schnauzer géant.",
+		"sharplaninac": "Grand gardien de troupeau des Balkans à la robe épaisse gris fer, plus foncée sur le dos.",
+		"bernese": "Grand tricolore à poil long : noir avec du feu, une liste et un poitrail blancs. Le seul bouvier suisse à poil long.",
+		"appenzeller": "Tricolore suisse moyen à poil court, la queue enroulée serrée sur le dos.",
+		"entlebucher": "Le plus petit tricolore suisse, à poil court et compact, souvent avec une queue naturellement courte.",
+		"newfoundland": "Énorme et lourd chien d’eau, le plus souvent noir (aussi marron ou noir et blanc), à la tête large et au poil épais et huileux.",
+		"greater-swiss": "Le plus grand tricolore suisse, à poil court : comme un bouvier bernois au poil ras et plus musclé.",
+		"st-bernard": "Chien de montagne massif rouge et blanc, à grosse tête et masque sombre, à poil court ou long.",
+		"spanish-mastiff": "Énorme gardien de troupeau espagnol à la peau lâche et au fanon profond, le plus souvent fauve, bringé ou gris loup.",
+		"pyrenean-mastiff": "Mâtin géant blanc aux grandes taches nettes sur la tête et au poil plus long que le mâtin espagnol.",
+		"rafeiro-alentejo": "Grand mâtin portugais à tête d’ours, le plus souvent noir, gris loup ou fauve avec du blanc.",
+		"dogue-de-bordeaux": "Mâtin massif fauve-rouge à l’énorme tête ridée, au museau court et prognathe et sans masque noir.",
+		"pyrenean-mountain-dog": "Énorme et majestueux chien blanc à la robe épaisse, souvent avec des marques blaireau ou grises sur la tête, et doubles ergots à l’arrière.",
+		"boxer": "Carré, musclé, fauve ou bringé, au masque noir et au museau court et retroussé, prognathe.",
+		"leonberger": "Chien géant doré à rouge à la crinière de lion et au masque noir.",
+		"rottweiler": "Puissant chien noir aux marques rouille nettes sur les joues, le museau, la poitrine et les pattes, à la tête large.",
+		"bulldog": "Bas, large et lourd, à la face écrasée, à la grosse tête ridée, prognathe, aux oreilles en rose.",
+		"bullmastiff": "Puissant gardien fauve, rouge ou bringé au masque noir et à la tête carrée et ridée. Plus court sur pattes et plus compact que le mastiff.",
+		"castro-laboreiro": "Chien de montagne portugais sec, couleur loup, bringé foncé au masque plus sombre.",
+		"estrela-mountain-dog": "Grand gardien portugais, fauve ou gris loup au masque sombre, à poil long ou court et à la queue en crochet.",
+		"hovawart": "Chien de garde allemand à poil long, noir, noir et or ou blond. Ressemble à un golden retriever plus sec à la tête plus longue ; le noir et or est la couleur classique.",
+		"neapolitan-mastiff": "Énorme mâtin couvert de plis et de rides lâches, le plus souvent gris (bleu), noir ou acajou.",
+		"fila-brasileiro": "Grand mâtin brésilien à la peau lâche, au fanon, aux oreilles tombantes et au dos plus haut aux hanches qu’au garrot.",
+		"landseer": "Chien géant blanc à taches noires, bâti comme un terre-neuve mais plus haut et plus léger.",
+		"tibetan-mastiff": "Chien massif à la crinière de lion, souvent noir et feu, doré ou rouge, la queue enroulée sur le dos.",
+		"great-dane": "Chien géant et élégant à la longue tête rectangulaire, fauve, bringé, bleu, noir, arlequin ou merle.",
+		"aidi": "Gardien de montagne marocain à la robe épaisse, à la queue touffue et à la tête d’ours, le plus souvent blanc ou fauve.",
+		"ca-de-bou": "Molosse espagnol moyen à grand, fauve ou bringé, à la tête large, aux oreilles en rose et au masque noir.",
+		"tosa": "Grand mâtin de combat japonais, le plus souvent fauve-rouge, à la tête large et aux petites oreilles tombantes.",
+		"mastiff": "L’une des races les plus lourdes : abricot, fauve ou bringé, au masque et aux oreilles noirs et à la tête large et carrée.",
+		"karst-shepherd": "Gardien de troupeau slovène à la robe épaisse gris fer, plus foncée sur le dos, et au masque sombre.",
+		"dogo-argentino": "Grand chien de chasse tout blanc et musclé, à poil court et à tête puissante.",
+		"shar-pei": "Chien moyen couvert de rides profondes, au museau d’« hippopotame », aux oreilles minuscules et à la langue bleu-noir.",
+		"broholmer": "Grand mâtin danois, jaune au masque noir (ou noir), plus léger qu’un mastiff anglais.",
+		"caucasian-shepherd": "Énorme et lourd gardien à la robe épaisse comme un ours, souvent gris, fauve ou rouge au masque sombre.",
+		"kangal": "Grand gardien turc à la robe courte et dense fauve pâle, au masque et aux oreilles noirs, la queue enroulée.",
+		"central-asian-shepherd": "Gardien de troupeau massif à la tête large, aux oreilles souvent coupées et au poil court ou mi-long de toutes couleurs.",
+		"saint-miguel-cattle-dog": "Bouvier musclé des Açores, presque toujours bringé, à la tête large et aux oreilles souvent coupées.",
+		"cane-corso": "Grand mâtin italien athlétique, noir, gris ou fauve, à la tête large et à la peau moins lâche qu’un napolitain.",
+		"presa-canario": "Puissant molosse des Canaries, fauve ou bringé au masque noir et à la grosse tête carrée.",
+		"cimarron-uruguayo": "Chien uruguayen musclé, bringé ou fauve au masque noir, à poil court et à tête de mâtin moyenne.",
+		"bosnian-shepherd": "Grand gardien de montagne des Balkans à la robe longue et épaisse, surtout blanche avec des taches de couleur, et à la queue en panache.",
+		"danish-swedish-farmdog": "Petit chien compact blanc à taches noires, feu ou marron, comme un Jack Russell trapu.",
+		"bucovina-shepherd": "Énorme gardien roumain, blanc ou clair à taches noires ou grises, à la robe épaisse.",
+		"transmontano-mastiff": "Grand gardien de troupeau portugais à la robe épaisse, souvent couleur loup ou taché, au masque sombre.",
+		"continental-bulldog": "Bouledogue suisse sélectionné pour mieux respirer : museau et pattes plus longs et moins de rides que le bouledogue anglais.",
+		"romanian-raven-shepherd": "Grand chien de troupeau roumain, noir ou noir et feu, à la robe épaisse.",
+		"campeiro-bulldog": "Bouledogue de bétail brésilien à grosse tête, à la robe fauve ou bringée et au museau plus long que le bouledogue anglais.",
+		"kerry-blue": "Terrier moyen au poil doux et ondulé gris-bleu (noir chez le chiot) et à la longue barbe.",
+		"cairn-terrier": "Petit terrier écossais hirsute à tête de renard, petites oreilles dressées et robe résistante froment, rouge, grise ou bringée (Toto).",
+		"airedale": "Le plus grand des terriers : feu au manteau noir, poil dur, longue barbe et petites oreilles pliées.",
+		"australian-terrier": "Petit terrier long de corps, bleu et feu ou rouge, au toupet doux et à une collerette de poils plus longs sur le cou.",
+		"bedlington": "Ressemble à un agneau : tête en forme de poire sans stop, poil doux et bouclé, toupet et dos voussé.",
+		"border-terrier": "Petit terrier de travail simple à tête de loutre, poil dur (rouge, grizzle et feu, bleu et feu) et petites oreilles tombantes.",
+		"bull-terrier": "Terrier musclé à la tête unique en forme d’œuf, aux petits yeux triangulaires et sans stop entre le front et la truffe.",
+		"smooth-fox-terrier": "Terrier carré, surtout blanc, à taches feu ou noires, au crâne plat et aux oreilles pliées en V. Poil court et lisse.",
+		"english-toy-terrier": "Terrier minuscule à poil lisse, noir et feu, aux oreilles dressées en flamme de bougie : un Manchester terrier miniature.",
+		"wheaten-terrier": "Terrier irlandais moyen au poil doux, soyeux et ondulé couleur blé mûr, qui tombe sur les yeux.",
+		"lakeland-terrier": "Petit terrier carré à poil dur, souvent noir et feu ou rouge, barbu : comme un petit Welsh ou Airedale.",
+		"manchester-terrier": "Terrier lisse noir et feu aux marques feu bien nettes, à la longue tête en coin et aux oreilles en bouton ou dressées.",
+		"norwich-terrier": "L’un des plus petits terriers de travail : poil dur rouge, froment, noir et feu ou grizzle, aux oreilles dressées.",
+		"scottish-terrier": "Terrier court sur pattes, noir (ou froment, bringé), à la tête longue, grande barbe, sourcils et oreilles dressées.",
+		"sealyham": "Terrier court sur pattes, surtout blanc, à la tête longue, à la barbe fournie et aux oreilles pliées.",
+		"skye-terrier": "Terrier long et bas au long poil raide qui tombe jusqu’au sol et sur la face, aux oreilles frangées.",
+		"staffordshire-bull-terrier": "Terrier compact et musclé à la tête large, aux joues marquées et au poil court. Plus petit et plus court sur pattes que l’american staffordshire.",
+		"welsh-terrier": "Terrier carré à poil dur noir et feu, barbu, comme un airedale plus petit.",
+		"west-highland": "Petit terrier blanc à la tête ronde comme un chrysanthème, aux oreilles dressées et au poil dur.",
+		"yorkshire-terrier": "Terrier minuscule au long poil soyeux bleu acier et feu, souvent attaché en toupet.",
+		"german-hunting-terrier": "Terrier de travail compact noir et feu, à poil dur ou lisse et à la mâchoire puissante.",
+		"irish-terrier": "Terrier à poil dur haut sur pattes et tout rouge, barbu, aux oreilles pliées, plus long de corps que l’airedale ou le welsh.",
+		"dandie-dinmont": "Terrier long et bas à grosse tête ronde sous un toupet soyeux, aux grands yeux et au dos courbé. Poivre ou moutarde.",
+		"wire-fox-terrier": "Terrier carré, surtout blanc, à taches feu ou noires et au poil dur et dense, barbu.",
+		"australian-silky": "Terrier toy bleu et feu au poil soyeux séparé par une raie sur le dos, mais plus court que celui du yorkie et sans toucher le sol.",
+		"cesky-terrier": "Terrier gris long et bas au poil doux et ondulé, aux sourcils et à la barbe, toiletté comme un schnauzer.",
+		"japanese-terrier": "Petit terrier lisse, surtout blanc, à tête noire et taches noires ou feu.",
+		"norfolk-terrier": "Comme le norwich mais aux oreilles pliées (tombantes) : petit, à poil dur, rouge, froment, noir et feu ou grizzle.",
+		"american-staffordshire": "Terrier musclé et trapu à la tête large et aux mâchoires puissantes, plus grand et plus lourd que le staffordshire bull terrier.",
+		"glen-of-imaal": "Terrier irlandais long et bas aux antérieurs arqués, au poil rêche froment ou bleu bringé et aux oreilles en rose ou semi-dressées.",
+		"parson-russell": "La version plus haute sur pattes et carrée du Jack Russell : surtout blanc avec du feu ou du noir, les pattes aussi longues que le corps.",
+		"brazilian-terrier": "Petit terrier lisse tricolore (blanc avec du noir et du feu), plus léger et plus haut sur pattes qu’un Jack Russell.",
+		"jack-russell": "Petit terrier blanc avec du feu ou du noir, plus long que haut, à poil lisse, cassé ou dur.",
+		"miniature-bull-terrier": "Un petit bull terrier : la même tête en forme d’œuf et les mêmes yeux triangulaires sur un corps compact.",
+		"valencian-terrier": "Petit ratier lisse et tricolore de Valence aux grandes oreilles dressées, comme un Jack Russell léger.",
+		"andalusian-terrier": "Petit terrier lisse et blanc à la tête tricolore et aux grandes oreilles dressées, venu des chais de xérès de Jerez.",
+		"american-hairless-terrier": "Petit chien à la silhouette de rat terrier, sans poils (la peau souvent tachée) ou au poil très court.",
+		"biewer": "Un yorkie en blanc, noir et feu : minuscule, au long poil soyeux séparé par une raie.",
+		"rat-terrier": "Terrier lisse et compact à la robe pie (blanc avec du noir, du feu ou du rouge), aux oreilles dressées ou à pointe tombante.",
+		"teddy-roosevelt-terrier": "Cousin court sur pattes du rat terrier : robe pie et lisse, plus long que haut.",
+		"toy-fox-terrier": "Terrier minuscule et lisse au corps blanc et à la tête noir et feu ou feu, aux grandes oreilles dressées.",
+		"pit-bull": "Bull terrier musclé et athlétique à la tête large et au poil court. Plus sec et plus haut sur pattes que l’american bully.",
+		"american-bully": "Race de type bull très large et très musclée, à la grosse tête massive, plus basse et plus large que le pit bull.",
+		"patterdale": "Terrier de travail compact des fells, le plus souvent noir ou foie uni, à poil lisse ou cassé.",
+		"dachshund": "Corps très long sur des pattes très courtes, longues oreilles tombantes ; à poil ras, long ou dur, en taille standard et naine.",
+		"swedish-vallhund": "Spitz bas et trapu comme un corgi gris, à la robe gris loup, à un dessin plus clair en forme de harnais et aux oreilles dressées.",
+		"jamthund": "Grand spitz suédois chasseur d’élan, gris aux « marques suédoises » crème sur les joues, la gorge et les pattes. Plus grand que le chien d’élan norvégien.",
+		"basenji": "Petit chasseur africain à poil court, au front ridé, aux oreilles dressées et à la queue serrée en boucle. Il chante une sorte de tyrolienne au lieu d’aboyer.",
+		"karelian-bear-dog": "Spitz finlandais moyen, noir aux marques blanches bien nettes sur la tête, la poitrine et les pattes.",
+		"finnish-spitz": "Spitz rouge renard à la queue enroulée en panache et aux oreilles dressées et pointues ; il ressemble beaucoup à un renard.",
+		"ibizan-hound": "Chien grand, sec, à l’allure de cerf, aux énormes oreilles dressées, rouge et blanc, à poil lisse ou dur.",
+		"portuguese-podengo": "Chasseur portugais primitif aux oreilles dressées triangulaires et à la tête en coin, en trois tailles et à poil lisse ou dur.",
+		"keeshond": "Spitz moyen gris loup à la crinière épaisse et aux « lunettes » sombres autour des yeux.",
+		"pomeranian": "Le plus petit des spitz : une boule de poils duveteuse (souvent orange) à tête de renard, aux oreilles minuscules et à la queue sur le dos.",
+		"german-spitz": "Plus grand que le spitz nain : un spitz duveteux blanc, noir ou orange à collerette, la queue enroulée sur le dos.",
+		"swedish-lapphund": "Spitz moyen de Laponie, le plus souvent noir ou marron uni, à la robe épaisse et à la queue enroulée.",
+		"finnish-lapphund": "Berger lapon moyen à la robe très épaisse et à l’expression douce, souvent avec des lunettes et des marques bicolores.",
+		"volpino": "Petit spitz italien, le plus souvent blanc (ou rouge), à la face pointue de renard et à la robe fournie.",
+		"cirneco": "Petit chasseur sicilien élancé, fauve aux grandes oreilles dressées. Une version réduite du chien du pharaon.",
+		"chow-chow": "Chien trapu à la crinière de lion, à la mine renfrognée, aux petites oreilles, à la langue bleu-noir et aux postérieurs droits.",
+		"canadian-eskimo-dog": "Puissant chien de traîneau arctique à la robe épaisse de toutes couleurs, à la tête en coin et à la grosse queue enroulée.",
+		"samoyed": "Chien de traîneau blanc et duveteux au « sourire samoyède » (commissures relevées), aux yeux sombres et à la queue enroulée.",
+		"xoloitzcuintle": "Le chien nu du Mexique : peau sombre et lisse, grandes oreilles de chauve-souris et tout au plus une houppe ; il existe aussi une variété à poil. En trois tailles.",
+		"norwegian-buhund": "Spitz de ferme norvégien moyen, froment ou noir, à la queue serrée en boucle et aux oreilles dressées.",
+		"norwegian-elkhound": "Spitz gris et carré au manteau plus foncé, au museau noir et à la queue serrée en boucle.",
+		"alaskan-malamute": "Grand et lourd chien de traîneau à la queue en panache portée sur le dos, aux yeux marron et à une calotte ou un masque sur la face. Plus grand qu’un husky.",
+		"pharaoh-hound": "Élégant chien fauve-rouge aux grandes oreilles dressées et aux yeux ambrés ; il « rougit » (la truffe et les oreilles deviennent roses).",
+		"akita": "Grand spitz japonais, le plus souvent rouge, sésame ou blanc aux marques blanches « urajiro », aux petits yeux et à la queue enroulée. Plus léger et plus renard que l’akita américain.",
+		"shiba-inu": "Petit spitz japonais à l’allure de renard, le plus souvent rouge aux marques blanches urajiro, la queue enroulée.",
+		"hokkaido": "Spitz japonais moyen, trapu et à la robe épaisse, souvent rouge, blanc, noir et feu ou bringé, aux petits yeux.",
+		"japanese-spitz": "Petit spitz blanc pur à la face pointue, à la robe épaisse et écartée et à la queue en panache.",
+		"lundehund": "Petit spitz rouge et blanc à six doigts à chaque patte et aux oreilles qu’il peut fermer ; fait pour escalader les falaises à la recherche des macareux.",
+		"black-norwegian-elkhound": "Un chien d’élan norvégien plus petit et tout noir, à la queue serrée en boucle.",
+		"siberian-husky": "Chien de traîneau moyen, souvent aux yeux bleus ou vairons, au masque facial et à la queue en brosse. Plus léger et plus petit qu’un malamute.",
+		"canaan-dog": "Chien primitif moyen du Moyen-Orient à la tête en coin, aux oreilles dressées attachées bas et à la queue en brosse, souvent sable ou blanc.",
+		"greenland-dog": "Puissant chien de traîneau arctique à la robe épaisse de toutes couleurs et aux petites oreilles triangulaires.",
+		"norrbottenspets": "Petit spitz de chasse suédois, blanc à taches jaunes ou rouges, aux oreilles dressées et à la queue enroulée.",
+		"lapponian-herder": "Berger de rennes finlandais : un spitz moins duveteux et plus haut sur pattes que le lapphund finlandais, le plus souvent noir et feu.",
+		"icelandic-sheepdog": "Spitz nordique moyen à la robe épaisse, aux doubles ergots et à la queue enroulée, souvent feu ou chocolat avec du blanc.",
+		"eurasier": "Spitz allemand moyen issu du chow-chow, du spitz loup et du samoyède : fauve, gris loup ou rouge, à l’expression calme.",
+		"russo-european-laika": "Spitz de chasse russe moyen, le plus souvent noir et blanc, aux oreilles dressées et à la queue enroulée.",
+		"east-siberian-laika": "Grand spitz de chasse sibérien de toutes couleurs, à l’ossature plus forte que la laïka de Sibérie occidentale.",
+		"west-siberian-laika": "Spitz de chasse sibérien à l’allure de loup, souvent blanc ou gris-blanc, aux oreilles dressées pointues et à la queue enroulée.",
+		"peruvian-hairless": "Chien nu élancé et élégant avec une houppe sur la tête, parfois à la peau sombre ; en trois tailles.",
+		"kai-ken": "Spitz japonais moyen, toujours bringé (noir, rouge ou simple), à la queue enroulée ou en faucille.",
+		"kishu": "Spitz japonais moyen, le plus souvent blanc, aux petites oreilles dressées et à la queue enroulée.",
+		"shikoku": "Spitz japonais moyen, le plus souvent sésame (rouge à pointes noires), à la tête de loup.",
+		"podenco-canario": "Chien des Canaries sec, fauve et blanc, aux grandes oreilles dressées, de taille intermédiaire entre le podenco d’Ibiza et le chien du pharaon.",
+		"jindo": "Spitz coréen moyen, le plus souvent blanc ou fauve, à la queue enroulée ou en faucille et aux oreilles dressées.",
+		"thai-ridgeback": "Chien moyen à poil court avec une crête de poils à rebrousse-poil le long de l’échine, souvent bleu, rouge ou noir.",
+		"american-akita": "Plus lourd et à tête d’ours, masque noir admis et toutes couleurs. La race akita au sens de l’AKC.",
+		"taiwan-dog": "Chasseur moyen, sec et à poil court, aux oreilles dressées et à la queue en faucille, souvent noir, bringé ou fauve.",
+		"thai-bangkaew": "Spitz thaï moyen, blanc à taches, à la collerette épaisse et à la queue en panache.",
+		"kintamani": "Chien de type spitz de Bali, le plus souvent blanc, à la collerette épaisse et à la queue enroulée.",
+		"yakutian-laika": "Chien de traîneau de type spitz de Iakoutie, le plus souvent blanc à taches noires ou marron, souvent aux yeux bleus.",
+		"american-eskimo": "Spitz blanc et duveteux aux muqueuses noires et à la collerette de lion, en tailles toy, miniature et standard.",
+		"chinook": "Chien de traîneau américain, fauve (miel à or rouge) au museau et au bord des oreilles sombres ; sans la queue enroulée du spitz.",
+		"alaskan-klee-kai": "Ressemble à un petit husky sibérien, avec le même masque et souvent les yeux bleus, au tiers de la taille.",
+		"carolina-dog": "Chien moyen roux gingembre, à l’allure de dingo, aux grandes oreilles dressées et à la queue en hameçon.",
+		"griffon-nivernais": "Chien courant français élancé et hirsute au poil rêche et ébouriffé gris loup ou gris fauve et à la tête longue.",
+		"briquet-griffon-vendeen": "Chien courant vendéen moyen et hirsute au poil rêche et aux longues oreilles ; de taille intermédiaire entre le grand griffon et les bassets.",
+		"ariegeois": "Élégant chien courant français, blanc à taches noires et marques feu, plus fin et plus léger que le gascon saintongeois.",
+		"gascon-saintongeois": "Grand chien d’ordre français, blanc à taches noires et moucheté de noir, feu sur les joues et au-dessus des yeux.",
+		"grand-bleu-de-gascogne": "Grand chien courant solennel à la robe bleue mouchetée (taches noires sur blanc), aux taches noires, aux sourcils feu et aux très longues oreilles.",
+		"poitevin": "Chien courant français grand, sec et rapide, tricolore à manteau noir ou orange et blanc, à la tête longue et étroite.",
+		"billy": "Grand chien courant français clair, blanc ou café au lait à taches orange ou citron, très athlétique.",
+		"artois-hound": "Chien courant français moyen et trapu, tricolore, à la tête fauve « couleur lièvre » et au manteau noir.",
+		"porcelaine": "Chien courant français d’un blanc brillant comme la porcelaine, aux taches rondes orange, surtout sur les oreilles.",
+		"petit-bleu-de-gascogne": "Un grand bleu plus petit : robe bleue mouchetée aux taches noires, sourcils feu et longues oreilles plissées.",
+		"griffon-bleu-de-gascogne": "Le chien courant gascon à poil dur : bleu moucheté à taches noires, barbu et aux sourcils broussailleux.",
+		"gbgv": "Chien courant long, bas et hirsute comme un PBGV plus grand et plus haut sur pattes, à la longue queue portée en sabre.",
+		"basset-artesien-normand": "Basset français long et bas à poil ras, tricolore ou fauve et blanc, plus léger et moins ridé que le basset hound.",
+		"basset-bleu-de-gascogne": "Chien courant long et bas à la robe bleue mouchetée et aux sourcils feu des chiens de Gascogne.",
+		"basset-fauve": "Petit basset breton à poil dur fauve ou rouge, plus vif et plus léger que les autres bassets.",
+		"finnish-hound": "Chien courant finlandais tricolore : manteau noir, tête et pattes feu, liste, poitrail et pieds blancs.",
+		"polish-hound": "Lourd chien courant polonais noir et feu aux babines lâches, aux longues oreilles et à la poitrine profonde.",
+		"swiss-hound": "Chien courant suisse à tête longue et aux très longues oreilles plissées ; tricolore, noir et feu, bleu moucheté ou blanc et orange selon le canton.",
+		"small-swiss-hound": "Le chien courant suisse court sur pattes, avec les mêmes longues oreilles et les mêmes quatre variétés de couleur.",
+		"styrian-hound": "Chien courant de montagne autrichien au poil rêche rouge ou fauve et à la barbe hérissée.",
+		"brandlbracke": "Chien courant autrichien noir et lisse aux taches feu « quatre-yeux » au-dessus des yeux et aux pattes feu.",
+		"griffon-fauve": "Chien courant breton à poil dur fauve ou rouge : une version plus haute sur pattes du basset fauve.",
+		"pbgv": "Petit chien courant long, bas et ébouriffé, blanc aux marques citron, orange ou tricolores, barbu et aux longs sourcils.",
+		"tyrolean-hound": "Chien courant autrichien, rouge ou noir et feu, souvent avec un collier ou une liste blancs, à la robe dense.",
+		"bloodhound": "Grand chien courant aux rides profondes, aux longues oreilles pendantes, aux babines et aux yeux tombants, noir et feu, foie et feu ou rouge.",
+		"westphalian-dachsbracke": "Chien courant allemand court sur pattes, tricolore avec liste, collier et bout de queue blancs ; plus haut sur pattes qu’un teckel.",
+		"smaland-hound": "Chien courant suédois compact noir et feu, parfois né avec une queue courte.",
+		"drever": "Chien courant suédois court sur pattes, de toute couleur avec du blanc sur la face, le cou, les pieds et le bout de la queue.",
+		"schillerstovare": "Chien courant suédois noir et feu à manteau noir : plus léger et plus élégant que le hamiltonstövare.",
+		"hamiltonstovare": "Tricolore suédois : manteau noir, tête et pattes d’un brun profond, liste, poitrail, pieds et bout de queue blancs.",
+		"rhodesian-ridgeback": "Grand chien froment avec une crête de poils poussant à rebrousse-poil le long de l’échine.",
+		"serbian-hound": "Chien courant des Balkans rouge ou fauve au manteau noir qui remonte jusqu’à la tête.",
+		"istrian-shorthaired": "Chien courant blanc, sec et lisse aux taches orange, souvent sur les oreilles, d’Istrie.",
+		"istrian-coarsehaired": "Chien courant blanc à poil dur aux taches orange et à la face hérissée.",
+		"dalmatian": "Chien blanc couvert de taches rondes noires (ou foie), lisse et athlétique.",
+		"posavac": "Chien courant croate, froment-rouge aux marques blanches sur la tête et la poitrine.",
+		"barak": "Chien courant bosniaque à poil dur, froment ou gris rougeâtre aux marques blanches et à la face broussailleuse.",
+		"english-foxhound": "Chien d’ordre trapu à forte ossature, le plus souvent tricolore, aux membres droits et aux pieds ronds.",
+		"beagle": "Petit chien courant compact, tricolore ou citron et blanc, aux longues oreilles douces et au bout de queue blanc.",
+		"basset-hound": "Chien courant lourd, bas et long aux très longues oreilles, aux yeux tombants et à la peau lâche ; plus lourd que tout autre basset.",
+		"segugio-italiano": "Chien courant italien à la tête longue et étroite, aux énormes oreilles plates, fauve ou noir et feu, à poil dur ou ras.",
+		"dunker": "Chien courant norvégien, noir ou bleu merle aux marques feu et blanches ; souvent aux yeux bleus.",
+		"sabueso-espanol": "Chien courant espagnol long de corps à la peau lâche, aux très longues oreilles, blanc à taches orange ou noires.",
+		"hanover-hound": "Lourd limier allemand, rouge bringé au masque sombre et au front ridé.",
+		"hellenic-hound": "Chien courant grec noir et feu à poil court et à tête longue.",
+		"bavarian-mountain-hound": "Limier léger et agile, rouge ou fauve au masque sombre : un limier de Hanovre plus léger.",
+		"french-tricolour-hound": "Grand chien d’ordre français, tricolore à manteau noir et tête feu.",
+		"french-white-black-hound": "Grand chien d’ordre français, blanc à taches noires et moucheté de bleu, avec du feu au-dessus des yeux.",
+		"serbian-tricolour-hound": "Chien courant serbe, rouge-feu à manteau noir et blanc sur la face, la poitrine et les pieds.",
+		"transylvanian-hound": "Chien courant hongrois, noir aux marques feu et un peu de blanc sur la poitrine, haut sur pattes.",
+		"slovak-hound": "Chien courant slovaque noir et feu au poil court et dense et aux sourcils feu.",
+		"alpine-dachsbracke": "Chien courant autrichien court sur pattes, rouge cerf ou noir et feu, plus trapu qu’un teckel.",
+		"hygen-hound": "Chien courant norvégien compact, brun-rouge avec du noir, souvent aux marques blanches.",
+		"halden-hound": "Chien courant norvégien, blanc à taches noires bordées de feu.",
+		"brazilian-tracker": "Pisteur brésilien de type coonhound à la robe bleue mouchetée ou tricolore et aux longues oreilles.",
+		"montenegrin-hound": "Chien courant monténégrin noir et feu à la robe dense.",
+		"grand-griffon-vendeen": "Le plus grand des griffons vendéens : grand, hirsute, blanc aux marques orange, grises ou tricolores.",
+		"beagle-harrier": "Chien courant français moyen tricolore, de taille intermédiaire entre un beagle et un harrier.",
+		"otterhound": "Grand chien courant hirsute à poil dur aux pieds palmés et aux longues oreilles très poilues.",
+		"harrier": "Un foxhound anglais de taille moyenne : tricolore ou citron et blanc, plus grand qu’un beagle.",
+		"german-hound": "Chien courant allemand tricolore avec liste, collier, poitrail et pattes blancs.",
+		"black-and-tan-coonhound": "Grand chien courant noir aux marques feu vif, aux très longues oreilles et au long museau.",
+		"american-foxhound": "Plus grand et plus léger que le foxhound anglais, aux pattes plus longues et au rein légèrement voussé.",
+		"french-white-orange-hound": "Grand chien d’ordre français, blanc à taches orange ou citron.",
+		"anglo-francais-tricolore": "Grand chien d’ordre français au sang anglais, tricolore à manteau noir.",
+		"anglo-francais-blanc-noir": "Grand chien d’ordre, blanc à taches noires et marques feu.",
+		"anglo-francais-blanc-orange": "Grand chien d’ordre, blanc à taches orange.",
+		"anglo-francais-petite-venerie": "Chien d’ordre français moyen pour le petit gibier, tricolore ou blanc et orange.",
+		"gonczy-polski": "Chien courant polonais plus léger, noir et feu, plus élégant que l’ogar polski.",
+		"segugio-maremmano": "Chien courant italien plus petit, fauve ou noir et feu, à poil ras ou dur.",
+		"estonian-hound": "Chien courant estonien de type beagle, tricolore, un peu plus haut sur pattes qu’un beagle.",
+		"segugio-appennino": "Le plus petit chien courant italien, fauve ou noir et feu, des Apennins.",
+		"sabueso-fino-colombiano": "Chien courant colombien, noir et feu ou rouge, aux longues oreilles et à la silhouette sèche.",
+		"american-english-coonhound": "Coonhound à la robe mouchetée (« ticked »), souvent redtick ou bluetick avec du blanc.",
+		"bluetick-coonhound": "Coonhound à la robe bleu foncé très mouchetée, aux marques feu et aux taches noires.",
+		"redbone-coonhound": "Coonhound d’un rouge profond uni, aux longues oreilles.",
+		"treeing-walker": "Coonhound tricolore comme un grand foxhound, blanc avec du noir et du feu.",
+		"plott-hound": "Chien courant bringé et musclé (souvent bringé noir) sélectionné pour l’ours et le sanglier.",
+		"pointer": "Chien d’arrêt sec et lisse au chanfrein concave, le plus souvent blanc à taches foie, noires, orange ou citron.",
+		"english-setter": "Setter élégant à la robe blanche mouchetée (« belton ») de bleu, d’orange, de citron ou de foie, aux longues franges.",
+		"gordon-setter": "Le plus lourd des setters : noir brillant aux marques feu acajou et aux longues franges.",
+		"vizsla": "Braque hongrois sec et lisse, or-rouille, à la truffe rougeâtre assortie et aux yeux clairs.",
+		"burgos-pointer": "Lourd chien d’arrêt espagnol, rouan foie à taches foie, aux babines lâches et aux longues oreilles.",
+		"brittany": "Chien d’arrêt compact et haut sur pattes, orange et blanc ou foie et blanc, souvent né avec une queue courte.",
+		"german-wirehaired-pointer": "Chien d’arrêt foie et blanc ou rouan foie au poil dur et rêche, barbu et aux sourcils fournis.",
+		"weimaraner": "Braque lisse gris argent aux yeux ambre clair ou gris-bleu et aux longues oreilles.",
+		"small-munsterlander": "Chien d’arrêt allemand moyen au poil long et ondulé marron et blanc ou rouan marron, aux oreilles frangées.",
+		"blue-picardy-spaniel": "Épagneul français de type setter à la robe mouchetée gris-noir (rouan bleu) et aux taches noires.",
+		"wirehaired-pointing-griffon": "Chien d’arrêt rustique au poil dur et hirsute gris et marron, barbu et aux sourcils broussailleux.",
+		"picardy-spaniel": "Épagneul d’arrêt français, gris moucheté à taches marron avec du feu sur la tête et les pattes.",
+		"pont-audemer-spaniel": "Épagneul français au poil bouclé marron ou rouan marron, à la face rase et au toupet de boucles.",
+		"braque-saint-germain": "Braque français, blanc à taches orange et à la truffe rose.",
+		"german-longhaired-pointer": "Chien d’arrêt allemand au poil long et ondulé foie ou rouan foie, comme un grand setter.",
+		"large-munsterlander": "Chien d’arrêt allemand à poil long, noir et blanc ou rouan noir, à la tête noire.",
+		"german-shorthaired-pointer": "Braque athlétique à poil court, foie ou foie et blanc (souvent moucheté), à la queue écourtée.",
+		"irish-setter": "Setter grand, d’un rouge acajou brillant et uni, aux longues franges soyeuses.",
+		"braque-francais": "Braque français, blanc à taches marron (foie) et moucheté, aux longues oreilles et aux babines lâches.",
+		"spinone": "Grand chien d’arrêt italien à poil dur, blanc ou rouan orange/marron, barbu et à l’expression douce.",
+		"french-spaniel": "Grand épagneul d’arrêt français, blanc à taches foie, aux oreilles et aux pattes frangées.",
+		"ariege-pointer": "Grand et lourd braque français, blanc moucheté et taché d’orange ou de foie.",
+		"braque-bourbonnais": "Braque français couvert d’une fine moucheture foie ou fauve (robe fleur de pêcher), souvent sans queue.",
+		"braque-auvergne": "Braque français, blanc à forte moucheture noire et taches noires, à la tête noire.",
+		"portuguese-pointer": "Chien d’arrêt portugais carré, jaune ou marron avec du blanc, à la tête large et aux oreilles triangulaires.",
+		"bracco-italiano": "Grand braque italien à la peau lâche, aux longues oreilles et à la tête longue, blanc avec de l’orange ou du marron.",
+		"pudelpointer": "Caniche x pointer allemand : poil dur foie ou marron, barbu et aux sourcils fournis.",
+		"stabyhoun": "Chien d’arrêt néerlandais, noir, marron ou orange avec du blanc, au poil long et lisse, légèrement ondulé sur le dos.",
+		"drentsche-patrijshond": "Épagneul d’arrêt néerlandais, blanc à taches marron ou orange, à la queue frangée.",
+		"german-roughhaired-pointer": "Chien d’arrêt allemand au poil hérissé rouan marron et barbu, moins dur que le drahthaar.",
+		"wirehaired-vizsla": "Un vizsla au poil dur or-rouille, barbu et aux sourcils fournis.",
+		"cesky-fousek": "Chien d’arrêt tchèque à poil dur, marron ou rouan marron, barbu.",
+		"old-danish-pointer": "Lourd chien d’arrêt danois, blanc à taches foie et moucheté, à la peau lâche.",
+		"slovak-roughhaired-pointer": "Chien d’arrêt à poil dur, rouan gris à taches marron, barbu et aux yeux ambrés.",
+		"irish-red-white-setter": "Setter à la robe blanche aux taches rouges bien nettes, plus lourd que le setter irlandais.",
+		"english-cocker": "Épagneul joyeux aux longues oreilles, au museau et aux pattes plus longs que le cocker américain, et moins de poil.",
+		"portuguese-water-dog": "Chien d’eau moyen au poil bouclé ou ondulé noir, marron ou blanc, souvent en tonte lion.",
+		"german-spaniel": "Leveur allemand au poil long et ondulé marron ou rouan marron, aux oreilles frangées.",
+		"barbet": "Chien d’eau français sous une robe épaisse, laineuse et bouclée, avec une barbe et de longues oreilles.",
+		"clumber-spaniel": "Le plus lourd des épagneuls : long, bas et blanc aux marques citron ou orange sur la tête.",
+		"curly-coated-retriever": "Grand retriever couvert de boucles serrées et crépues (noires ou foie), à la face lisse.",
+		"golden-retriever": "Retriever or à crème au poil dense et ondulé, frangé, à l’expression douce.",
+		"flat-coated-retriever": "Retriever noir ou foie au poil long, plat et brillant, à la tête longue et plus léger qu’un golden.",
+		"labrador": "Retriever noir, jaune ou chocolat uni au poil court et dense, à la tête large et à la queue de loutre.",
+		"field-spaniel": "Épagneul long et bas, le plus souvent noir ou foie uni, plus long de corps qu’un cocker.",
+		"irish-water-spaniel": "Grand épagneul foie aux boucles serrées, au toupet bouclé et à la queue lisse comme celle d’un rat.",
+		"english-springer": "Épagneul moyen, foie et blanc ou noir et blanc (souvent moucheté), plus haut qu’un cocker.",
+		"welsh-springer": "Comme un springer rouge et blanc, aux oreilles plus petites et un peu plus petit.",
+		"sussex-spaniel": "Épagneul bas et lourd d’un riche foie doré, à l’air renfrogné.",
+		"american-cocker": "Petit épagneul à la tête bombée, au museau court et au poil abondant qui jupe les pattes.",
+		"wetterhoun": "Robuste chien d’eau frison, noir ou foie, au poil bouclé et à la queue enroulée.",
+		"chesapeake": "Puissant retriever au poil ondulé et huileux, marron, couleur carex ou herbe sèche, aux yeux jaunes.",
+		"lagotto": "Chien d’eau italien chercheur de truffes au poil bouclé et dense, blanc cassé, marron ou orange, à la tête arrondie.",
+		"american-water-spaniel": "Épagneul marron moyen au poil bouclé ou ondulé, plus petit que l’épagneul d’eau irlandais et à la queue frangée.",
+		"toller": "Le plus petit des retrievers : rouge ou orange avec du blanc sur la face, la poitrine, les pieds et le bout de la queue.",
+		"kooikerhondje": "Petit épagneul néerlandais, rouge orangé et blanc, au bout des oreilles noir (« boucles d’oreilles »).",
+		"spanish-water-dog": "Chien d’eau moyen au poil laineux qui forme des cordelettes en poussant, noir, marron, blanc ou beige.",
+		"boykin": "Épagneul moyen marron foie uni au poil ondulé, de Caroline du Sud.",
+		"maltese": "Chien toy au long poil raide, soyeux et blanc jusqu’au sol, aux yeux sombres.",
+		"papillon": "Épagneul toy aux grandes oreilles frangées comme des ailes de papillon (la variété aux oreilles tombantes est le phalène).",
+		"brussels-griffon": "Chien minuscule, rouge et à poil dur, à la face courte d’allure humaine et au museau barbu.",
+		"griffon-belge": "La version noire ou noir et feu du griffon bruxellois, à poil dur et barbu.",
+		"petit-brabancon": "La version à poil court des griffons belges, avec la même face plate et les grands yeux.",
+		"french-bulldog": "Petit bouledogue compact aux grandes oreilles de chauve-souris, à la face plate et au poil court.",
+		"king-charles-spaniel": "Épagneul toy à la tête bombée et à la face plate et retroussée ; le cavalier a le museau plus long et le crâne plat.",
+		"cavalier": "Petit épagneul aux longues oreilles frangées et aux grands yeux, en Blenheim, tricolore, rubis ou noir et feu.",
+		"boston-terrier": "Petit chien compact noir et blanc au dessin de « smoking », à la face courte et aux oreilles dressées.",
+		"poodle": "Poil bouclé serré de couleur unie, souvent toiletté ; en tailles toy, nain, moyen et grand.",
+		"kromfohrlander": "Petit chien de compagnie allemand, blanc à taches feu sur la tête, à poil lisse ou dur.",
+		"bolognese": "Petit bichon blanc au poil duveteux en mèches, non toiletté et aéré, contrairement à celui du bichon à poil frisé.",
+		"japanese-chin": "Petit chien aristocratique à la face plate, aux yeux écartés et aux oreilles frangées, le plus souvent noir et blanc.",
+		"pekingese": "Petit chien bas, comme un lion, à la crinière abondante, à la face plate et aux pattes courtes et arquées.",
+		"shih-tzu": "Petit chien au long poil fluide, à la face courte et carrée et aux poils du nez qui poussent vers le haut.",
+		"tibetan-terrier": "Chien moyen hirsute aux longs poils sur les yeux et aux grands pieds plats en raquette ; ce n’est pas un vrai terrier.",
+		"bichon-frise": "Petit chien blanc au poil bouclé duveteux comme une houppette, toiletté en boule, aux yeux sombres.",
+		"chihuahua": "La plus petite race : tête bombée en pomme, énormes oreilles dressées et grands yeux, à poil court ou long.",
+		"lhasa-apso": "Petit chien tibétain trapu au poil abondant, long et raide et au museau plus long que le shih tzu.",
+		"tibetan-spaniel": "Petit chien à la tête légèrement bombée, au museau court, à la crinière sur le cou et à la queue en panache.",
+		"lowchen": "Petit chien traditionnellement tondu comme un lion : longue crinière à l’avant, rasé à l’arrière.",
+		"havanese": "Petit bichon trapu au poil long, soyeux et ondulé de toutes couleurs.",
+		"pug": "Petit chien carré à la face plate, noire et ridée, à la queue enroulée et à la robe fauve ou noire.",
+		"coton-de-tulear": "Long poil blanc à la texture de coton sur un petit corps trapu, à l’expression joyeuse.",
+		"chinese-crested": "Nu, avec des poils soyeux sur la tête, les pieds et la queue (ou entièrement poilu, la variété powderpuff).",
+		"russian-toy": "Chien minuscule haut sur pattes aux grandes oreilles (frangées chez la variété à poil long), plus fin qu’un chihuahua.",
+		"prague-ratter": "Minuscule ratier tchèque, le plus souvent noir et feu, comme un pinscher nain en réduction à la tête plus ronde.",
+		"bolonka": "Petit chien de compagnie russe au poil doux et ondulé de toute couleur sauf blanc.",
+		"greyhound": "Lévrier de course grand et sec à la poitrine profonde, à la taille levrettée et au poil court de toutes couleurs.",
+		"irish-wolfhound": "La plus grande race : un lévrier géant à poil dur, le plus souvent gris.",
+		"whippet": "Un greyhound moyen : la même silhouette sèche à poitrine profonde, à environ la moitié de la taille.",
+		"deerhound": "Lévrier très grand, à poil dur, gris-bleu ; plus sec et plus proche du greyhound que le lévrier irlandais.",
+		"sloughi": "Lévrier nord-africain à poil ras, sable à rouge au masque sombre ; sans franges aux oreilles ni à la queue.",
+		"borzoi": "Grand lévrier russe à poil soyeux au long nez busqué et étroit et au dos voussé.",
+		"italian-greyhound": "Le plus petit des lévriers : un greyhound de taille toy, à l’ossature fine et délicate.",
+		"afghan-hound": "Grand lévrier au long poil soyeux, au toupet, à la face rase et à la queue en anneau.",
+		"magyar-agar": "Lévrier hongrois, plus trapu et à l’ossature plus forte que le greyhound anglais.",
+		"saluki": "Gracieux lévrier du Moyen-Orient aux longues franges aux oreilles et à la queue (ou à poil ras).",
+		"galgo": "Lévrier espagnol à la tête plus longue et plus fine et à la musculature plus plate que le greyhound.",
+		"azawakh": "Lévrier d’Afrique de l’Ouest très grand et très sec, aux longues pattes, au poil court et aux balzanes blanches.",
+		"polish-greyhound": "Grand et puissant lévrier polonais au museau fort et au poil court.",
+		"kazakh-tazy": "Lévrier d’Asie centrale aux oreilles et à la queue frangées, d’allure intermédiaire entre le saluki et le barzoï.",
+		"anatolian-shepherd": "Grand gardien de troupeau turc de toutes couleurs, souvent fauve au masque noir. Le kangal de la FCI en est un type.",
+		"boerboel": "Grand mâtin sud-africain, fauve, rouge ou bringé au masque noir, à la tête carrée et au poil court.",
+		"american-bulldog": "Grand bouledogue athlétique, surtout blanc à taches, plus haut sur pattes et au museau plus long que le bouledogue anglais.",
+		"catahoula": "Grand chien de travail à la saisissante robe merle « léopard » et souvent aux yeux bleu verre ou vairons."
+	},
+	"tells": {
+		"alaskan-malamute,siberian-husky,alaskan-klee-kai": "Le malamute est le grand : plus lourd, aux yeux marron, la queue en panache portée sur le dos. Le husky est moyen et plus léger, souvent aux yeux bleus, la queue en brosse. Le klee kai est un petit husky.",
+		"golden-retriever,labrador,flat-coated-retriever,toller": "D’abord le poil : celui du labrador est court et dense, avec une queue de loutre ; celui du golden long, ondulé et doré ; celui du flat long, plat, noir ou foie. Le toller est bien plus petit, rouge, avec du blanc sur la face, la poitrine et les pieds.",
+		"labrador,chesapeake,curly-coated-retriever": "Le poil du labrador est court et lisse ; celui du chesapeake ondulé et huileux, avec des yeux jaunes ; le curly est couvert de boucles serrées sauf sur la face.",
+		"german-shepherd,malinois,dutch-shepherd,tervuren": "Le berger allemand est plus long et plus profond, le dos incliné, avec un manteau. Le malinois est plus léger et carré, fauve au masque noir. Le berger hollandais est bâti comme le malinois mais toujours bringé. Le tervueren est un belge fauve à poil long.",
+		"groenendael,tervuren,malinois,laekenois": "Les quatre bergers belges partagent un corps : long et noir, c’est le groenendael ; long et fauve, le tervueren ; court et fauve, le malinois ; dur et fauve, le laekenois.",
+		"german-shepherd,white-swiss-shepherd,czechoslovakian-wolfdog,saarloos-wolfdog": "Un chien blanc à la silhouette de berger allemand, c’est le berger blanc suisse. Les chiens-loups sont plus secs et gris loup, aux yeux clairs : le tchécoslovaque a un masque clair et des oreilles courtes, le saarloos est plus grand et plus dégingandé.",
+		"rough-collie,shetland-sheepdog,smooth-collie": "Le sheltie ressemble à un petit colley à poil long : environ 35 cm au garrot contre 60 pour le colley. Le colley à poil court est un colley à poil long au poil court.",
+		"border-collie,australian-shepherd,mini-american-shepherd,australian-kelpie": "Le border collie a une longue queue et est le plus souvent noir et blanc. L’aussie est souvent merle, aux marques cuivrées et à la queue courte. Le berger américain miniature est un aussie plus petit. Le kelpie est sec, à tête de renard et à poil court.",
+		"pembroke-corgi,cardigan-corgi,swedish-vallhund,lancashire-heeler": "Le pembroke n’a pas de queue et a les oreilles pointues ; le cardigan a une longue queue de renard et les oreilles plus rondes. Le vallhund est gris loup. Le lancashire heeler est noir et feu.",
+		"australian-cattle-dog,stumpy-tail-cattle-dog": "Les deux sont mouchetés bleu ou rouge. Le stumpy tail est plus haut sur pattes et naît avec une queue courte ; le bouvier australien a une queue entière.",
+		"bulldog,french-bulldog,boston-terrier,continental-bulldog": "Le bouledogue anglais est grand, bas et large, aux oreilles en rose. Le français est petit, aux oreilles de chauve-souris. Le boston est plus sec, noir et blanc en smoking. Le bulldog continental a le museau et les pattes plus longs.",
+		"american-bulldog,dogo-argentino,boxer": "Le dogue argentin est blanc pur et lisse. Le bouledogue américain est surtout blanc à taches, la tête plus large. Le boxer est fauve ou bringé, au masque noir et prognathe.",
+		"staffordshire-bull-terrier,american-staffordshire,pit-bull,american-bully": "Taille et silhouette : le staffie est le plus petit et le plus compact ; l’amstaff plus grand et plus lourd ; le pit bull plus sec et plus haut sur pattes ; l’american bully le plus large et le plus bas, à la tête énorme.",
+		"bull-terrier,miniature-bull-terrier": "La même tête en forme d’œuf : seule la taille change.",
+		"dobermann,german-pinscher,miniature-pinscher,manchester-terrier,english-toy-terrier,prague-ratter": "Tous lisses et noir et feu. Le dobermann est grand ; le pinscher allemand moyen ; le pinscher nain minuscule et haut-perché. Le manchester a une tête en coin plus longue ; l’english toy terrier est un manchester miniature ; le ratier de Prague est minuscule, à tête ronde.",
+		"miniature-schnauzer,standard-schnauzer,giant-schnauzer": "Les trois schnauzers diffèrent par la taille : petit, moyen et grand.",
+		"akita,american-akita,shiba-inu": "L’akita japonais a l’allure d’un renard, rouge, sésame ou blanc, sans masque noir. L’akita américain est plus lourd, à tête d’ours et souvent au masque noir. Le shiba est petit.",
+		"shiba-inu,jindo,finnish-spitz,kishu,shikoku,kai-ken,hokkaido": "Le spitz finlandais est rouge renard partout, à la longue queue en panache. Le shiba est petit, à l’urajiro blanc. Le jindo et le kishu sont plus grands, souvent blancs. Le shikoku est sésame ; le kai toujours bringé ; le hokkaido le plus trapu.",
+		"samoyed,american-eskimo,japanese-spitz,german-spitz,volpino,kishu": "Spitz blancs : le samoyède est le plus grand, avec son sourire. L’eskimo américain a les lèvres et la truffe noires et une collerette de lion. Le spitz japonais est petit et pointu. Le volpino est italien et plus petit encore. Le spitz allemand est duveteux et rond.",
+		"pomeranian,german-spitz,keeshond,volpino": "Le spitz nain est le minuscule. Le spitz allemand est plus grand, blanc, noir ou orange. Le spitz loup est gris aux lunettes sombres. Le volpino est petit et le plus souvent blanc.",
+		"keeshond,norwegian-elkhound,eurasier,swedish-vallhund": "Le spitz loup a des lunettes et une lourde crinière. Le chien d’élan est gris au museau noir et à la queue serrée. L’eurasier a l’expression plus calme et existe en beaucoup de couleurs. Le vallhund est bas comme un corgi.",
+		"jamthund,norwegian-elkhound,black-norwegian-elkhound,karelian-bear-dog": "Le jämthund est plus grand, aux joues et à la gorge crème. Le chien d’élan norvégien gris a un manteau plus foncé ; le noir est tout noir. Le chien d’ours de Carélie est noir aux marques blanches.",
+		"east-siberian-laika,west-siberian-laika,russo-european-laika,yakutian-laika": "La laïka de Sibérie occidentale ressemble à un loup, souvent blanche ou grise. Celle de Sibérie orientale est plus grande et plus lourde. La russo-européenne est noire et blanche. Celle de Iakoutie est un chien de traîneau blanc à taches, souvent aux yeux bleus.",
+		"maltese,bichon-frise,bolognese,coton-de-tulear,havanese": "Les petits chiens blancs se distinguent par le poil : le maltais raide et soyeux jusqu’au sol ; le frisé bouclé et toiletté en boule ; le bolonais duveteux et aéré ; le coton doux comme du coton. Le havanais est soyeux et ondulé et existe en beaucoup de couleurs.",
+		"shih-tzu,lhasa-apso,tibetan-terrier,pekingese": "Le shih tzu a la face courte et carrée ; le lhassa le museau plus long et le poil plus dur. Le terrier du Tibet est plus grand et plus hirsute. Le pékinois est bas, à la face plate et à la crinière.",
+		"yorkshire-terrier,australian-silky,biewer,australian-terrier": "Le poil du yorkie est long, soyeux, bleu acier et feu ; celui du silky plus court et ne touche pas le sol ; le biewer ajoute du blanc. Le terrier australien est plus trapu, à collerette et au poil dur.",
+		"cavalier,king-charles-spaniel,papillon,japanese-chin": "Le cavalier a le crâne plat et le museau court ; le king charles la tête bombée et la face plate et retroussée. Le papillon a de grandes oreilles en ailes de papillon. L’épagneul japonais a la face plate et les yeux écartés.",
+		"english-cocker,american-cocker,english-springer,welsh-springer,field-spaniel,sussex-spaniel": "Le cocker américain est le plus petit, à la tête bombée et au poil abondant. Le cocker anglais a le museau plus long. Le springer anglais est plus haut, foie ou noir avec du blanc ; le springer gallois rouge et blanc. Le field est long et bas ; le sussex bas, lourd et foie doré.",
+		"greyhound,whippet,italian-greyhound,galgo,magyar-agar": "D’abord la taille : greyhound grand, whippet moyen, petit lévrier italien toy. Le galgo a la tête plus longue et plus fine ; le magyar agár est plus trapu.",
+		"irish-wolfhound,deerhound": "Les deux sont grands et à poil dur. Le lévrier irlandais est plus lourd et plus puissant ; le lévrier écossais plus sec et plus proche du greyhound, le plus souvent gris-bleu.",
+		"saluki,afghan-hound,borzoi,sloughi,azawakh,kazakh-tazy": "L’afghan est couvert de longue soie, avec un toupet. Le barzoï a un long nez busqué et le poil soyeux. Le saluki est à poil ras avec des franges aux oreilles et à la queue ; le sloughi et l’azawakh n’ont pas de franges, et l’azawakh est très grand et très mince. Le tazy a les oreilles frangées et la queue en anneau.",
+		"pharaoh-hound,ibizan-hound,cirneco,podenco-canario": "Grandes oreilles dressées chez les quatre. Le podenco d’Ibiza est le plus grand, rouge et blanc ; le chien du pharaon est fauve-rouge uni aux yeux ambrés ; le cirneco est un petit pharaon ; le canario est entre les deux par la taille.",
+		"beagle,harrier,english-foxhound,american-foxhound,estonian-hound,beagle-harrier": "Même robe, taille différente : le beagle est petit, le harrier moyen, les foxhounds grands (l’américain plus haut et plus léger que l’anglais).",
+		"basset-hound,basset-artesien-normand,basset-bleu-de-gascogne,drever,westphalian-dachsbracke": "Le basset hound est le plus lourd, à la peau lâche et aux yeux tombants. L’artésien normand est plus léger, tricolore ou fauve. Le basset bleu est bleu moucheté. Le drever et le basset de Westphalie sont plus hauts sur pattes, avec une liste blanche.",
+		"pbgv,gbgv,basset-fauve,griffon-fauve,briquet-griffon-vendeen,grand-griffon-vendeen": "Les griffons vendéens grandissent avec leur nom : petit basset le plus petit, grand basset plus haut sur pattes, briquet moyen, grand griffon grand. Les bretons sont fauves : basset fauve bas, griffon fauve haut sur pattes.",
+		"bloodhound,black-and-tan-coonhound,hanover-hound": "Le chien de Saint-Hubert a des rides profondes et des yeux tombants. Le coonhound noir et feu est plus lisse, aux longues oreilles. Le limier de Hanovre est rouge bringé avec un masque.",
+		"bluetick-coonhound,american-english-coonhound,treeing-walker,redbone-coonhound,plott-hound": "Le bluetick est bleu foncé moucheté. L’american english est moucheté avec du blanc. Le treeing walker est blanc avec du noir et du feu. Le redbone est rouge uni ; le plott bringé.",
+		"vizsla,wirehaired-vizsla,rhodesian-ridgeback,redbone-coonhound": "Le vizsla est sec et or-rouille, à la truffe rouge. Le vizsla à poil dur a une barbe. Le ridgeback est plus grand, froment, avec la crête. Le redbone a de longues oreilles de chien courant.",
+		"weimaraner,german-shorthaired-pointer,pointer,braque-francais": "Le braque de Weimar est tout gris argent. Le braque allemand à poil court est foie ou moucheté de foie. Le pointer a le chanfrein concave et des taches sur fond blanc. Le braque français est moucheté de foie, aux oreilles plus longues.",
+		"irish-setter,irish-red-white-setter,english-setter,gordon-setter": "La couleur distingue les setters : rouge uni l’irlandais, rouge et blanc l’irlandais rouge et blanc, moucheté l’anglais, noir et feu le Gordon.",
+		"german-wirehaired-pointer,wirehaired-pointing-griffon,spinone,cesky-fousek,slovak-roughhaired-pointer,german-roughhaired-pointer": "Chiens d’arrêt à poil dur : le drahthaar est rouan foie et barbu ; le griffon Korthals plus hirsute, gris-marron ; le spinone grand, à l’expression douce, blanc ou rouan ; le fousek un rouan marron tchèque ; le slovaque rouan gris aux yeux ambrés.",
+		"large-munsterlander,small-munsterlander,german-longhaired-pointer": "Le grand münsterländer est noir et blanc ; le petit marron et blanc et plus petit ; le chien d’arrêt allemand à poil long est foie.",
+		"smooth-fox-terrier,wire-fox-terrier,jack-russell,parson-russell,rat-terrier,toy-fox-terrier": "Les fox-terriers sont carrés et plus hauts ; à poil lisse ou dur. Le Jack Russell est plus long que haut ; le parson est le russell haut sur pattes. Le rat terrier a de grandes oreilles et une robe pie ; le toy fox terrier est minuscule.",
+		"rat-terrier,teddy-roosevelt-terrier,american-hairless-terrier": "Le teddy roosevelt est un rat terrier court sur pattes ; l’american hairless n’a pas de poil.",
+		"airedale,welsh-terrier,lakeland-terrier,irish-terrier": "L’airedale est le grand ; le welsh un airedale plus petit ; le lakeland plus petit encore et en plus de couleurs. L’irlandais est tout rouge.",
+		"norwich-terrier,norfolk-terrier,cairn-terrier,border-terrier": "Le norwich a les oreilles dressées et le norfolk pliées. Le cairn est plus hirsute, à tête de renard. Le border a une tête de loutre.",
+		"west-highland,cairn-terrier,scottish-terrier,sealyham": "Le westie est blanc à tête ronde. Un cairn blanc a la face plus renard. Le scottish a la tête longue et est le plus souvent noir. Le sealyham est blanc aux oreilles pliées et à la longue barbe.",
+		"bernese,greater-swiss,entlebucher,appenzeller": "Le bouvier bernois est celui à poil long. Le grand bouvier suisse est grand et à poil court ; l’appenzellois moyen, la queue enroulée ; l’entlebucher le plus petit, souvent à queue courte.",
+		"mastiff,bullmastiff,dogue-de-bordeaux,cane-corso,neapolitan-mastiff,boerboel": "Le mastiff est énorme, au masque noir. Le bullmastiff est plus petit et compact. Le dogue de Bordeaux est rouge, à la tête énorme et sans masque noir. Le cane corso est athlétique, souvent noir ou gris. Le napolitain est drapé de plis. Le boerboel est carré et musclé.",
+		"pyrenean-mountain-dog,maremma,kuvasz,slovak-cuvac,tatra-shepherd": "Gardiens de montagne blancs : le montagne des Pyrénées a des doubles ergots et souvent des marques grises sur la tête. Le berger de Maremme est à poil dur, à tête d’ours. Le kuvasz est ondulé. Le tchouvatch et le berger des Tatras sont plus légers, le Tatras à la crinière épaisse.",
+		"pyrenean-mastiff,spanish-mastiff": "Le mâtin des Pyrénées est blanc à taches nettes, au poil plus long ; le mâtin espagnol est le plus souvent fauve ou bringé, à la peau plus lâche et plus lourde.",
+		"newfoundland,landseer": "Le terre-neuve est le plus souvent noir ; le landseer est blanc à taches noires et plus haut.",
+		"kangal,anatolian-shepherd,central-asian-shepherd,caucasian-shepherd": "Le kangal est fauve pâle au masque noir. Le berger d’Anatolie existe en plus de couleurs. Le berger d’Asie centrale est massif et à poil court ; le berger du Caucase a une robe épaisse comme un ours.",
+		"mioritic-shepherd,carpathian-shepherd,bucovina-shepherd,romanian-raven-shepherd": "Le mioritza est hirsute, blanc ou gris pâle ; le carpatin couleur loup ; le bucovine blanc à taches ; le corb noir.",
+		"komondor,puli,bergamasco,spanish-water-dog": "Poils cordés : le komondor est énorme et blanc ; le puli moyen et le plus souvent noir ; le bergamasco gris à plaques plates ; le chien d’eau espagnol laineux et plus petit.",
+		"poodle,portuguese-water-dog,lagotto,barbet,spanish-water-dog": "Chiens d’eau bouclés : le caniche est toiletté et élégant ; le portugais plus trapu, souvent en tonte lion ; le lagotto a la tête arrondie et des boucles denses ; le barbet une longue barbe et un poil laineux.",
+		"old-english-sheepdog,bearded-collie,polish-lowland-sheepdog,briard,tibetan-terrier": "Chiens hirsutes : le bobtail est massif, gris et blanc, sans queue. Le beardie est sec, au poil séparé par une raie. Le PON est compact et plus petit. Le briard est grand, aux doubles ergots. Le terrier du Tibet a des pieds en raquette.",
+		"chihuahua,russian-toy,prague-ratter,miniature-pinscher": "Le chihuahua a la tête bombée en pomme. Le petit chien russe est plus haut sur pattes, aux grandes oreilles (souvent frangées). Le ratier de Prague est un minuscule noir et feu à la tête plus ronde. Le pinscher nain est lisse et haut-perché.",
+		"brussels-griffon,griffon-belge,petit-brabancon,affenpinscher": "Les griffons belges partagent une face : rouge et à poil dur, c’est le bruxellois ; noir et à poil dur, le belge ; à poil court, le petit brabançon. L’affenpinscher est noir, plus hirsute, à tête de singe.",
+		"grand-bleu-de-gascogne,petit-bleu-de-gascogne,griffon-bleu-de-gascogne,basset-bleu-de-gascogne": "Les bleus de Gascogne diffèrent par la taille et le poil : grand, petit plus petit, griffon à poil dur, basset bas.",
+		"anglo-francais-tricolore,anglo-francais-blanc-noir,anglo-francais-blanc-orange,french-tricolour-hound,french-white-black-hound,french-white-orange-hound": "Les grands chiens d’ordre français se reconnaissent à la couleur : tricolore, blanc et noir ou blanc et orange. Les anglo-français sont plus trapus, au sang anglais.",
+		"swiss-hound,small-swiss-hound": "Les mêmes quatre couleurs : le petit chien courant suisse est celui qui est court sur pattes.",
+		"hanover-hound,bavarian-mountain-hound": "Les deux rouges au masque sombre. Le limier de Hanovre est plus lourd et ridé ; le chien de rouge de Bavière plus léger et plus agile.",
+		"istrian-shorthaired,istrian-coarsehaired": "Les deux blancs avec de l’orange : poil ras ou dur.",
+		"hamiltonstovare,finnish-hound,schillerstovare,smaland-hound": "Le hamiltonstövare et le chien courant finlandais sont tricolores à manteau noir et liste blanche. Le schillerstövare est noir et feu sans blanc. Le smålandsstövare est noir et feu et compact.",
+		"czechoslovakian-wolfdog,saarloos-wolfdog,siberian-husky": "Les chiens-loups sont plus grands et plus secs qu’un husky, aux yeux ambrés ; le husky a un masque et souvent les yeux bleus.",
+		"pointer,dalmatian": "Un chien blanc taché à poil court : le dalmatien est couvert de petites taches rondes ; le pointer a de plus grandes taches et le chanfrein concave."
+	}
+}

@@ -1,6 +1,8 @@
-// Every word Dog Breeds shows, in English, apart from the breeds' own names and notes (data/breeds.js). Other languages
-// would be ../lang/<code>.json, listed in the page's SiteLanguage.start (/js/language.js picks the language and looks
-// words up, as in every tool): see tools-src/dog-breeds/README.md.
+// @ts-check
+// Every word Dog Breeds shows, in English, apart from the breeds' own names and notes (data/breeds.js). The other
+// languages are ../lang/<code>.json (their words, and the breeds' and countries' names), listed in the page's
+// SiteLanguage.start (/js/language.js picks the language and looks words up, as in every tool): see
+// tools-src/dog-breeds/README.md.
 //
 // {name} in a text is filled in; { one, other } is picked by the number n ("=1": exactly one).
 
@@ -14,15 +16,11 @@ export const EN = {
 	settings: 'Settings',
 	how: 'How it works',
 	clean_exit: 'Exit clean view',
-	stat_learned: 'Learned',
 	stat_acc: 'Accuracy',
 	stat_streak: 'Streak',
 	stat_time: 'Time',
 	done: 'Done',
 	mode: 'Mode',
-	mode_study: 'Study',
-	mode_practice: 'Practice',
-	mode_test: 'Test',
 	set: 'Breeds',
 	answer: 'Answer by',
 	answer_choose: 'Picking',
@@ -34,9 +32,6 @@ export const EN = {
 	intro_title: 'Learn every dog breed',
 	intro_1:
 		'<b>387 breeds</b>: every breed the FCI recognises, every AKC breed, and a few common ones only the United Kennel Club lists. Start with <b>Popular</b> (60), then the <b>AKC</b>’s 206, then <b>Every breed</b>.',
-	intro_study: '<b>Study</b> the photos and what to look for, with the breeds each one is mixed up with.',
-	intro_practice: '<b>Practice</b> naming the breed in a photo. The wrong choices are its look-alikes, and the ones you miss come back.',
-	intro_test: '<b>Test</b> yourself on every breed in your selection, once each, against the clock.',
 	intro_2:
 		'Picking is easier than typing: switch <b>Answer by</b> in Settings when you’re ready. <b>Crosses</b> (Labradoodle, Cavapoo…) aren’t breeds: there you name the two parents.',
 	intro_3: 'Photos come from Wikimedia Commons and Flickr, each checked by eye, and load while you play. Your progress stays in this browser.',

@@ -1,3 +1,4 @@
+// @ts-check
 /* What Dog Breeds asks, and in what order. No page code: the unit tests import this directly.
  *
  *   pool()        the breeds in a set (Popular, AKC, Every breed) and group

@@ -1,0 +1,1500 @@
+{
+	"ui": {
+		"home_aria": "A SampleSize_1 kezdőlapja",
+		"sub": "Tanuld meg felismerni az összes fajtát",
+		"groups_aria": "Csoportok",
+		"groups_title": "Csoportok",
+		"tool_name": "Dog Breeds",
+		"settings": "Beállítások",
+		"how": "Hogyan működik",
+		"clean_exit": "Kilépés a tiszta nézetből",
+		"stat_acc": "Pontosság",
+		"stat_streak": "Sorozat",
+		"stat_time": "Idő",
+		"done": "Kész",
+		"mode": "Mód",
+		"set": "Fajták",
+		"answer": "Válasz módja",
+		"answer_choose": "Választás",
+		"answer_type": "Begépelés",
+		"restart": "Újrakezdés",
+		"clean_view": "Tiszta nézet",
+		"credit": "Fotók: Wikimedia Commons és Flickr, mindegyik szemmel ellenőrizve, a fotós nevével a képen (csak szabad licencek), közvetlenül onnan betöltve, ahol vannak; a Flickr-fotók az Openverse-en keresztül. Fajták: az FCI nómenklatúrája, az AKC fajtalistája és 2025-ös rangsora, valamint a UKC. A neveket, a csoportokat és a jegyzeteket ehhez az eszközhöz írtuk. Készítette: @samplesize_1.",
+		"intro_title": "Tanuld meg az összes kutyafajtát",
+		"intro_1": "<b>387 fajta</b>: minden fajta, amelyet az FCI elismer, minden AKC-fajta, és néhány gyakori, amelyet csak a United Kennel Club tart nyilván. Kezdd a <b>Népszerű</b> fajtákkal (60), aztán az <b>AKC</b> 206 fajtájával, aztán <b>Minden fajtával</b>.",
+		"intro_2": "A választás könnyebb a begépelésnél: állítsd át a <b>Válasz módját</b> a Beállításokban, ha készen állsz. A <b>Keverékek</b> (Labradoodle, Cavapoo…) nem fajták: ott a két szülőt nevezed meg.",
+		"intro_3": "A fotók a Wikimedia Commonsról és a Flickrről jönnek, mindegyik szemmel ellenőrizve, és játék közben töltődnek be. A haladásod ebben a böngészőben marad.",
+		"start": "Kezdés",
+		"key_space": "Space",
+		"set.popular": "Népszerű",
+		"set.akc": "AKC",
+		"set.every": "Minden fajta",
+		"set.crosses": "Keverékek",
+		"set_hint.popular": "A {n} fajta, amellyel a legvalószínűbb, hogy találkozol: az AKC 2025-ös top 50-e, és még tíz, amely világszerte gyakori.",
+		"set_hint.akc": "Mind a {n} fajta, amelyet az American Kennel Club elismer (a collie-ja mindkét szőrváltozat, kettőként tanítva).",
+		"set_hint.every": "Mind a {n}: minden FCI-fajta, minden AKC-fajta, és hét gyakori UKC-fajta, például a pitbull.",
+		"set_hint.crosses": "{n} divatos keverék. Nem fajták, és túl változatosak ahhoz, hogy fotóról megnevezd őket, ezért a két szülőfajtájukat nevezed meg.",
+		"set_title.popular": "A {n} népszerű fajta",
+		"set_title.akc": "A {n} AKC-fajta",
+		"set_title.every": "Mind a {n} fajta",
+		"group_title": "{group}: {n}",
+		"crosses_title": "{n} divatos keverék",
+		"group.herding": "Juhász- és pásztorkutyák",
+		"group.pinscher": "Pinscherek és schnauzerek",
+		"group.mastiff": "Masztiffok és havasi kutyák",
+		"group.terrier": "Terrierek",
+		"group.spitz": "Spiccek és ősi típusok",
+		"group.scent": "Kopók",
+		"group.pointer": "Vizslák és szetterek",
+		"group.retriever": "Retrieverek és spánielek",
+		"group.companion": "Társ- és törpekutyák",
+		"group.sighthound": "Agarak",
+		"kind.herding": "juhászkutya",
+		"kind.pinscher": "pinscher vagy schnauzer",
+		"kind.mastiff": "masztiff vagy havasi kutya",
+		"kind.terrier": "terrier",
+		"kind.spitz": "spicc vagy ősi típusú kutya",
+		"kind.scent": "kopó",
+		"kind.pointer": "vizsla vagy szetter",
+		"kind.retriever": "retriever, spániel vagy vízikutya",
+		"kind.companion": "társkutya",
+		"kind.sighthound": "agár",
+		"size.T": "Törpe",
+		"size.S": "Kicsi",
+		"size.M": "Közepes",
+		"size.L": "Nagy",
+		"size.G": "Óriás",
+		"all_groups": "Minden csoport",
+		"all_crosses": "Minden keverék",
+		"rail_path": "A csoportok az FCI-éit követik: az ugyanarra a munkára tenyésztett kutyák általában hasonlítanak egymásra.",
+		"rail_crosses": "Két fajta első keresztezései, a szüleikről elnevezve.",
+		"mode_hint.study": "Böngészd a fajtákat. Koppints egyre a fotóiért, azért, hogy mire figyelj, és a hasonló fajtákért.",
+		"mode_hint.practice": "Nevezd meg a fajtát minden fotón. A még nem tanult fajták jönnek a legtöbbször, és a hibák visszajönnek.",
+		"mode_hint.test": "Mindegyik fajta ({n}) egyszer, időre, segítség nélkül. A legjobb eredményed megmarad.",
+		"mode_hint_crosses.study": "Böngészd a keverékeket. Koppints egyre, és látod a két szülőfajtáját.",
+		"mode_hint_crosses.practice": "Nevezd meg minden keverék két szülőfajtáját. A hibák visszajönnek.",
+		"mode_hint_crosses.test": "Mindegyik keverék ({n}) egyszer, időre. A legjobb eredményed megmarad.",
+		"answer_hint.choose": "Válassz négy közül. A rossz válaszok a hasonló fajták, ha vannak.",
+		"answer_hint.type": "Gépeld be a nevet. A többi név is jó, és egy hosszú névben egy kis elírás is.",
+		"answer_hint_crosses": "A keverékeknél mindig választasz: négy szülőpár közül.",
+		"keys_study": "<kbd>←</kbd> <kbd>→</kbd> előző és következő fajta · <kbd>Space</kbd> következő fotó · <kbd>B</kbd> vissza az összeshez · <kbd>P</kbd> gyakorlás",
+		"keys_choose": "<kbd>1</kbd>–<kbd>4</kbd> választás · <kbd>Space</kbd> tovább",
+		"keys_type": "<kbd>Enter</kbd> ellenőrzés · <kbd>Space</kbd> tovább",
+		"best_test": "Legjobb teszt itt: <b>{score}/{total}</b>, idő: {time}",
+		"no_test": "Itt még nem volt teszt.",
+		"which_breed": "Melyik fajta ez?",
+		"pick_meta": "Válaszd ki a nevét",
+		"type_meta": "Gépeld be a nevét",
+		"type_ph": "A fajta neve",
+		"type_aria": "A fajta neve",
+		"check": "Ellenőrzés",
+		"hint": "Segítség",
+		"hint_1": "{kind} · méret: {size} · származás: {country}",
+		"show_answer": "Mutasd a választ",
+		"skip": "Kihagyás",
+		"which_one": "Pontosan melyik: {word}?",
+		"be_specific": "Több fajtát is így hívnak: nevezd meg, melyiket",
+		"could_be": "Lehet: {names}.",
+		"cross_ask": "Melyik két fajtából lesz ez: {name}?",
+		"cross_meta": "Válaszd ki a szüleit",
+		"cross_short": "Divatos keverék",
+		"cross_note": "{name}: két fajta első keresztezése, nem önálló fajta: a kölykök különbözők, még egy alomban is.",
+		"again": "újra",
+		"n_of": "{i}/{n}",
+		"correct": "Helyes",
+		"correct_spelled": "Helyes, így írják: {name}",
+		"correct_hinted": "Helyes, segítséggel",
+		"not_quite": "Nem egészen",
+		"the_answer": "A válasz",
+		"you_said": "Ezt mondtad: {name}",
+		"you_said_short": "ezt mondtad: {name}",
+		"not_a_breed": "„{text}”: nem ismerünk ilyen fajtát",
+		"that_was": "{name}: {note}",
+		"to_come_back": {
+			"one": "{n} jön még vissza",
+			"other": "{n} jön még vissza"
+		},
+		"also_called": "Más néven: {names}",
+		"next": "Tovább",
+		"test_was": "Ez volt az",
+		"result": "eredmény",
+		"perfect": "Hibátlan!",
+		"score_line": "{score}/{total} helyes",
+		"in_time": "idő: {time}",
+		"new_best": "új csúcs",
+		"skipped_n": {
+			"one": "{n} fotó nem töltődött be",
+			"other": "{n} fotó nem töltődött be"
+		},
+		"missed_below": "Az elrontottak lent vannak. Koppints egyre, hogy tanulmányozd.",
+		"nothing_missed": "Nem rontottál el semmit.",
+		"score": "Pontszám",
+		"time": "Idő",
+		"skipped": "kihagyva",
+		"study_it": "Ennek a fajtának a tanulmányozása",
+		"try_again": "Újra",
+		"study_tip": "Koppints egy fajtára, hogy közelről lásd. A pipával jelöltek megtanultak: kétszer egymás után helyes a gyakorlásban, vagy helyes egy tesztben.",
+		"crosses_tip": "Koppints egy keverékre, hogy lásd a szüleit.",
+		"learned_n": "{n}/{total} megtanulva",
+		"look_for": "Mire figyelj",
+		"mixed_up_with": "Könnyen összekeverhető ezekkel",
+		"wikipedia": "Bővebben a Wikipédián",
+		"all_breeds": "Minden fajta",
+		"prev_breed": "Előző",
+		"next_breed": "Következő",
+		"practise_these": "Ezek gyakorlása",
+		"fci_no": "FCI {n}",
+		"akc_rank": "AKC #{n} (2025)",
+		"akc_new": "AKC, új 2026-ban",
+		"ukc": "UKC",
+		"nothing_here": "Itt nincs fajta",
+		"nothing_here_meta": "Ebben a készletben nincs fajta ebben a csoportban. Válassz másik csoportot vagy készletet.",
+		"photo_loading": "Fotó betöltése",
+		"photo_alt": "Kutya: {name}",
+		"photo_alt_quiz": "Egy megnevezendő kutya",
+		"photo_prev": "Előző fotó",
+		"photo_next": "Következő fotó",
+		"photo_credit": "Fotó: {who}{licence} · {src}",
+		"photo_credit_src": "Fotó{licence} · {src}",
+		"commons": "Wikimedia Commons",
+		"flickr": "Flickr",
+		"no_photo": "Egy fotó sem töltődött be",
+		"no_photo_title": "Nincs fotó"
+	},
+	"breeds": {
+		"groenendael": [
+			"Belga juhászkutya (groenendael)",
+			"Groenendael"
+		],
+		"tervuren": [
+			"Belga juhászkutya (tervueren)",
+			"Tervueren"
+		],
+		"malinois": [
+			"Belga juhászkutya (malinois)",
+			"Malinois"
+		],
+		"laekenois": [
+			"Belga juhászkutya (laekenois)",
+			"Laekenois"
+		],
+		"old-english-sheepdog": [
+			"Bobtail",
+			"Óangol juhászkutya"
+		],
+		"cardigan-corgi": [
+			"Welsh corgi cardigan"
+		],
+		"pembroke-corgi": [
+			"Welsh corgi pembroke"
+		],
+		"beauceron": [
+			"Beauce-i juhászkutya",
+			"Beauceron"
+		],
+		"catalan-sheepdog": [
+			"Katalán juhászkutya"
+		],
+		"shetland-sheepdog": [
+			"Shetlandi juhászkutya",
+			"Sheltie"
+		],
+		"portuguese-sheepdog": [
+			"Portugál juhászkutya"
+		],
+		"pyrenean-shepherd": [
+			"Pireneusi juhászkutya"
+		],
+		"slovak-cuvac": [
+			"Szlovák csuvacs"
+		],
+		"rough-collie": [
+			"Hosszú szőrű skót juhászkutya",
+			"Collie"
+		],
+		"german-shepherd": [
+			"Németjuhász kutya",
+			"Németjuhász"
+		],
+		"bouvier-des-ardennes": [
+			"Ardenneki bouvier"
+		],
+		"berger-picard": [
+			"Pikárdiai juhászkutya"
+		],
+		"bouvier-des-flandres": [
+			"Flandriai bouvier"
+		],
+		"bergamasco": [
+			"Bergamói juhászkutya"
+		],
+		"maremma": [
+			"Maremmai juhászkutya"
+		],
+		"dutch-shepherd": [
+			"Holland juhászkutya"
+		],
+		"polish-lowland-sheepdog": [
+			"Lengyel alföldi juhászkutya"
+		],
+		"tatra-shepherd": [
+			"Lengyel tátrai juhászkutya"
+		],
+		"bearded-collie": [
+			"Szakállas collie"
+		],
+		"croatian-sheepdog": [
+			"Horvát juhászkutya"
+		],
+		"australian-cattle-dog": [
+			"Ausztrál pásztorkutya"
+		],
+		"australian-kelpie": [
+			"Ausztrál kelpie"
+		],
+		"smooth-collie": [
+			"Rövid szőrű skót juhászkutya"
+		],
+		"saarloos-wolfdog": [
+			"Saarloos farkaskutya"
+		],
+		"majorca-shepherd": [
+			"Mallorcai juhászkutya"
+		],
+		"south-russian-shepherd": [
+			"Dél-orosz juhászkutya"
+		],
+		"czechoslovakian-wolfdog": [
+			"Csehszlovák farkaskutya"
+		],
+		"australian-shepherd": [
+			"Ausztrál juhászkutya"
+		],
+		"white-swiss-shepherd": [
+			"Fehér svájci juhászkutya"
+		],
+		"mioritic-shepherd": [
+			"Román mioritic juhászkutya"
+		],
+		"carpathian-shepherd": [
+			"Román kárpáti juhászkutya"
+		],
+		"stumpy-tail-cattle-dog": [
+			"Ausztrál csonkafarkú pásztorkutya"
+		],
+		"bohemian-shepherd": [
+			"Cseh juhászkutya"
+		],
+		"mini-american-shepherd": [
+			"Miniatűr amerikai juhászkutya"
+		],
+		"austrian-pinscher": [
+			"Osztrák pinscher"
+		],
+		"giant-schnauzer": [
+			"Óriás schnauzer"
+		],
+		"standard-schnauzer": [
+			"Közép schnauzer"
+		],
+		"miniature-schnauzer": [
+			"Törpe schnauzer"
+		],
+		"german-pinscher": [
+			"Német pinscher"
+		],
+		"miniature-pinscher": [
+			"Törpe pinscher"
+		],
+		"dutch-smoushond": [
+			"Holland smoushond"
+		],
+		"black-russian-terrier": [
+			"Fekete orosz terrier"
+		],
+		"bernese": [
+			"Berni pásztorkutya"
+		],
+		"appenzeller": [
+			"Appenzelli havasi kutya"
+		],
+		"entlebucher": [
+			"Entlebuchi havasi kutya"
+		],
+		"newfoundland": [
+			"Új-fundlandi"
+		],
+		"greater-swiss": [
+			"Nagy svájci havasi kutya"
+		],
+		"st-bernard": [
+			"Bernáthegyi"
+		],
+		"spanish-mastiff": [
+			"Spanyol masztiff"
+		],
+		"pyrenean-mastiff": [
+			"Pireneusi masztiff"
+		],
+		"dogue-de-bordeaux": [
+			"Bordeaux-i dog"
+		],
+		"pyrenean-mountain-dog": [
+			"Pireneusi hegyi kutya"
+		],
+		"bulldog": [
+			"Angol bulldog"
+		],
+		"estrela-mountain-dog": [
+			"Estrela-hegyi kutya"
+		],
+		"neapolitan-mastiff": [
+			"Nápolyi masztiff"
+		],
+		"tibetan-mastiff": [
+			"Tibeti masztiff"
+		],
+		"great-dane": [
+			"Német dog"
+		],
+		"ca-de-bou": [
+			"Mallorcai masztiff",
+			"Ca de bou"
+		],
+		"mastiff": [
+			"Angol masztiff"
+		],
+		"karst-shepherd": [
+			"Karszti juhászkutya"
+		],
+		"dogo-argentino": [
+			"Argentin dog"
+		],
+		"caucasian-shepherd": [
+			"Kaukázusi juhászkutya"
+		],
+		"kangal": [
+			"Kangal juhászkutya"
+		],
+		"central-asian-shepherd": [
+			"Közép-ázsiai juhászkutya"
+		],
+		"danish-swedish-farmdog": [
+			"Dán–svéd tanyasi kutya"
+		],
+		"bucovina-shepherd": [
+			"Román bukovinai juhászkutya"
+		],
+		"continental-bulldog": [
+			"Kontinentális bulldog"
+		],
+		"romanian-raven-shepherd": [
+			"Román corb juhászkutya"
+		],
+		"australian-terrier": [
+			"Ausztrál terrier"
+		],
+		"smooth-fox-terrier": [
+			"Sima szőrű foxterrier"
+		],
+		"english-toy-terrier": [
+			"Angol toy terrier"
+		],
+		"wheaten-terrier": [
+			"Ír lágy szőrű búzaszínű terrier"
+		],
+		"scottish-terrier": [
+			"Skót terrier"
+		],
+		"german-hunting-terrier": [
+			"Német vadászterrier"
+		],
+		"irish-terrier": [
+			"Ír terrier"
+		],
+		"wire-fox-terrier": [
+			"Drótszőrű foxterrier"
+		],
+		"australian-silky": [
+			"Ausztrál selyemszőrű terrier"
+		],
+		"cesky-terrier": [
+			"Cseh terrier"
+		],
+		"japanese-terrier": [
+			"Japán terrier"
+		],
+		"american-staffordshire": [
+			"Amerikai staffordshire terrier"
+		],
+		"glen-of-imaal": [
+			"Ír glen of imaal terrier"
+		],
+		"brazilian-terrier": [
+			"Brazil terrier"
+		],
+		"miniature-bull-terrier": [
+			"Törpe bullterrier"
+		],
+		"valencian-terrier": [
+			"Valenciai terrier"
+		],
+		"andalusian-terrier": [
+			"Andalúz terrier"
+		],
+		"american-hairless-terrier": [
+			"Amerikai szőrtelen terrier"
+		],
+		"toy-fox-terrier": [
+			"Toy foxterrier"
+		],
+		"pit-bull": [
+			"Amerikai pitbullterrier",
+			"Pitbull"
+		],
+		"american-bully": [
+			"Amerikai bully"
+		],
+		"dachshund": [
+			"Tacskó"
+		],
+		"swedish-vallhund": [
+			"Svéd vallhund"
+		],
+		"karelian-bear-dog": [
+			"Karéliai medvekutya"
+		],
+		"finnish-spitz": [
+			"Finn spicc"
+		],
+		"ibizan-hound": [
+			"Ibizai kopó"
+		],
+		"portuguese-podengo": [
+			"Portugál podengo"
+		],
+		"keeshond": [
+			"Farkasspicc",
+			"Keeshond"
+		],
+		"pomeranian": [
+			"Törpespicc",
+			"Pomerániai törpespicc"
+		],
+		"german-spitz": [
+			"Német spicc"
+		],
+		"swedish-lapphund": [
+			"Svéd lapphund"
+		],
+		"finnish-lapphund": [
+			"Finn lapphund"
+		],
+		"volpino": [
+			"Olasz volpino"
+		],
+		"canadian-eskimo-dog": [
+			"Kanadai eszkimó kutya"
+		],
+		"samoyed": [
+			"Szamojéd"
+		],
+		"xoloitzcuintle": [
+			"Mexikói szőrtelen kutya"
+		],
+		"norwegian-buhund": [
+			"Norvég buhund"
+		],
+		"norwegian-elkhound": [
+			"Norvég szürke jávorszarvas-kutya"
+		],
+		"alaskan-malamute": [
+			"Alaszkai malamut"
+		],
+		"pharaoh-hound": [
+			"Fáraókutya"
+		],
+		"akita": [
+			"Akita inu"
+		],
+		"japanese-spitz": [
+			"Japán spicc"
+		],
+		"lundehund": [
+			"Norvég lundehund"
+		],
+		"black-norwegian-elkhound": [
+			"Fekete norvég jávorszarvas-kutya"
+		],
+		"siberian-husky": [
+			"Szibériai husky"
+		],
+		"canaan-dog": [
+			"Kánaáni kutya"
+		],
+		"greenland-dog": [
+			"Grönlandi kutya"
+		],
+		"lapponian-herder": [
+			"Lapp rénszarvaspásztor kutya"
+		],
+		"icelandic-sheepdog": [
+			"Izlandi juhászkutya"
+		],
+		"russo-european-laika": [
+			"Orosz-európai lajka"
+		],
+		"east-siberian-laika": [
+			"Kelet-szibériai lajka"
+		],
+		"west-siberian-laika": [
+			"Nyugat-szibériai lajka"
+		],
+		"peruvian-hairless": [
+			"Perui szőrtelen kutya"
+		],
+		"podenco-canario": [
+			"Kanári-szigeteki kopó"
+		],
+		"jindo": [
+			"Koreai jindo"
+		],
+		"american-akita": [
+			"Amerikai akita"
+		],
+		"taiwan-dog": [
+			"Tajvani kutya"
+		],
+		"thai-bangkaew": [
+			"Thai bangkaew"
+		],
+		"yakutian-laika": [
+			"Jakut lajka"
+		],
+		"american-eskimo": [
+			"Amerikai eszkimó kutya"
+		],
+		"alaskan-klee-kai": [
+			"Alaszkai klee kai"
+		],
+		"carolina-dog": [
+			"Karolinai kutya"
+		],
+		"finnish-hound": [
+			"Finn kopó"
+		],
+		"polish-hound": [
+			"Lengyel kopó"
+		],
+		"swiss-hound": [
+			"Svájci kopó"
+		],
+		"small-swiss-hound": [
+			"Kis svájci kopó"
+		],
+		"styrian-hound": [
+			"Stájer szálkás szőrű kopó"
+		],
+		"brandlbracke": [
+			"Osztrák fekete-cser kopó"
+		],
+		"tyrolean-hound": [
+			"Tiroli kopó"
+		],
+		"bloodhound": [
+			"Szent Hubertus-kutya",
+			"Bloodhound"
+		],
+		"westphalian-dachsbracke": [
+			"Vesztfáliai tacskókopó"
+		],
+		"smaland-hound": [
+			"Smålandi kopó"
+		],
+		"rhodesian-ridgeback": [
+			"Rhodesiai ridgeback"
+		],
+		"serbian-hound": [
+			"Szerb kopó"
+		],
+		"istrian-shorthaired": [
+			"Isztriai rövid szőrű kopó"
+		],
+		"istrian-coarsehaired": [
+			"Isztriai durva szőrű kopó"
+		],
+		"dalmatian": [
+			"Dalmata"
+		],
+		"posavac": [
+			"Szávamenti kopó"
+		],
+		"barak": [
+			"Bosnyák durva szőrű kopó"
+		],
+		"english-foxhound": [
+			"Angol foxhound"
+		],
+		"segugio-italiano": [
+			"Olasz kopó",
+			"Segugio italiano"
+		],
+		"dunker": [
+			"Norvég kopó"
+		],
+		"sabueso-espanol": [
+			"Spanyol kopó"
+		],
+		"hanover-hound": [
+			"Hannoveri véreb"
+		],
+		"hellenic-hound": [
+			"Görög kopó"
+		],
+		"bavarian-mountain-hound": [
+			"Bajor hegyi véreb"
+		],
+		"french-tricolour-hound": [
+			"Francia trikolor kopó"
+		],
+		"french-white-black-hound": [
+			"Francia fehér-fekete kopó"
+		],
+		"serbian-tricolour-hound": [
+			"Szerb trikolor kopó"
+		],
+		"transylvanian-hound": [
+			"Erdélyi kopó"
+		],
+		"slovak-hound": [
+			"Szlovák kopó"
+		],
+		"alpine-dachsbracke": [
+			"Alpesi tacskókopó"
+		],
+		"hygen-hound": [
+			"Hygen kopó"
+		],
+		"halden-hound": [
+			"Halden kopó"
+		],
+		"brazilian-tracker": [
+			"Brazil nyomkereső kopó"
+		],
+		"montenegrin-hound": [
+			"Montenegrói hegyi kopó"
+		],
+		"otterhound": [
+			"Vidrakopó",
+			"Otterhound"
+		],
+		"german-hound": [
+			"Német kopó"
+		],
+		"black-and-tan-coonhound": [
+			"Fekete-cser mosómedvekopó"
+		],
+		"american-foxhound": [
+			"Amerikai foxhound"
+		],
+		"french-white-orange-hound": [
+			"Francia fehér-narancs kopó"
+		],
+		"anglo-francais-tricolore": [
+			"Nagy angol-francia trikolor kopó"
+		],
+		"anglo-francais-blanc-noir": [
+			"Nagy angol-francia fehér-fekete kopó"
+		],
+		"anglo-francais-blanc-orange": [
+			"Nagy angol-francia fehér-narancs kopó"
+		],
+		"gonczy-polski": [
+			"Lengyel vadászkutya"
+		],
+		"estonian-hound": [
+			"Észt kopó"
+		],
+		"sabueso-fino-colombiano": [
+			"Kolumbiai fino kopó"
+		],
+		"american-english-coonhound": [
+			"Amerikai angol mosómedvekopó"
+		],
+		"pointer": [
+			"Angol pointer"
+		],
+		"english-setter": [
+			"Angol szetter"
+		],
+		"gordon-setter": [
+			"Gordon szetter"
+		],
+		"vizsla": [
+			"Rövid szőrű magyar vizsla",
+			"Magyar vizsla"
+		],
+		"burgos-pointer": [
+			"Burgosi vizsla"
+		],
+		"brittany": [
+			"Breton spániel"
+		],
+		"german-wirehaired-pointer": [
+			"Német drótszőrű vizsla"
+		],
+		"weimaraner": [
+			"Weimari vizsla"
+		],
+		"small-munsterlander": [
+			"Kis münsterlandi vizsla"
+		],
+		"blue-picardy-spaniel": [
+			"Pikárdiai kék spániel"
+		],
+		"wirehaired-pointing-griffon": [
+			"Drótszőrű griffon (Korthals)"
+		],
+		"picardy-spaniel": [
+			"Pikárdiai spániel"
+		],
+		"pont-audemer-spaniel": [
+			"Pont-audemeri spániel"
+		],
+		"german-longhaired-pointer": [
+			"Német hosszú szőrű vizsla"
+		],
+		"large-munsterlander": [
+			"Nagy münsterlandi vizsla"
+		],
+		"german-shorthaired-pointer": [
+			"Német rövid szőrű vizsla"
+		],
+		"irish-setter": [
+			"Ír vörös szetter"
+		],
+		"braque-francais": [
+			"Francia vizsla"
+		],
+		"spinone": [
+			"Olasz spinone"
+		],
+		"french-spaniel": [
+			"Francia spániel"
+		],
+		"ariege-pointer": [
+			"Ariège-i vizsla"
+		],
+		"braque-bourbonnais": [
+			"Bourbonnais-i vizsla"
+		],
+		"braque-auvergne": [
+			"Auvergne-i vizsla"
+		],
+		"portuguese-pointer": [
+			"Portugál vizsla"
+		],
+		"bracco-italiano": [
+			"Olasz vizsla"
+		],
+		"drentsche-patrijshond": [
+			"Drentsei fogolyvizsla"
+		],
+		"german-roughhaired-pointer": [
+			"Német szálkás szőrű vizsla"
+		],
+		"wirehaired-vizsla": [
+			"Drótszőrű magyar vizsla"
+		],
+		"cesky-fousek": [
+			"Cseh szakállas vizsla"
+		],
+		"old-danish-pointer": [
+			"Ó-dán vizsla"
+		],
+		"slovak-roughhaired-pointer": [
+			"Szlovák drótszőrű vizsla"
+		],
+		"irish-red-white-setter": [
+			"Ír vörös-fehér szetter"
+		],
+		"english-cocker": [
+			"Angol cocker spániel"
+		],
+		"portuguese-water-dog": [
+			"Portugál vízikutya"
+		],
+		"german-spaniel": [
+			"Német fürjészeb"
+		],
+		"clumber-spaniel": [
+			"Clumber spániel"
+		],
+		"curly-coated-retriever": [
+			"Göndör szőrű retriever"
+		],
+		"flat-coated-retriever": [
+			"Sima szőrű retriever"
+		],
+		"field-spaniel": [
+			"Field spániel"
+		],
+		"irish-water-spaniel": [
+			"Ír vízispániel"
+		],
+		"english-springer": [
+			"Angol springer spániel"
+		],
+		"welsh-springer": [
+			"Welsh springer spániel"
+		],
+		"sussex-spaniel": [
+			"Sussex spániel"
+		],
+		"american-cocker": [
+			"Amerikai cocker spániel"
+		],
+		"american-water-spaniel": [
+			"Amerikai vízispániel"
+		],
+		"toller": [
+			"Új-skóciai vadkacsavadász retriever"
+		],
+		"spanish-water-dog": [
+			"Spanyol vízikutya"
+		],
+		"boykin": [
+			"Boykin spániel"
+		],
+		"maltese": [
+			"Máltai selyemkutya"
+		],
+		"brussels-griffon": [
+			"Brüsszeli griffon"
+		],
+		"griffon-belge": [
+			"Belga griffon"
+		],
+		"petit-brabancon": [
+			"Kis brabanti griffon"
+		],
+		"french-bulldog": [
+			"Francia bulldog"
+		],
+		"king-charles-spaniel": [
+			"King Charles spániel"
+		],
+		"cavalier": [
+			"Cavalier King Charles spániel"
+		],
+		"poodle": [
+			"Uszkár"
+		],
+		"bolognese": [
+			"Bolognai pincs"
+		],
+		"japanese-chin": [
+			"Japán csin"
+		],
+		"pekingese": [
+			"Pekingi palotakutya"
+		],
+		"tibetan-terrier": [
+			"Tibeti terrier"
+		],
+		"tibetan-spaniel": [
+			"Tibeti spániel"
+		],
+		"lowchen": [
+			"Kis oroszlánkutya"
+		],
+		"havanese": [
+			"Havannai pincs"
+		],
+		"pug": [
+			"Mopsz"
+		],
+		"chinese-crested": [
+			"Kínai meztelen kutya"
+		],
+		"russian-toy": [
+			"Orosz toy"
+		],
+		"prague-ratter": [
+			"Prágai patkányfogó"
+		],
+		"bolonka": [
+			"Orosz színes bolonka"
+		],
+		"greyhound": [
+			"Angol agár"
+		],
+		"irish-wolfhound": [
+			"Ír farkaskutya"
+		],
+		"deerhound": [
+			"Skót szarvasagár"
+		],
+		"sloughi": [
+			"Arab agár",
+			"Sloughi"
+		],
+		"borzoi": [
+			"Orosz agár",
+			"Borzoj"
+		],
+		"italian-greyhound": [
+			"Olasz agár"
+		],
+		"afghan-hound": [
+			"Afgán agár"
+		],
+		"magyar-agar": [
+			"Magyar agár"
+		],
+		"saluki": [
+			"Perzsa agár",
+			"Saluki"
+		],
+		"galgo": [
+			"Spanyol agár"
+		],
+		"polish-greyhound": [
+			"Lengyel agár"
+		],
+		"kazakh-tazy": [
+			"Kazah tazi"
+		],
+		"anatolian-shepherd": [
+			"Anatóliai juhászkutya"
+		],
+		"american-bulldog": [
+			"Amerikai bulldog"
+		],
+		"catahoula": [
+			"Catahoulai leopárdkutya"
+		]
+	},
+	"countries": {
+		"Belgium": "Belgium",
+		"Great Britain": "Nagy-Britannia",
+		"France": "Franciaország",
+		"Hungary": "Magyarország",
+		"Spain": "Spanyolország",
+		"Portugal": "Portugália",
+		"Slovakia": "Szlovákia",
+		"Germany": "Németország",
+		"Italy": "Olaszország",
+		"Netherlands": "Hollandia",
+		"Poland": "Lengyelország",
+		"Croatia": "Horvátország",
+		"Australia": "Ausztrália",
+		"Russia": "Oroszország",
+		"Czechoslovakia": "Csehszlovákia",
+		"United States": "Egyesült Államok",
+		"Switzerland": "Svájc",
+		"Romania": "Románia",
+		"England": "Anglia",
+		"Czechia": "Csehország",
+		"Austria": "Ausztria",
+		"North Macedonia": "Észak-Macedónia",
+		"Serbia": "Szerbia",
+		"Canada": "Kanada",
+		"Brazil": "Brazília",
+		"Tibet (China)": "Tibet (Kína)",
+		"Morocco": "Marokkó",
+		"Japan": "Japán",
+		"Slovenia": "Szlovénia",
+		"Argentina": "Argentína",
+		"China": "Kína",
+		"Denmark": "Dánia",
+		"Turkey": "Törökország",
+		"Uruguay": "Uruguay",
+		"Bosnia and Herzegovina": "Bosznia-Hercegovina",
+		"Sweden": "Svédország",
+		"Ireland": "Írország",
+		"Central Africa": "Közép-Afrika",
+		"Finland": "Finnország",
+		"Mexico": "Mexikó",
+		"Norway": "Norvégia",
+		"Malta": "Málta",
+		"Israel": "Izrael",
+		"Greenland": "Grönland",
+		"Iceland": "Izland",
+		"Peru": "Peru",
+		"South Korea": "Dél-Korea",
+		"Thailand": "Thaiföld",
+		"Taiwan": "Tajvan",
+		"Indonesia": "Indonézia",
+		"South Africa": "Dél-Afrika",
+		"Greece": "Görögország",
+		"Montenegro": "Montenegró",
+		"Estonia": "Észtország",
+		"Colombia": "Kolumbia",
+		"Mediterranean": "Földközi-tenger vidéke",
+		"Cuba": "Kuba",
+		"Madagascar": "Madagaszkár",
+		"Afghanistan": "Afganisztán",
+		"Middle East": "Közel-Kelet",
+		"Mali": "Mali",
+		"Kazakhstan": "Kazahsztán"
+	},
+	"notes": {
+		"groenendael": "A hosszú szőrű fekete belga juhászkutya: egyszínű fekete szőrzet nagy gallérral, álló fülek és finom, elegáns fej.",
+		"tervuren": "A hosszú szőrű őzbarna belga juhászkutya: fekete szőrvégű mahagóni szőrzet, fekete maszk és dús gallér.",
+		"malinois": "A rövid szőrű őzbarna belga juhászkutya: száraz, négyszögletes és magas lábú, fekete maszkkal és álló fülekkel. Könnyebb a németjuhásznál, a háta egyenes.",
+		"laekenois": "A durva szőrű belga juhászkutya: kócos, érdes őzbarna szőr és szakállas pofa ugyanazon a szikár testen.",
+		"old-english-sheepdog": "Nagy, bozontos szürke-fehér kutya, a szőr a szemébe lóg; körte alakú teste a farnál magasabb, mint a marnál.",
+		"cardigan-corgi": "Hosszú, alacsony corgi hosszú rókafarokkal, nagy, lekerekített fülekkel, gyakran kék merle vagy csíkos.",
+		"pembroke-corgi": "Rövid lábú vörös-fehér terelő hegyes álló fülekkel, általában farok nélkül. A cardigannek hosszú farka van.",
+		"beauceron": "Nagy fekete-cser francia juhászkutya cser „piros zoknikkal” és dupla farkaskarommal a hátsó lábán.",
+		"komondor": "Óriási fehér őrzőkutya, fejétől a farkáig hosszú, nemezes zsinórok borítják, mint egy járó felmosó.",
+		"kuvasz": "Nagy, hófehér magyar őrzőkutya hullámos szőrrel és sötét szemű, ék alakú fejjel.",
+		"puli": "Közepes magyar pásztorkutya zsinóros szőrrel, többnyire fekete. Sokkal kisebb a fehér komondornál.",
+		"pumi": "Göndör szőrű magyar pásztorkutya hosszú fejjel és bebillenő hegyű álló fülekkel.",
+		"schipperke": "Kis fekete belga kutya rókafejjel, álló fülekkel és dús gallérral, amitől az eleje nagyobbnak látszik a hátuljánál.",
+		"catalan-sheepdog": "Bozontos közepes katalán juhászkutya, őzbarna és szürke szőrzetében több árnyalat keveredik, a pofáján is hosszú a szőr.",
+		"shetland-sheepdog": "Olyan, mint egy kis hosszú szőrű skót juhászkutya: hosszú, kettős szőrzet, sörény, bebillenő fülek és finom ék alakú fej.",
+		"portuguese-sheepdog": "Bozontos közepes juhászkutya szakállas majomarccal; őzbarna, szürke vagy fekete.",
+		"briard": "Nagy francia juhászkutya hosszú, enyhén hullámos szőrrel, a szemébe lógó frufruval és hátul dupla farkaskarommal.",
+		"pyrenean-shepherd": "A legkisebb francia juhászkutya: szikár és élénk, kócos szőrrel és háromszög alakú pofával (hosszú szőrű vagy sima arcú).",
+		"slovak-cuvac": "Fehér szlovák hegyi kutya, olyan, mint egy könnyebb kuvasz sűrű, hullámos szőrrel.",
+		"rough-collie": "Nagy collie hosszú, omló szőrrel, dús sörénnyel és hosszú, sima ék alakú fejjel (Lassie). Nagyobb a sheltie-nél.",
+		"german-shepherd": "Nagy, álló fülű juhászkutya hátrafelé lejtő háttal, többnyire fekete-cser nyereggel. Hosszabb és mélyebb törzsű a malinois-nál.",
+		"bouvier-des-ardennes": "Durva szőrű belga marhaterelő, kócosabb és kisebb a flandriai bouvier-nél, gyakran farok nélkül.",
+		"berger-picard": "Szikár francia juhászkutya érdes őzbarna vagy csíkos szőrrel, nagy álló fülekkel és J alakú farokkal.",
+		"bouvier-des-flandres": "Nagy, zömök marhaterelő durva szőrrel, dús szakállal és bajusszal és nyírtnak tűnő, szögletes fejjel.",
+		"bergamasco": "Nagy olasz juhászkutya, amelynek szürke szőre kerek zsinórok helyett lapos, nemezes lapokat alkot.",
+		"maremma": "Nagy fehér olasz nyájőrző durva szőrrel, medvefejjel és sörénnyel a nyaka körül.",
+		"dutch-shepherd": "Felépítése olyan, mint a malinois-é, de mindig csíkos (arany vagy ezüst); rövid, hosszú vagy durva szőrű.",
+		"mudi": "Hullámos szőrű magyar pásztorkutya rövid pofával és álló fülekkel, gyakran merle, fekete vagy barna.",
+		"polish-lowland-sheepdog": "Közepes, zömök, bozontos juhászkutya, szőre a szemébe lóg, kicsit olyan, mint egy kis szakállas collie.",
+		"tatra-shepherd": "Nagy fehér lengyel hegyi kutya sűrű szőrrel, sötét szemmel és sörénnyel.",
+		"bearded-collie": "Szikár, hosszú törzsű bozontos juhászkutya, hosszú szőre a hátán kettéválik, szakállas, vidám és éber arcú.",
+		"croatian-sheepdog": "Közepes fekete juhászkutya, a törzsén hullámos vagy göndör, a pofáján rövid szőrrel.",
+		"australian-cattle-dog": "Izmos, zömök marhaterelő kék vagy vörös pettyes szőrrel, egyik vagy mindkét szemén maszkkal és álló fülekkel.",
+		"australian-kelpie": "Szikár, rókaszerű ausztrál juhászkutya álló fülekkel és rövid fekete, vörös vagy cser szőrrel.",
+		"smooth-collie": "Ugyanaz a test és fej, mint a hosszú szőrű skót juhászkutyáé, csak rövid, sűrű szőrrel.",
+		"border-collie": "Közepes, sportos juhászkutya, szinte mindig fekete-fehér, lapuló testtartással, merev nézéssel és félig álló fülekkel.",
+		"saarloos-wolfdog": "Magas, nyurga, farkasszerű kutya halványsárga szemmel és farkasszürke vagy vöröses szőrrel.",
+		"schapendoes": "Közepes holland juhászkutya hosszú, száraz, bozontos szőrrel és magasan tartott, hosszú, rojtos farokkal.",
+		"majorca-shepherd": "Nagy, szikár, teljesen fekete spanyol juhászkutya hosszú fejjel, rövid vagy hosszú szőrrel.",
+		"south-russian-shepherd": "Óriási orosz őrzőkutya hosszú, fehér, bozontos szőr alatt, amely eltakarja a szemét.",
+		"czechoslovakian-wolfdog": "Farkas és németjuhász keresztezése: farkasszürke világos maszkkal, borostyánszínű szemmel és rövid álló fülekkel.",
+		"australian-shepherd": "Közepes juhászkutya, gyakran kék vagy vörös merle, réz és fehér jegyekkel, dús szőrrel és rövid vagy kurtított farokkal.",
+		"white-swiss-shepherd": "Felépítése olyan, mint a németjuhászé, de hófehér és egyenesebb a háta.",
+		"mioritic-shepherd": "Nagy, bozontos román őrzőkutya, fehér vagy világosszürke, mint egy óriás bobtail a rövid farok nélkül.",
+		"carpathian-shepherd": "Nagy, farkasszínű román nyájőrző sűrű szőrrel és világosabb, őzbarnás-szürke törzzsel.",
+		"stumpy-tail-cattle-dog": "Mint egy magasabb lábú ausztrál pásztorkutya veleszületett csonka farokkal, kék vagy vörös pettyes.",
+		"lancashire-heeler": "Kis, hosszú törzsű fekete-cser marhaterelő álló fülekkel, mint egy apró manchester terrier corgilábakon.",
+		"bohemian-shepherd": "Közepes cseh juhászkutya hosszú fekete-cser szőrrel, gallérral és kis álló fülekkel.",
+		"mini-american-shepherd": "Kisebb ausztrál juhászkutya: ugyanaz a merle szőr, réz jegyek és rövid farok, nagyjából kétharmad méretben.",
+		"austrian-pinscher": "Erős, közepes tanyasi kutya, sárga vagy vörös fehér jegyekkel, széles fejjel és rózsafülekkel.",
+		"dobermann": "Sima, négyszögletes és izmos, fekete (vagy barna) rozsdavörös jegyekkel a szem fölött, a pofán és a mellkason.",
+		"giant-schnauzer": "A legnagyobb schnauzer: fekete vagy só-bors, szakállal és szemöldökkel nagy, erős testen.",
+		"standard-schnauzer": "Az eredeti, közepes schnauzer: só-bors vagy fekete drótszőr, bozontos szemöldök és szakáll.",
+		"miniature-schnauzer": "Kis schnauzer szakállal, szemöldökkel és drótszőrrel, gyakran só-bors, fekete-ezüst vagy fehér.",
+		"german-pinscher": "Közepes rövid szőrű kutya, fekete-vörös vagy vörös, mint egy kis dobermann.",
+		"miniature-pinscher": "Apró, magasan lépő kutya sima vörös vagy fekete-cser szőrrel. Hasonlít rá, de nem kis dobermann.",
+		"affenpinscher": "Apró fekete kutya majomarccal: bozontos szemöldök, rövid pofa és érdes szőr.",
+		"dutch-smoushond": "Kis sárga kutya érdes, kócos szőrrel, szakállal és bajusszal, mint egy szalmaszínű terrier.",
+		"black-russian-terrier": "Óriási fekete kutya durva, hullámos szőrrel és szakállal, felépítése az óriás schnauzeréhez hasonló.",
+		"sharplaninac": "Nagy balkáni nyájőrző sűrű vasszürke szőrrel, a hátán sötétebb.",
+		"bernese": "Nagy, hosszú szőrű háromszínű kutya: fekete cserrel, fehér hóttal és mellel. Az egyetlen hosszú szőrű svájci havasi kutya.",
+		"appenzeller": "Közepes, rövid szőrű svájci háromszínű, a farka szorosan a hátára kunkorodik.",
+		"entlebucher": "A legkisebb svájci háromszínű, rövid szőrű és zömök, gyakran veleszületett csonka farokkal.",
+		"newfoundland": "Óriási, nehéz vízi kutya, többnyire fekete (barna vagy fekete-fehér is), széles fejjel és sűrű, zsíros szőrrel.",
+		"greater-swiss": "A legnagyobb svájci háromszínű, rövid szőrű: mint egy sima szőrű, izmosabb berni pásztorkutya.",
+		"st-bernard": "Hatalmas vörös-fehér hegyi kutya nagy fejjel és sötét maszkkal, rövid vagy hosszú szőrrel.",
+		"spanish-mastiff": "Óriási spanyol jószágőrző laza bőrrel és mély toroklebennyel, többnyire őzbarna, csíkos vagy farkasszürke.",
+		"pyrenean-mastiff": "Óriás fehér masztiff nagy, élesen elváló foltokkal a fején és hosszabb szőrrel, mint a spanyol masztiffé.",
+		"rafeiro-alentejo": "Nagy portugál masztiff medvefejjel, többnyire fekete, farkasszürke vagy őzbarna fehérrel.",
+		"dogue-de-bordeaux": "Hatalmas vöröses őzbarna masztiff óriási ráncos fejjel, rövid, előreharapó pofával és fekete maszk nélkül.",
+		"pyrenean-mountain-dog": "Óriási, fenséges fehér kutya sűrű szőrrel, a fején gyakran borzszínű vagy szürke foltokkal és hátul dupla farkaskarommal.",
+		"boxer": "Négyszögletes és izmos, őzbarna vagy csíkos, fekete maszkkal és rövid, felfelé álló, előreharapó pofával.",
+		"leonberger": "Aranysárgától vörösig terjedő óriás kutya oroszlánsörénnyel és fekete maszkkal.",
+		"rottweiler": "Erős fekete kutya éles rozsdavörös jegyekkel a pofáján, orrán, mellkasán és lábain, széles fejjel.",
+		"bulldog": "Alacsony, széles és nehéz, lapos arccal, nagy ráncos fejjel, előreharapással és rózsafülekkel.",
+		"bullmastiff": "Erős őzbarna, vörös vagy csíkos őrzőkutya fekete maszkkal és szögletes, ráncos fejjel. Rövidebb lábú és zömökebb a masztiffnál.",
+		"castro-laboreiro": "Szikár, farkasszínű portugál hegyi kutya, sötét csíkos, még sötétebb maszkkal.",
+		"estrela-mountain-dog": "Nagy portugál őrzőkutya, őzbarna vagy farkasszürke sötét maszkkal, hosszú vagy rövid szőrrel és kampós farokkal.",
+		"hovawart": "Hosszú szőrű német őrzőkutya, fekete, fekete-arany vagy szőke. Olyan, mint egy szikárabb, hosszabb fejű golden retriever; a fekete-arany a klasszikus színe.",
+		"neapolitan-mastiff": "Óriási masztiff laza redőkkel és ráncokkal borítva, többnyire szürke (kék), fekete vagy mahagóni.",
+		"fila-brasileiro": "Nagy brazil masztiff laza bőrrel, toroklebennyel, lógó fülekkel és a farnál magasabb, mint a marnál.",
+		"landseer": "Fekete foltos óriás fehér kutya, felépítése az új-fundlandiéhoz hasonló, de magasabb és könnyebb.",
+		"tibetan-mastiff": "Hatalmas kutya oroszlánsörénnyel, gyakran fekete-cser, arany vagy vörös, a farka a hátára kunkorodik.",
+		"great-dane": "Óriási, elegáns kutya hosszú, téglalap alakú fejjel; őzbarna, csíkos, kék, fekete, harlekin vagy merle.",
+		"aidi": "Marokkói hegyi kutya sűrű szőrrel, bozontos farokkal és medvefejjel, többnyire fehér vagy őzbarna.",
+		"ca-de-bou": "Közepes vagy nagy spanyol molosszer, őzbarna vagy csíkos, széles fejjel, rózsafülekkel és fekete maszkkal.",
+		"tosa": "Nagy japán harci masztiff, többnyire vöröses őzbarna, széles fejjel és kis lógó fülekkel.",
+		"mastiff": "Az egyik legnehezebb fajta: sárgabarack, őzbarna vagy csíkos, fekete maszkkal és fülekkel, széles, szögletes fejjel.",
+		"karst-shepherd": "Szlovén nyájőrző sűrű vasszürke szőrrel, a hátán sötétebb, sötét maszkkal.",
+		"dogo-argentino": "Nagy, hófehér, izmos vadászkutya rövid szőrrel és erős fejjel.",
+		"shar-pei": "Mély ráncokkal borított közepes kutya „vízilóorral”, apró fülekkel és kékesfekete nyelvvel.",
+		"broholmer": "Nagy dán masztiff, sárga fekete maszkkal (vagy fekete), könnyebb az angol masztiffnál.",
+		"caucasian-shepherd": "Óriási, nehéz őrzőkutya medveszerű sűrű bundával, gyakran szürke, őzbarna vagy vörös sötét maszkkal.",
+		"kangal": "Nagy török őrzőkutya rövid, sűrű, világos őzbarna szőrrel, fekete maszkkal és fülekkel, felkunkorodó farokkal.",
+		"central-asian-shepherd": "Hatalmas nyájőrző széles fejjel, gyakran kurtított fülekkel, sokféle színű rövid vagy közepes szőrrel.",
+		"saint-miguel-cattle-dog": "Izmos marhaterelő az Azori-szigetekről, szinte mindig csíkos, széles fejjel és gyakran kurtított fülekkel.",
+		"cane-corso": "Nagy, sportos olasz masztiff, fekete, szürke vagy őzbarna, széles fejjel és kevesebb laza bőrrel, mint a nápolyi masztiffé.",
+		"presa-canario": "Erős kanári-szigeteki molosszer, őzbarna vagy csíkos fekete maszkkal és nagy, szögletes fejjel.",
+		"cimarron-uruguayo": "Izmos uruguayi kutya, csíkos vagy őzbarna fekete maszkkal, rövid szőrrel és közepes méretű masztifffejjel.",
+		"bosnian-shepherd": "Nagy balkáni hegyi kutya hosszú, sűrű szőrrel, többnyire fehér színes foltokkal és tollas farokkal.",
+		"danish-swedish-farmdog": "Kis, zömök fehér kutya fekete, cser vagy barna foltokkal, mint egy erős jack russell.",
+		"bucovina-shepherd": "Óriási román őrzőkutya, fehér vagy világos fekete vagy szürke foltokkal, sűrű szőrrel.",
+		"transmontano-mastiff": "Nagy portugál jószágőrző sűrű szőrrel, gyakran farkasszínű vagy foltos, sötét maszkkal.",
+		"continental-bulldog": "Svájci bulldog, amelyet könnyebb légzésre tenyésztettek: hosszabb pofa és láb és kevesebb ránc, mint az angol bulldognál.",
+		"romanian-raven-shepherd": "Nagy román juhászkutya, fekete vagy fekete-cser, sűrű szőrrel.",
+		"campeiro-bulldog": "Brazil marhaterelő bulldog nagy fejjel, őzbarna vagy csíkos szőrrel és hosszabb pofával, mint az angol bulldogé.",
+		"kerry-blue": "Közepes terrier puha, hullámos kékesszürke szőrrel (kölyökként fekete) és hosszú szakállal.",
+		"cairn-terrier": "Kis, bozontos skót terrier rókaarccal, kis álló fülekkel és időjárásálló búzaszínű, vörös, szürke vagy csíkos szőrrel (Totó).",
+		"airedale": "A legnagyobb terrier: cser fekete nyereggel, drótszőrrel, hosszú szakállal és kis lebillenő fülekkel.",
+		"australian-terrier": "Kis, hosszú törzsű terrier, kék-cser vagy vörös, puha bóbitával és a nyakán hosszabb szőrből álló gallérral.",
+		"bedlington": "Olyan, mint egy bárány: stop nélküli körte alakú fej, puha göndör szőr, bóbita és ívelt hát.",
+		"border-terrier": "Kis, egyszerű munkaterrier vidrafejjel, drótszőrrel (vörös, grizzle-cser, kék-cser) és kis lógó fülekkel.",
+		"bull-terrier": "Izmos terrier egyedi tojásfejjel, kis háromszög alakú szemekkel és stop nélkül a homlok és az orr között.",
+		"smooth-fox-terrier": "Négyszögletes, többnyire fehér terrier cser vagy fekete foltokkal, lapos koponyával és V alakú lebillenő fülekkel. Rövid, sima szőr.",
+		"english-toy-terrier": "Apró, sima szőrű fekete-cser terrier gyertyalángszerű álló fülekkel: egy miniatűr manchester terrier.",
+		"wheaten-terrier": "Közepes ír terrier puha, selymes, hullámos, érett búza színű szőrrel, amely a szemébe hull.",
+		"lakeland-terrier": "Kis, négyszögletes drótszőrű terrier, gyakran fekete-cser vagy vörös, szakállal: mint egy kis welsh vagy airedale.",
+		"manchester-terrier": "Sima szőrű fekete-cser terrier élesen elváló cser jegyekkel, hosszú ék alakú fejjel és gomb- vagy álló fülekkel.",
+		"norwich-terrier": "Az egyik legkisebb munkaterrier: drótszőrű, vörös, búzaszínű, fekete-cser vagy grizzle, álló fülekkel.",
+		"scottish-terrier": "Rövid lábú fekete (vagy búzaszínű, csíkos) terrier hosszú fejjel, nagy szakállal, szemöldökkel és álló fülekkel.",
+		"sealyham": "Rövid lábú, többnyire fehér terrier hosszú fejjel, dús szakállal és lebillenő fülekkel.",
+		"skye-terrier": "Hosszú, alacsony terrier, hosszú, egyenes szőre a földig és az arcára lóg, rojtos fülekkel.",
+		"staffordshire-bull-terrier": "Zömök, izmos terrier széles fejjel, hangsúlyos pofacsonttal és rövid szőrrel. Kisebb és rövidebb lábú az amerikai staffordshire terriernél.",
+		"welsh-terrier": "Négyszögletes fekete-cser drótszőrű terrier szakállal, mint egy kisebb airedale.",
+		"west-highland": "Kis fehér terrier krizantémszerűen kerek fejjel, álló fülekkel és kemény szőrrel.",
+		"yorkshire-terrier": "Apró terrier hosszú, selymes acélkék és cser szőrrel, a fejtetőn gyakran copfba kötve.",
+		"german-hunting-terrier": "Zömök fekete-cser munkaterrier, durva vagy sima szőrű, erős állkapoccsal.",
+		"irish-terrier": "Magas lábú, teljesen vörös drótszőrű terrier szakállal és lebillenő fülekkel, hosszabb törzsű az airedale-nél vagy a welsh terriernél.",
+		"dandie-dinmont": "Hosszú, alacsony terrier nagy, kerek fejjel selymes bóbita alatt, nagy szemekkel és ívelt háttal. Borsszínű vagy mustárszínű.",
+		"wire-fox-terrier": "Négyszögletes, többnyire fehér terrier cser vagy fekete foltokkal és sűrű, kemény, szakállas drótszőrrel.",
+		"australian-silky": "Kék-cser toy terrier selymes, a hátán kettéváló szőrrel, de a yorkie-énál rövidebb, és nem ér a földig.",
+		"cesky-terrier": "Hosszú, alacsony szürke terrier puha, hullámos szőrrel, szemöldökkel és szakállal, schnauzerszerűen nyírva.",
+		"japanese-terrier": "Kis, sima szőrű, többnyire fehér terrier fekete fejjel és fekete vagy cser foltokkal.",
+		"norfolk-terrier": "Mint a norwich, de lebillenő (lógó) fülekkel: kicsi, drótszőrű, vörös, búzaszínű, fekete-cser vagy grizzle.",
+		"american-staffordshire": "Izmos, tömzsi terrier széles fejjel és erős állkapoccsal, magasabb és nehezebb a staffordshire bullterriernél.",
+		"glen-of-imaal": "Hosszú, alacsony ír terrier hajlott mellső lábakkal, durva búzaszínű vagy kék csíkos szőrrel és rózsa- vagy félig álló fülekkel.",
+		"parson-russell": "A jack russell magasabb lábú, négyszögletes változata: többnyire fehér cserrel vagy feketével, a lába olyan hosszú, mint a törzse.",
+		"brazilian-terrier": "Kis, sima szőrű háromszínű terrier (fehér feketével és cserrel), könnyebb és magasabb lábú a jack russellnél.",
+		"jack-russell": "Kis fehér terrier cserrel vagy feketével, hosszabb, mint amilyen magas, sima, tört vagy durva szőrrel.",
+		"miniature-bull-terrier": "Egy kis bullterrier: ugyanaz a tojásfej és háromszög alakú szem zömök testen.",
+		"valencian-terrier": "Kis, sima szőrű háromszínű patkányfogó Valenciából nagy álló fülekkel, mint egy könnyű jack russell.",
+		"andalusian-terrier": "Kis, sima szőrű fehér terrier háromszínű fejjel és nagy álló fülekkel, Jerez sherrypincéiből.",
+		"american-hairless-terrier": "Rat terrier formájú kis kutya, szőrtelen (a bőre gyakran foltos) vagy nagyon rövid szőrű.",
+		"biewer": "Egy yorkie fehérben, feketében és cserben: apró, hosszú, selymes, választékos szőrrel.",
+		"rat-terrier": "Sima szőrű, zömök tarka terrier (fehér feketével, cserrel vagy vörössel), álló vagy bebillenő fülekkel.",
+		"teddy-roosevelt-terrier": "A rat terrier rövid lábú rokona: sima tarka szőr, hosszabb, mint amilyen magas.",
+		"toy-fox-terrier": "Apró, sima szőrű terrier fehér törzzsel és fekete-cser vagy cser fejjel, nagy álló fülekkel.",
+		"pit-bull": "Izmos, sportos bullterrier széles fejjel és rövid szőrrel. Szikárabb és magasabb lábú az amerikai bullynál.",
+		"american-bully": "Nagyon széles, erősen izmolt bull típusú fajta nagy, tömör fejjel, alacsonyabb és szélesebb a pitbullnál.",
+		"patterdale": "Zömök munkaterrier Észak-Anglia dombjairól, többnyire egyszínű fekete vagy májbarna, sima vagy tört szőrrel.",
+		"dachshund": "Nagyon hosszú törzs nagyon rövid lábakon, hosszú lógó fülekkel; rövid, hosszú vagy drótszőrű, normál és törpe méretben.",
+		"swedish-vallhund": "Alacsony, erős spicc, mint egy szürke corgi, farkasszürke szőrrel, világosabb hámszerű rajzolattal és álló fülekkel.",
+		"jamthund": "Nagy svéd jávorszarvasvadász spicc, szürke krémszínű „svéd jegyekkel” a pofán, a torkon és a lábakon. Magasabb a norvég szürke jávorszarvas-kutyánál.",
+		"basenji": "Kis, rövid szőrű afrikai vadászkutya ráncos homlokkal, álló fülekkel és szorosan kunkorodó farokkal. Ugatás helyett jódlihoz hasonló hangot ad.",
+		"karelian-bear-dog": "Közepes finn spicc, fekete éles fehér jegyekkel a fején, mellkasán és lábain.",
+		"finnish-spitz": "Rókavörös spicc dús, kunkorodó farokkal és hegyes álló fülekkel; nagyon hasonlít a rókára.",
+		"ibizan-hound": "Magas, szikár, őzszerű kutya hatalmas álló fülekkel, vörös-fehér, sima vagy drótszőrű.",
+		"portuguese-podengo": "Ősi portugál vadászkutya háromszög alakú álló fülekkel és ék alakú fejjel, három méretben, sima vagy drótszőrrel.",
+		"keeshond": "Közepes farkasszürke spicc dús sörénnyel és sötét „szemüveggel” a szeme körül.",
+		"pomeranian": "A legkisebb spicc: pihe-puha szőrgombóc (gyakran narancs) rókafejjel, apró fülekkel és hátára kunkorodó farokkal.",
+		"german-spitz": "Nagyobb a törpespiccnél: pihe-puha fehér, fekete vagy narancs spicc gallérral és hátára kunkorodó farokkal.",
+		"swedish-lapphund": "Közepes lappföldi spicc, többnyire egyszínű fekete vagy barna, sűrű szőrrel és kunkorodó farokkal.",
+		"finnish-lapphund": "Közepes lapp pásztorkutya nagyon sűrű szőrrel és lágy arckifejezéssel, gyakran szemüveggel és kétszínű jegyekkel.",
+		"volpino": "Kis olasz spicc, többnyire fehér (vagy vörös), hegyes rókapofával és dús szőrrel.",
+		"cirneco": "Kis, karcsú szicíliai vadászkutya, cser, nagy álló fülekkel. A fáraókutya kis változata.",
+		"chow-chow": "Zömök kutya oroszlánsörénnyel, mogorva arckifejezéssel, kis fülekkel, kékesfekete nyelvvel és egyenes hátsó lábakkal.",
+		"canadian-eskimo-dog": "Erős sarkvidéki szánhúzó kutya bármilyen színű sűrű szőrrel, ék alakú fejjel és nagy, kunkorodó farokkal.",
+		"samoyed": "Pihe-puha fehér szánhúzó kutya „szamojéd mosollyal” (felfelé ívelő szájzug), sötét szemmel és kunkorodó farokkal.",
+		"xoloitzcuintle": "Mexikó szőrtelen kutyája: sima, sötét bőr, nagy denevérfülek és legfeljebb egy pamacs szőr; van szőrös változata is. Három méretben.",
+		"norwegian-buhund": "Közepes norvég tanyasi spicc, búzaszínű vagy fekete, szorosan kunkorodó farokkal és álló fülekkel.",
+		"norwegian-elkhound": "Négyszögletes szürke spicc sötétebb nyereggel, fekete pofával és szorosan kunkorodó farokkal.",
+		"alaskan-malamute": "Nagy, nehéz szánhúzó kutya a hátán hordott dús farokkal, barna szemmel és sapkaszerű vagy maszkos arcrajzolattal. Nagyobb a huskynál.",
+		"pharaoh-hound": "Elegáns vöröses cser kutya nagy álló fülekkel és borostyánszínű szemmel; „elpirul” (az orra és a füle rózsaszínűvé válik).",
+		"akita": "Nagy japán spicc, többnyire vörös, szezám vagy fehér, fehér „uradzsiro” jegyekkel, kis szemmel és kunkorodó farokkal. Könnyebb és rókaszerűbb az amerikai akitánál.",
+		"shiba-inu": "Kis, rókaszerű japán spicc, többnyire vörös fehér uradzsiro jegyekkel, kunkorodó farokkal.",
+		"hokkaido": "Közepes japán spicc, erős és sűrű szőrű, gyakran vörös, fehér, fekete-cser vagy csíkos, kis szemekkel.",
+		"japanese-spitz": "Kis hófehér spicc hegyes pofával, sűrű, elálló szőrrel és tollas farokkal.",
+		"lundehund": "Kis vörös-fehér spicc minden lábán hat ujjal és becsukható fülekkel; arra termett, hogy sziklafalakon másszon lundák után.",
+		"black-norwegian-elkhound": "Kisebb, teljesen fekete norvég jávorszarvas-kutya szorosan kunkorodó farokkal.",
+		"siberian-husky": "Közepes szánhúzó kutya, gyakran kék vagy különböző színű szemmel, arcmaszkkal és kefeszerű farokkal. Könnyebb és kisebb a malamutnál.",
+		"canaan-dog": "Közepes közel-keleti ősi kutya ék alakú fejjel, mélyen tűzött álló fülekkel és kefeszerű farokkal, gyakran homokszínű vagy fehér.",
+		"greenland-dog": "Erős sarkvidéki szánhúzó kutya bármilyen színű sűrű szőrrel és kis háromszög alakú fülekkel.",
+		"norrbottenspets": "Kis svéd vadászspicc, fehér sárga vagy vörös foltokkal, álló fülekkel és kunkorodó farokkal.",
+		"lapponian-herder": "Finn rénszarvasterelő: kevésbé pihés, magasabb lábú spicc a finn lapphundnál, többnyire fekete-cser.",
+		"icelandic-sheepdog": "Közepes északi spicc sűrű szőrrel, dupla farkaskarommal és kunkorodó farokkal, gyakran cser vagy csokoládé fehérrel.",
+		"eurasier": "Közepes német spicc csau csau, farkasspicc és szamojéd keresztezéséből: őzbarna, farkasszürke vagy vörös, nyugodt arckifejezéssel.",
+		"russo-european-laika": "Közepes orosz vadászspicc, többnyire fekete-fehér, álló fülekkel és kunkorodó farokkal.",
+		"east-siberian-laika": "Nagy szibériai vadászspicc sokféle színben, csontosabb a nyugat-szibériai lajkánál.",
+		"west-siberian-laika": "Farkasszerű szibériai vadászspicc, gyakran fehér vagy fehéresszürke, éles álló fülekkel és kunkorodó farokkal.",
+		"peruvian-hairless": "Karcsú, elegáns szőrtelen kutya egy pamacs szőrrel a fején, néha sötét bőrrel; három méretben.",
+		"kai-ken": "Közepes japán spicc, mindig csíkos (fekete, vörös vagy közönséges), kunkorodó vagy sarló alakú farokkal.",
+		"kishu": "Közepes japán spicc, többnyire fehér, kis álló fülekkel és kunkorodó farokkal.",
+		"shikoku": "Közepes japán spicc, többnyire szezám (vörös fekete szőrvégekkel), farkasszerű pofával.",
+		"podenco-canario": "Szikár cser-fehér kutya a Kanári-szigetekről nagy álló fülekkel, mérete az ibizai kopó és a fáraókutya között van.",
+		"jindo": "Közepes koreai spicc, többnyire fehér vagy őzbarna, kunkorodó vagy sarló alakú farokkal és álló fülekkel.",
+		"thai-ridgeback": "Közepes, rövid szőrű kutya, a gerince mentén ellentétes irányban növő szőrtaréjjal, gyakran kék, vörös vagy fekete.",
+		"american-akita": "Nehezebb, medvefejű, a fekete maszk és minden szín megengedett. Az akita az AKC értelmezésében.",
+		"taiwan-dog": "Közepes, szikár, rövid szőrű vadászkutya álló fülekkel és sarló alakú farokkal, gyakran fekete, csíkos vagy őzbarna.",
+		"thai-bangkaew": "Közepes thai spicc, fehér foltokkal, dús gallérral és tollas farokkal.",
+		"kintamani": "Spicc típusú kutya Baliról, többnyire fehér, dús gallérral és kunkorodó farokkal.",
+		"yakutian-laika": "Spicc típusú szánhúzó kutya Jakutföldről, többnyire fehér fekete vagy barna foltokkal, gyakran kék szemmel.",
+		"american-eskimo": "Fehér, pihe-puha spicc fekete pigmenttel és oroszlángallérral, toy, törpe és standard méretben.",
+		"chinook": "Amerikai szánhúzó kutya, sárgásbarna (méztől vörösaranyig) sötét pofával és fülszéllel; a spiccekre jellemző kunkorodó farok nélkül.",
+		"alaskan-klee-kai": "Olyan, mint egy kis szibériai husky, ugyanazzal a maszkkal és gyakran kék szemmel, harmadakkora méretben.",
+		"carolina-dog": "Közepes vörösesbarna, dingószerű kutya nagy álló fülekkel és horgas farokkal.",
+		"griffon-nivernais": "Szikár, bozontos francia kopó érdes, kócos farkasszürke vagy szürkés őzbarna szőrrel és hosszú fejjel.",
+		"briquet-griffon-vendeen": "Közepes, bozontos vendée-i kopó durva szőrrel és hosszú fülekkel; mérete a nagy griffon és a bassetek között van.",
+		"ariegeois": "Elegáns francia kopó, fehér fekete foltokkal és cser jegyekkel, finomabb és könnyebb a gascon saintongeois-nál.",
+		"gascon-saintongeois": "Magas francia falkakopó, fehér fekete foltokkal és fekete pettyezéssel, cserrel a pofán és a szem fölött.",
+		"grand-bleu-de-gascogne": "Nagy, méltóságteljes kopó kék pettyes szőrrel (fekete pöttyök fehéren), fekete foltokkal, cser szemöldökkel és nagyon hosszú fülekkel.",
+		"poitevin": "Magas, szikár, gyors francia kopó, fekete nyerges háromszínű vagy narancs-fehér, hosszú, keskeny fejjel.",
+		"billy": "Nagy, világos francia kopó, fehér vagy tejeskávé színű narancs vagy citromsárga foltokkal, nagyon sportos.",
+		"artois-hound": "Erős, közepes háromszínű francia kopó őzbarna „nyúlszínű” fejjel és fekete köpennyel.",
+		"porcelaine": "Porcelánszerűen fénylő fehér francia kopó kerek narancsszínű pöttyökkel, főleg a fülén.",
+		"petit-bleu-de-gascogne": "Kisebb grand bleu: kék pettyes szőr fekete foltokkal, cser szemöldökkel és hosszú, redős fülekkel.",
+		"griffon-bleu-de-gascogne": "A durva szőrű gascogne-i kopó: kék pettyes fekete foltokkal, szakállal és bozontos szemöldökkel.",
+		"gbgv": "Hosszú, alacsony, bozontos kopó, mint egy nagyobb, magasabb lábú PBGV, hosszú farkát kardként tartja.",
+		"basset-artesien-normand": "Hosszú, alacsony, sima szőrű francia basset, háromszínű vagy őzbarna-fehér, könnyebb és kevésbé ráncos a basset houndnál.",
+		"basset-bleu-de-gascogne": "Hosszú, alacsony kopó a gascogne-i kopók kék pettyes szőrével és cser szemöldökével.",
+		"basset-fauve": "Kis, durva szőrű őzbarna vagy vörös basset Bretagne-ból, fürgébb és könnyebb a többi bassetnél.",
+		"finnish-hound": "Háromszínű finn kopó: fekete nyereg, cser fej és lábak, fehér hóka, mellkas és mancsok.",
+		"polish-hound": "Nehéz fekete-cser lengyel kopó laza ajkakkal, hosszú fülekkel és mély mellkassal.",
+		"swiss-hound": "Hosszú fejű svájci kopó nagyon hosszú, redős fülekkel; kantontól függően háromszínű, fekete-cser, kék pettyes vagy fehér-narancs.",
+		"small-swiss-hound": "A rövid lábú svájci kopó, ugyanazokkal a hosszú fülekkel és ugyanazzal a négy színváltozattal.",
+		"styrian-hound": "Osztrák hegyi kopó durva vörös vagy őzbarna szőrrel és sörtés szakállal.",
+		"brandlbracke": "Sima szőrű fekete osztrák kopó cser „négyszem” foltokkal a szeme fölött és cser lábakkal.",
+		"griffon-fauve": "Durva szőrű őzbarna vagy vörös bretagne-i kopó: a basset fauve magasabb lábú változata.",
+		"pbgv": "Kis, hosszú, alacsony, kócos kopó, fehér citromsárga, narancs vagy háromszínű jegyekkel, szakállal és hosszú szemöldökkel.",
+		"tyrolean-hound": "Osztrák kopó, vörös vagy fekete-cser, gyakran fehér nyakörvvel vagy hókával, sűrű szőrrel.",
+		"bloodhound": "Nagy kopó mély ráncokkal, hosszú lógó fülekkel, lecsüngő ajkakkal és szemhéjakkal; fekete-cser, máj-cser vagy vörös.",
+		"westphalian-dachsbracke": "Rövid lábú német kopó, háromszínű fehér hókával, nyakörvvel és farokvéggel; magasabb lábú a tacskónál.",
+		"smaland-hound": "Zömök fekete-cser svéd kopó, néha csonka farokkal születik.",
+		"drever": "Rövid lábú svéd kopó bármilyen színben, fehérrel az arcon, a nyakon, a mancsokon és a farokvégen.",
+		"schillerstovare": "Fekete nyerges fekete-cser svéd kopó: könnyebb és elegánsabb a hamiltonstövare-nél.",
+		"hamiltonstovare": "Svéd háromszínű: fekete nyereg, mélybarna fej és lábak, fehér hóka, mellkas, mancsok és farokvég.",
+		"rhodesian-ridgeback": "Nagy búzaszínű kutya, a gerince mentén ellentétes irányban növő szőrtaréjjal.",
+		"serbian-hound": "Vörös vagy őzbarna balkáni kopó, fekete nyerge a fejéig ér.",
+		"istrian-shorthaired": "Szikár, sima szőrű fehér kopó narancs foltokkal, gyakran a fülén, az Isztriáról.",
+		"istrian-coarsehaired": "Durva szőrű fehér kopó narancs foltokkal és sörtés pofával.",
+		"dalmatian": "Kerek fekete (vagy májbarna) foltokkal borított fehér kutya, sima szőrű és sportos.",
+		"posavac": "Horvát kopó, búzás vörös fehér jegyekkel a fején és a mellkasán.",
+		"barak": "Durva szőrű bosnyák kopó, búzaszínű vagy vöröses szürke fehér jegyekkel és sörtés pofával.",
+		"english-foxhound": "Erős, csontos falkakopó, többnyire háromszínű, egyenes lábakkal és kerek mancsokkal.",
+		"beagle": "Kis, zömök kopó, háromszínű vagy citrom-fehér, hosszú, puha fülekkel és fehér farokvéggel.",
+		"basset-hound": "Nehéz, alacsony és hosszú kopó nagyon hosszú fülekkel, lecsüngő szemhéjjal és laza bőrrel; nehezebb minden más bassetnél.",
+		"segugio-italiano": "Olasz kopó hosszú, keskeny fejjel, hatalmas lapos fülekkel, őzbarna vagy fekete-cser, durva vagy rövid szőrrel.",
+		"dunker": "Norvég kopó, fekete vagy kék merle cserrel és fehér jegyekkel; gyakran kék szemmel.",
+		"sabueso-espanol": "Hosszú törzsű spanyol kopó laza bőrrel, nagyon hosszú fülekkel, fehér narancs vagy fekete foltokkal.",
+		"hanover-hound": "Nehéz német vérebszerű nyomkövető, vörös csíkos sötét maszkkal és ráncos homlokkal.",
+		"hellenic-hound": "Fekete-cser görög kopó rövid szőrrel és hosszú fejjel.",
+		"bavarian-mountain-hound": "Könnyű, mozgékony véreb, vörös vagy őzbarna sötét maszkkal: egy könnyebb hannoveri véreb.",
+		"french-tricolour-hound": "Nagy francia falkakopó, háromszínű fekete nyereggel és cser fejjel.",
+		"french-white-black-hound": "Nagy francia falkakopó, fehér fekete foltokkal és kék pettyezéssel, cserrel a szem fölött.",
+		"serbian-tricolour-hound": "Szerb kopó, vöröses cser fekete nyereggel és fehérrel az arcon, a mellkason és a mancsokon.",
+		"transylvanian-hound": "Magyar kopó, fekete cser jegyekkel és egy kis fehérrel a mellkason, hosszú lábakon.",
+		"slovak-hound": "Fekete-cser szlovák kopó rövid, sűrű szőrrel és cser szemöldökkel.",
+		"alpine-dachsbracke": "Rövid lábú osztrák kopó, szarvasvörös vagy fekete-cser, erősebb a tacskónál.",
+		"hygen-hound": "Zömök norvég kopó, vörösesbarna feketével, gyakran fehér jegyekkel.",
+		"halden-hound": "Norvég kopó, fehér, cserrel szegélyezett fekete foltokkal.",
+		"brazilian-tracker": "Coonhound típusú brazil nyomkereső kék pettyes vagy háromszínű szőrrel és hosszú fülekkel.",
+		"montenegrin-hound": "Fekete-cser montenegrói kopó sűrű szőrrel.",
+		"grand-griffon-vendeen": "A legnagyobb vendée-i griffon: magas, bozontos, fehér narancs, szürke vagy háromszínű jegyekkel.",
+		"beagle-harrier": "Közepes háromszínű francia kopó, mérete a beagle és a harrier között van.",
+		"otterhound": "Nagy, bozontos, durva szőrű kopó úszóhártyás mancsokkal és hosszú, dúsan szőrös fülekkel.",
+		"harrier": "Közepes méretű angol foxhound: háromszínű vagy citrom-fehér, nagyobb a beagle-nél.",
+		"german-hound": "Háromszínű német kopó fehér hókával, nyakörvvel, mellkassal és lábakkal.",
+		"black-and-tan-coonhound": "Nagy fekete kopó mély cser jegyekkel, nagyon hosszú fülekkel és hosszú pofával.",
+		"american-foxhound": "Magasabb és könnyebb az angol foxhoundnál, hosszabb lábakkal és enyhén ívelt ágyékkal.",
+		"french-white-orange-hound": "Nagy francia falkakopó, fehér narancs vagy citromsárga foltokkal.",
+		"anglo-francais-tricolore": "Angol vért hordozó nagy francia falkakopó, háromszínű fekete nyereggel.",
+		"anglo-francais-blanc-noir": "Nagy falkakopó, fehér fekete foltokkal és cser jegyekkel.",
+		"anglo-francais-blanc-orange": "Nagy falkakopó, fehér narancs foltokkal.",
+		"anglo-francais-petite-venerie": "Közepes francia falkakopó apróvadra, háromszínű vagy fehér-narancs.",
+		"gonczy-polski": "Könnyebb fekete-cser lengyel kopó, elegánsabb a lengyel kopónál.",
+		"segugio-maremmano": "Kisebb olasz kopó, őzbarna vagy fekete-cser, rövid vagy durva szőrrel.",
+		"estonian-hound": "Beagle-szerű háromszínű észt kopó, kicsit magasabb lábú a beagle-nél.",
+		"segugio-appennino": "A legkisebb olasz kopó, őzbarna vagy fekete-cser, az Appenninekből.",
+		"sabueso-fino-colombiano": "Kolumbiai kopó, fekete-cser vagy vörös, hosszú fülekkel és szikár testtel.",
+		"american-english-coonhound": "Pettyezett („ticked”) szőrű coonhound, gyakran vörös vagy kék pettyezéssel fehéren.",
+		"bluetick-coonhound": "Coonhound sötétkék, sűrűn pettyezett szőrrel, cser jegyekkel és fekete foltokkal.",
+		"redbone-coonhound": "Egyszínű mélyvörös coonhound hosszú fülekkel.",
+		"treeing-walker": "Háromszínű coonhound, mint egy nagy foxhound, fehér feketével és cserrel.",
+		"plott-hound": "Izmos, csíkos kopó (gyakran fekete csíkos), medve- és vaddisznóvadászatra tenyésztették.",
+		"pointer": "Szikár, sima szőrű vizsla homorú orrháttal, többnyire fehér májbarna, fekete, narancs vagy citromsárga foltokkal.",
+		"english-setter": "Elegáns szetter fehér szőrrel, amelyet kék, narancs, citromsárga vagy májbarna pettyezés („belton”) tarkít, hosszú szőrzászlókkal.",
+		"gordon-setter": "A legnehezebb szetter: fényes fekete mahagóni cser jegyekkel és hosszú szőrzászlókkal.",
+		"vizsla": "Szikár, sima szőrű, aranyos rozsdaszínű magyar vizsla, a színéhez illő vöröses orral és világos szemmel.",
+		"burgos-pointer": "Nehéz spanyol vizsla, májderes májbarna foltokkal, laza ajkakkal és hosszú fülekkel.",
+		"brittany": "Zömök, magas lábú madárvadász kutya, narancs-fehér vagy máj-fehér, gyakran rövid farokkal születik.",
+		"german-wirehaired-pointer": "Máj-fehér vagy májderes vizsla kemény, érdes szőrrel, szakállal és szemöldökkel.",
+		"weimaraner": "Sima szőrű ezüstszürke vizsla világos borostyán vagy kékesszürke szemmel és hosszú fülekkel.",
+		"small-munsterlander": "Közepes német vizsla hosszú, hullámos barna-fehér vagy barnaderes szőrrel és rojtos fülekkel.",
+		"blue-picardy-spaniel": "Szetter típusú francia spániel szürkésfekete pettyes (kékderes) szőrrel és fekete foltokkal.",
+		"wirehaired-pointing-griffon": "Rusztikus vizsla kemény, kócos szürkésbarna szőrrel, szakállal és bozontos szemöldökkel.",
+		"picardy-spaniel": "Francia álló spániel, szürke pettyes barna foltokkal és cserrel a fején és a lábán.",
+		"pont-audemer-spaniel": "Francia spániel göndör barna vagy barnaderes szőrrel, sima pofával és fürtös bóbitával.",
+		"braque-saint-germain": "Francia vizsla, fehér narancs foltokkal és rózsaszín orral.",
+		"german-longhaired-pointer": "Német vizsla hosszú, hullámos májbarna vagy májderes szőrrel, mint egy nagy szetter.",
+		"large-munsterlander": "Hosszú szőrű német vizsla, fehér-fekete vagy feketederes, fekete fejjel.",
+		"german-shorthaired-pointer": "Sportos, rövid szőrű vizsla, májbarna vagy máj-fehér (gyakran pettyezett), kurtított farokkal.",
+		"irish-setter": "Magas, fényes, egyszínű mahagónivörös szetter hosszú, selymes szőrzászlókkal.",
+		"braque-francais": "Francia vizsla, fehér barna (májbarna) foltokkal és pettyezéssel, hosszú fülekkel és laza ajkakkal.",
+		"spinone": "Nagy, durva szőrű olasz vizsla, fehér vagy narancs/barnaderes, szakállal és kedves arckifejezéssel.",
+		"french-spaniel": "Nagy francia álló spániel, fehér májbarna foltokkal és szőrzászlókkal a fülén és a lábán.",
+		"ariege-pointer": "Nagy, nehéz francia vizsla, fehér narancs vagy májbarna pettyezéssel és foltokkal.",
+		"braque-bourbonnais": "Francia vizsla finom májbarna vagy őzbarna pettyezéssel (barackvirág szőr) borítva, gyakran farok nélkül.",
+		"braque-auvergne": "Francia vizsla, fehér sűrű fekete pettyezéssel és fekete foltokkal, fekete fejjel.",
+		"portuguese-pointer": "Négyszögletes portugál vizsla, sárga vagy barna fehérrel, széles fejjel és háromszög alakú fülekkel.",
+		"bracco-italiano": "Nagy olasz vizsla laza bőrrel, hosszú fülekkel és hosszú fejjel, fehér naranccsal vagy barnával.",
+		"pudelpointer": "Német uszkár × pointer: kemény májbarna vagy barna szőr szakállal és szemöldökkel.",
+		"stabyhoun": "Holland álló vadászkutya, fekete, barna vagy narancs fehérrel, hosszú, sima szőrrel és enyhén hullámos háttal.",
+		"drentsche-patrijshond": "Holland álló spániel, fehér barna vagy narancs foltokkal és rojtos farokkal.",
+		"german-roughhaired-pointer": "Német vizsla sörtés barnaderes szőrrel és szakállal, kevésbé drótos a drótszőrű vizslánál.",
+		"wirehaired-vizsla": "Egy vizsla kemény, aranyos rozsdaszínű szőrben, szakállal és szemöldökkel.",
+		"cesky-fousek": "Cseh durva szőrű vizsla, barna vagy barnaderes, szakállal.",
+		"old-danish-pointer": "Nehéz dán vizsla, fehér májbarna foltokkal és pettyezéssel, laza bőrrel.",
+		"slovak-roughhaired-pointer": "Durva szőrű vizsla, szürkederes barna foltokkal, szakállal és borostyánszínű szemmel.",
+		"irish-red-white-setter": "Fehér szőrű szetter élesen elváló vörös foltokkal, nehezebb az ír vörös szetternél.",
+		"english-cocker": "Vidám, hosszú fülű spániel, hosszabb pofával és lábbal, kevesebb szőrrel, mint az amerikai cocker.",
+		"portuguese-water-dog": "Közepes vízi kutya göndör vagy hullámos fekete, barna vagy fehér szőrrel, gyakran oroszlánnyírással.",
+		"german-spaniel": "Német fürjészeb hosszú, hullámos barna vagy barnaderes szőrrel és rojtos fülekkel.",
+		"barbet": "Francia vízi kutya dús, gyapjas, göndör szőr alatt, szakállal (barbe) és hosszú fülekkel.",
+		"clumber-spaniel": "A legnehezebb spániel: hosszú, alacsony és fehér, citromsárga vagy narancs jegyekkel a fején.",
+		"curly-coated-retriever": "Magas retriever, amelyet szoros, apró fürtök (feketék vagy májbarnák) borítanak, sima pofával.",
+		"golden-retriever": "Aranysárgától krémszínűig terjedő retriever sűrű, hullámos szőrrel, szőrzászlókkal és kedves arckifejezéssel.",
+		"flat-coated-retriever": "Fekete vagy májbarna retriever hosszú, lapos, fényes szőrrel, hosszú fejjel és könnyebb testtel, mint a golden.",
+		"labrador": "Egyszínű fekete, sárga vagy csokoládébarna retriever rövid, sűrű szőrrel, széles fejjel és vidrafarokkal.",
+		"field-spaniel": "Hosszú, alacsony spániel, többnyire egyszínű fekete vagy májbarna, hosszabb törzsű a cockernél.",
+		"irish-water-spaniel": "Magas, májbarna spániel szoros fürtökkel, göndör bóbitával és sima, patkányszerű farokkal.",
+		"english-springer": "Közepes spániel, máj-fehér vagy fekete-fehér (gyakran pettyezett), magasabb a cockernél.",
+		"welsh-springer": "Mint egy vörös-fehér springer, kisebb fülekkel és kicsit kisebb testtel.",
+		"sussex-spaniel": "Alacsony, nehéz spániel mély aranyos májszínben, homlokráncoló arckifejezéssel.",
+		"american-cocker": "Kis spániel boltozatos fejjel, rövid pofával és a lábakat beborító dús szőrrel.",
+		"wetterhoun": "Erős fríz vízi kutya, fekete vagy májbarna, göndör szőrrel és kunkorodó farokkal.",
+		"chesapeake": "Erős retriever hullámos, zsíros barna, sás- vagy száraz fű színű szőrrel és sárga szemmel.",
+		"lagotto": "Olasz szarvasgombakereső vízi kutya sűrű göndör, törtfehér, barna vagy narancs szőrrel és kerek fejjel.",
+		"american-water-spaniel": "Közepes barna spániel göndör vagy hullámos szőrrel, kisebb az ír vízispánielnél és rojtos farkú.",
+		"toller": "A legkisebb retriever: vörös vagy narancs, fehérrel az arcon, a mellkason, a mancsokon és a farokvégen.",
+		"kooikerhondje": "Kis holland spániel, narancsvörös és fehér, fekete fülvégekkel („fülbevalókkal”).",
+		"spanish-water-dog": "Közepes vízi kutya gyapjas szőrrel, amely növekedve zsinórokba áll, fekete, barna, fehér vagy bézs.",
+		"boykin": "Közepes, egyszínű májbarna spániel hullámos szőrrel, Dél-Karolinából.",
+		"maltese": "Törpekutya hosszú, egyenes, selymes fehér szőrrel a földig és sötét szemmel.",
+		"papillon": "Törpespániel nagy, rojtos, pillangószárnyszerű fülekkel (a lógó fülű változata a phalène).",
+		"brussels-griffon": "Apró vörös, durva szőrű kutya rövid, szinte emberi, szakállas arccal.",
+		"griffon-belge": "A brüsszeli griffon fekete vagy fekete-cser változata, durva szőrű és szakállas.",
+		"petit-brabancon": "A belga griffonok sima szőrű változata, ugyanazzal a lapos arccal és nagy szemekkel.",
+		"french-bulldog": "Kis, zömök bulldog nagy denevérfülekkel, lapos arccal és rövid szőrrel.",
+		"king-charles-spaniel": "Törpespániel boltozatos fejjel és lapos, felfelé álló arccal; a cavalier pofája hosszabb, a koponyája lapos.",
+		"cavalier": "Kis spániel hosszú, rojtos fülekkel és nagy szemekkel, blenheim, háromszínű, rubin vagy fekete-cser színben.",
+		"boston-terrier": "Kis, zömök fekete-fehér kutya „szmoking” rajzolattal, rövid arccal és álló fülekkel.",
+		"poodle": "Szoros, göndör, egyszínű szőr, gyakran nyírva; toy, törpe, közép és óriás méretben.",
+		"kromfohrlander": "Kis német társasági kutya, fehér cser foltokkal a fején, sima vagy durva szőrrel.",
+		"bolognese": "Kis fehér bichon pihés, tincsekbe álló szőrrel, nyíratlanul és lazán, nem úgy, mint a bichon frisé.",
+		"japanese-chin": "Kis, arisztokratikus kutya lapos arccal, távol ülő szemekkel és rojtos fülekkel, többnyire fekete-fehér.",
+		"pekingese": "Kis, alacsony, oroszlánszerű kutya dús sörénnyel, lapos arccal és rövid, hajlott lábakkal.",
+		"shih-tzu": "Kis kutya hosszú, omló szőrrel, rövid, szögletes pofával és felfelé növő szőrrel az orrán.",
+		"tibetan-terrier": "Közepes, bozontos kutya a szemébe lógó hosszú szőrrel és nagy, lapos, hótalpszerű mancsokkal; valójában nem terrier.",
+		"bichon-frise": "Kis fehér kutya pihés, göndör, púderpamacsszerű szőrrel, kerekre nyírva, sötét szemmel.",
+		"chihuahua": "A legkisebb fajta: almafej, hatalmas álló fülek és nagy szemek, rövid vagy hosszú szőrrel.",
+		"lhasa-apso": "Kis, erős tibeti kutya dús, hosszú, egyenes szőrrel és hosszabb pofával, mint a shih tzué.",
+		"tibetan-spaniel": "Kis kutya enyhén boltozatos fejjel, rövid pofával, sörénnyel a nyakán és tollas farokkal.",
+		"lowchen": "Kis kutya, amelyet hagyományosan oroszlánként nyírnak: elöl hosszú sörény, hátul rövidre nyírva.",
+		"havanese": "Kis, erős bichon hosszú, selymes, hullámos szőrrel sokféle színben.",
+		"pug": "Kis, négyszögletes kutya ráncos, lapos fekete arccal, kunkorodó farokkal és őzbarna vagy fekete szőrrel.",
+		"coton-de-tulear": "Pamutszerű fehér hosszú szőr kis, erős testen, vidám arckifejezéssel.",
+		"chinese-crested": "Szőrtelen, selymes szőrrel a fején, a mancsain és a farkán (vagy teljesen szőrös, a púderpamacs változat).",
+		"russian-toy": "Apró, magas lábú kutya nagy fülekkel (a hosszú szőrű változatnál rojtosak), finomabb a csivavánál.",
+		"prague-ratter": "Apró cseh patkányfogó, többnyire fekete-cser, mint egy kicsinyített törpe pinscher kerekebb fejjel.",
+		"bolonka": "Kis orosz társasági kutya puha, hullámos szőrrel bármilyen színben, kivéve a fehéret.",
+		"greyhound": "Magas, szikár versenyagár mély mellkassal, felhúzott hassal és sokféle színű rövid szőrrel.",
+		"irish-wolfhound": "A legmagasabb fajta: óriás durva szőrű agár, többnyire szürke.",
+		"whippet": "Közepes greyhound: ugyanaz a szikár, mély mellkasú forma nagyjából fele méretben.",
+		"deerhound": "Nagyon magas, durva szőrű kékesszürke agár; szikárabb és agárszerűbb az ír farkaskutyánál.",
+		"sloughi": "Sima szőrű észak-afrikai agár, homokszíntől vörösig sötét maszkkal; fülén és farkán nincs szőrzászló.",
+		"borzoi": "Magas, selymes szőrű orosz agár hosszú, keskeny, kosorrú pofával és ívelt háttal.",
+		"italian-greyhound": "A legkisebb agár: törpe méretű greyhound finom, törékeny testtel.",
+		"afghan-hound": "Magas agár hosszú, selymes szőrrel, bóbitával, rövid szőrű arccal és gyűrűs farokkal.",
+		"magyar-agar": "Magyar agár, erősebb és csontosabb az angol agárnál.",
+		"saluki": "Kecses közel-keleti agár hosszú szőrzászlókkal a fülén és a farkán (vagy sima szőrű).",
+		"galgo": "Spanyol agár hosszabb, finomabb fejjel és laposabb izmokkal, mint az angol agáré.",
+		"azawakh": "Nagyon magas, nagyon sovány nyugat-afrikai agár hosszú lábakkal, rövid szőrrel és fehér zoknikkal.",
+		"polish-greyhound": "Nagy, erős lengyel agár erős pofával és rövid szőrrel.",
+		"kazakh-tazy": "Közép-ázsiai agár rojtos fülekkel és farokkal, külseje a perzsa agár és az orosz agár között van.",
+		"anatolian-shepherd": "Nagy török nyájőrző sokféle színben, gyakran őzbarna fekete maszkkal. Az FCI kangalja ennek egyik típusa.",
+		"boerboel": "Nagy dél-afrikai masztiff, őzbarna, vörös vagy csíkos fekete maszkkal, szögletes fejjel és rövid szőrrel.",
+		"american-bulldog": "Nagy, sportos bulldog, többnyire fehér foltokkal, magasabb lábú és hosszabb pofájú az angol bulldognál.",
+		"catahoula": "Nagy munkakutya feltűnő merle „leopárd” szőrrel és gyakran üvegkék vagy különböző színű szemmel."
+	},
+	"tells": {
+		"alaskan-malamute,siberian-husky,alaskan-klee-kai": "A malamut a nagy: nehezebb, barna szemű, dús farkát a hátán hordja. A husky közepes és könnyebb, gyakran kék szemű, kefeszerű farokkal. A klee kai egy kis husky.",
+		"golden-retriever,labrador,flat-coated-retriever,toller": "Először a szőrt nézd: a labradoré rövid és sűrű, vidrafarokkal; a goldené hosszú, hullámos és aranyszínű; a sima szőrű retrieveré hosszú, lapos, fekete vagy májbarna. A toller sokkal kisebb, vörös, fehérrel az arcán, mellkasán és mancsain.",
+		"labrador,chesapeake,curly-coated-retriever": "A labrador szőre rövid és sima; a chesapeake-é hullámos és zsíros, sárga szemmel; a göndör szőrűt az arca kivételével szoros fürtök borítják.",
+		"german-shepherd,malinois,dutch-shepherd,tervuren": "A németjuhász hosszabb és mélyebb, lejtő háttal és nyereggel. A malinois könnyebb és négyszögletes, őzbarna fekete maszkkal. A holland juhászkutya olyan felépítésű, mint a malinois, de mindig csíkos. A tervueren hosszú szőrű őzbarna belga.",
+		"groenendael,tervuren,malinois,laekenois": "A négy belga juhászkutyának ugyanaz a teste: a hosszú szőrű fekete a groenendael, a hosszú szőrű őzbarna a tervueren, a rövid szőrű őzbarna a malinois, a durva szőrű őzbarna a laekenois.",
+		"german-shepherd,white-swiss-shepherd,czechoslovakian-wolfdog,saarloos-wolfdog": "A németjuhász formájú fehér kutya a fehér svájci juhászkutya. A farkaskutyák szikárabbak, farkasszürkék és világos szeműek: a csehszlovák világos maszkú és rövid fülű, a saarloos magasabb és nyurgább.",
+		"rough-collie,shetland-sheepdog,smooth-collie": "A sheltie egy kis hosszú szőrű skót juhászkutyára hasonlít: körülbelül 35 cm marmagasság a collie 60 centijével szemben. A rövid szőrű skót juhászkutya egy rövid szőrű collie.",
+		"border-collie,australian-shepherd,mini-american-shepherd,australian-kelpie": "A border collie farka hosszú, többnyire fekete-fehér. Az ausztrál juhászkutya gyakran merle, réz jegyekkel és rövid farokkal. A miniatűr amerikai juhászkutya egy kisebb ausztrál juhászkutya. A kelpie szikár, rókaarcú és rövid szőrű.",
+		"pembroke-corgi,cardigan-corgi,swedish-vallhund,lancashire-heeler": "A pembroke farkatlan és hegyes fülű; a cardigannek hosszú rókafarka és kerekebb füle van. A vallhund farkasszürke. A lancashire heeler fekete-cser.",
+		"australian-cattle-dog,stumpy-tail-cattle-dog": "Mindkettő kék vagy vörös pettyes. A csonkafarkú magasabb lábú és rövid farokkal születik; az ausztrál pásztorkutya farka teljes.",
+		"bulldog,french-bulldog,boston-terrier,continental-bulldog": "Az angol bulldog nagy, alacsony és széles, rózsafülekkel. A francia kicsi, denevérfülű. A boston szikárabb, fekete-fehér szmokingban. A kontinentális bulldog pofája és lába hosszabb.",
+		"american-bulldog,dogo-argentino,boxer": "Az argentin dog hófehér és sima szőrű. Az amerikai bulldog többnyire fehér foltokkal, és szélesebb a feje. A boxer őzbarna vagy csíkos, fekete maszkkal és előreharapással.",
+		"staffordshire-bull-terrier,american-staffordshire,pit-bull,american-bully": "Méret és forma: a staffy a legkisebb és legzömökebb; az amstaff magasabb és nehezebb; a pitbull szikárabb és magasabb lábú; az amerikai bully a legszélesebb és legalacsonyabb, hatalmas fejjel.",
+		"bull-terrier,miniature-bull-terrier": "Ugyanaz a tojásfej: csak a méret különbözik.",
+		"dobermann,german-pinscher,miniature-pinscher,manchester-terrier,english-toy-terrier,prague-ratter": "Mind sima szőrű fekete-cser. A dobermann nagy, a német pinscher közepes, a törpe pinscher apró és magasan lép. A manchester ék alakú feje hosszabb; az angol toy terrier egy miniatűr manchester; a prágai patkányfogó apró, kerek fejű.",
+		"miniature-schnauzer,standard-schnauzer,giant-schnauzer": "A három schnauzer csak méretben különbözik: kicsi, közepes és nagy.",
+		"akita,american-akita,shiba-inu": "A japán akita rókaszerű, vörös, szezám vagy fehér, fekete maszk nélkül. Az amerikai akita nehezebb, medvefejű, gyakran fekete maszkkal. A shiba kicsi.",
+		"shiba-inu,jindo,finnish-spitz,kishu,shikoku,kai-ken,hokkaido": "A finn spicc mindenütt rókavörös, hosszú, dús farokkal. A shiba kicsi, fehér uradzsiróval. A jindo és a kishu nagyobb, gyakran fehér. A shikoku szezám, a kai mindig csíkos, a hokkaido a legerősebb.",
+		"samoyed,american-eskimo,japanese-spitz,german-spitz,volpino,kishu": "Fehér spiccek: a szamojéd a legnagyobb, a mosolyával. Az amerikai eszkimó kutya ajka és orra fekete, oroszlángallérral. A japán spicc kicsi és hegyes pofájú. A volpino olasz és még kisebb. A német spicc pihés és kerek.",
+		"pomeranian,german-spitz,keeshond,volpino": "A törpespicc az apró. A német spicc nagyobb, fehér, fekete vagy narancs. A farkasspicc szürke, sötét szemüveggel. A volpino kicsi és többnyire fehér.",
+		"keeshond,norwegian-elkhound,eurasier,swedish-vallhund": "A farkasspiccnek szemüvege és dús sörénye van. A jávorszarvas-kutya szürke, fekete pofával és szorosan kunkorodó farokkal. Az eurasier arckifejezése nyugodtabb, sokféle színben. A vallhund alacsony, mint egy corgi.",
+		"jamthund,norwegian-elkhound,black-norwegian-elkhound,karelian-bear-dog": "A jämthund magasabb, krémszínű pofával és torokkal. A norvég szürke jávorszarvas-kutya nyerge sötétebb; a fekete teljesen fekete. A karéliai medvekutya fekete fehér jegyekkel.",
+		"east-siberian-laika,west-siberian-laika,russo-european-laika,yakutian-laika": "A nyugat-szibériai lajka farkasra hasonlít, gyakran fehér vagy szürke. A kelet-szibériai nagyobb és nehezebb. Az orosz-európai fekete-fehér. A jakut lajka foltos fehér szánhúzó kutya, gyakran kék szemmel.",
+		"maltese,bichon-frise,bolognese,coton-de-tulear,havanese": "A kis fehér kutyákat a szőrük különbözteti meg: a máltaié egyenes és selymes a földig; a bichon friséé göndör és kerekre nyírt; a bolognai pincsé pihés és laza; a cotoné puha, mint a pamut. A havannai pincs selymes, hullámos és sokféle színű.",
+		"shih-tzu,lhasa-apso,tibetan-terrier,pekingese": "A shih tzu pofája rövid és szögletes; a lhasáé hosszabb, a szőre keményebb. A tibeti terrier nagyobb és bozontosabb. A pekingi palotakutya alacsony, lapos arcú és sörényes.",
+		"yorkshire-terrier,australian-silky,biewer,australian-terrier": "A yorkie szőre hosszú, selymes, acélkék és cser; a silkyé rövidebb és nem ér a földig; a biewerhez fehér is társul. Az ausztrál terrier erősebb, gallérral és kemény szőrrel.",
+		"cavalier,king-charles-spaniel,papillon,japanese-chin": "A cavalier koponyája lapos, pofája rövid; a king charles feje boltozatos, arca lapos és felfelé álló. A papillon nagy pillangófülű. A japán csin lapos arcú, távol ülő szemekkel.",
+		"english-cocker,american-cocker,english-springer,welsh-springer,field-spaniel,sussex-spaniel": "Az amerikai cocker a legkisebb, boltozatos fejjel és dús szőrrel. Az angol cocker pofája hosszabb. Az angol springer magasabb, máj vagy fekete fehérrel; a welsh springer vörös-fehér. A field hosszú és alacsony; a sussex alacsony, nehéz, aranyos májszínű.",
+		"greyhound,whippet,italian-greyhound,galgo,magyar-agar": "Először a méret: angol agár nagy, whippet közepes, olasz agár törpe. A spanyol agár feje hosszabb és finomabb; a magyar agár erősebb.",
+		"irish-wolfhound,deerhound": "Mindkettő magas és durva szőrű. Az ír farkaskutya nehezebb és erősebb; a skót szarvasagár szikárabb és agárszerűbb, többnyire kékesszürke.",
+		"saluki,afghan-hound,borzoi,sloughi,azawakh,kazakh-tazy": "Az afgán agarat hosszú selyem borítja, bóbitával. Az orosz agárnak hosszú kosorra és selymes szőre van. A perzsa agár sima szőrű, fülén és farkán szőrzászlóval; az arab agárnak és az azawakhnak nincs szőrzászlója, az azawakh nagyon magas és sovány. A tazinak rojtos a füle és gyűrűs a farka.",
+		"pharaoh-hound,ibizan-hound,cirneco,podenco-canario": "Mind a négynek nagy álló füle van. Az ibizai kopó a legmagasabb, vörös-fehér; a fáraókutya egyszínű vöröses cser, borostyánszínű szemmel; a cirneco egy kis fáraó; a kanári-szigeteki kopó méretben középen van.",
+		"beagle,harrier,english-foxhound,american-foxhound,estonian-hound,beagle-harrier": "Ugyanaz a rajzolat, más méret: a beagle kicsi, a harrier közepes, a foxhoundok nagyok (az amerikai magasabb és könnyebb az angolnál).",
+		"basset-hound,basset-artesien-normand,basset-bleu-de-gascogne,drever,westphalian-dachsbracke": "A basset hound a legnehezebb, laza bőrrel és lecsüngő szemhéjjal. Az artésien normand könnyebb, háromszínű vagy őzbarna. A basset bleu kék pettyes. A drever és a vesztfáliai tacskókopó magasabb lábú, fehér hókával.",
+		"pbgv,gbgv,basset-fauve,griffon-fauve,briquet-griffon-vendeen,grand-griffon-vendeen": "A vendée-i griffonok a nevükkel együtt nőnek: a petit basset a legkisebb, a grand basset magasabb lábú, a briquet közepes, a grand griffon magas. A bretagne-iak őzbarnák: a basset fauve alacsony, a griffon fauve magas lábú.",
+		"bloodhound,black-and-tan-coonhound,hanover-hound": "A Szent Hubertus-kutya mélyen ráncos és lecsüngő szemhéjú. A fekete-cser mosómedvekopó simább, hosszú fülekkel. A hannoveri véreb vörös csíkos, maszkkal.",
+		"bluetick-coonhound,american-english-coonhound,treeing-walker,redbone-coonhound,plott-hound": "A bluetick sötétkék pettyes. Az amerikai angol mosómedvekopó pettyezett fehérrel. A treeing walker fehér feketével és cserrel. A redbone egyszínű vörös; a plott csíkos.",
+		"vizsla,wirehaired-vizsla,rhodesian-ridgeback,redbone-coonhound": "A magyar vizsla szikár, aranyos rozsdaszínű, vörös orral. A drótszőrű magyar vizsla szakállas. A ridgeback nagyobb, búzaszínű, a taréjjal. A redbone-nak kopófüle van.",
+		"weimaraner,german-shorthaired-pointer,pointer,braque-francais": "A weimari vizsla teljesen ezüstszürke. A német rövid szőrű vizsla májbarna vagy májpettyes. A pointer orrháta homorú, fehéren foltos. A francia vizsla májbarna pettyes, hosszabb fülű.",
+		"irish-setter,irish-red-white-setter,english-setter,gordon-setter": "A szettereket a szín különbözteti meg: egyszínű vörös az ír, vörös-fehér az ír vörös-fehér, pettyes az angol, fekete-cser a gordon.",
+		"german-wirehaired-pointer,wirehaired-pointing-griffon,spinone,cesky-fousek,slovak-roughhaired-pointer,german-roughhaired-pointer": "Durva szőrű vizslák: a német drótszőrű májderes, szakállas; a Korthals griffon kócosabb, szürkésbarna; a spinone nagy, kedves arcú, fehér vagy deres; a cseh szakállas vizsla barnaderes; a szlovák szürkederes, borostyánszínű szemmel.",
+		"large-munsterlander,small-munsterlander,german-longhaired-pointer": "A nagy münsterlandi vizsla fehér-fekete; a kicsi barna-fehér és kisebb; a német hosszú szőrű vizsla májbarna.",
+		"smooth-fox-terrier,wire-fox-terrier,jack-russell,parson-russell,rat-terrier,toy-fox-terrier": "A foxterrierek négyszögletesek és magasabbak; sima vagy drótszőrűek. A jack russell hosszabb, mint amilyen magas; a parson a magas lábú russell. A rat terrier nagy fülű és tarka; a toy foxterrier apró.",
+		"rat-terrier,teddy-roosevelt-terrier,american-hairless-terrier": "A Teddy Roosevelt-terrier egy rövid lábú rat terrier; az amerikai szőrtelen terriernek nincs szőre.",
+		"airedale,welsh-terrier,lakeland-terrier,irish-terrier": "Az airedale a nagy; a welsh egy kisebb airedale; a lakeland még kisebb, több színben. Az ír terrier teljesen vörös.",
+		"norwich-terrier,norfolk-terrier,cairn-terrier,border-terrier": "A norwich füle álló, a norfolké lebillenő. A cairn bozontosabb, rókaarcú. A border vidrafejű.",
+		"west-highland,cairn-terrier,scottish-terrier,sealyham": "A westie fehér, kerek fejű. Egy fehér cairn arca rókaszerűbb. A skót terrier hosszú fejű és többnyire fekete. A sealyham fehér, lebillenő fülű és hosszú szakállú.",
+		"bernese,greater-swiss,entlebucher,appenzeller": "A hosszú szőrű a berni pásztorkutya. A nagy svájci nagy és rövid szőrű; az appenzelli közepes, kunkorodó farokkal; az entlebuchi a legkisebb, gyakran csonka farokkal.",
+		"mastiff,bullmastiff,dogue-de-bordeaux,cane-corso,neapolitan-mastiff,boerboel": "Az angol masztiff hatalmas, fekete maszkkal. A bullmastiff kisebb és zömök. A bordeaux-i dog vörös, óriási fejjel és fekete maszk nélkül. A cane corso sportos, gyakran fekete vagy szürke. A nápolyi masztiffot redők burkolják. A boerboel négyszögletes és izmos.",
+		"pyrenean-mountain-dog,maremma,kuvasz,slovak-cuvac,tatra-shepherd": "Fehér hegyi kutyák: a pireneusinak dupla farkaskarma és gyakran szürke foltok a fején. A maremmai durva szőrű, medvefejű. A kuvasz hullámos. A csuvacs és a tátrai könnyebb, a tátrai dús sörénnyel.",
+		"pyrenean-mastiff,spanish-mastiff": "A pireneusi masztiff fehér éles foltokkal és hosszabb szőrrel; a spanyol masztiff többnyire őzbarna vagy csíkos, nehezebb laza bőrrel.",
+		"newfoundland,landseer": "Az új-fundlandi többnyire fekete; a landseer fehér fekete foltokkal, és magasabb.",
+		"kangal,anatolian-shepherd,central-asian-shepherd,caucasian-shepherd": "A kangal világos őzbarna fekete maszkkal. Az anatóliai juhászkutya több színben fordul elő. A közép-ázsiai tömör és rövid szőrű; a kaukázusinak medveszerű, sűrű bundája van.",
+		"mioritic-shepherd,carpathian-shepherd,bucovina-shepherd,romanian-raven-shepherd": "A mioritic bozontos, fehér vagy világosszürke; a kárpáti farkasszínű; a bukovinai fehér foltokkal; a corb fekete.",
+		"komondor,puli,bergamasco,spanish-water-dog": "Zsinóros szőr: a komondor óriási és fehér; a puli közepes és többnyire fekete; a bergamói szürke, lapos lapokkal; a spanyol vízikutya gyapjas és kisebb.",
+		"poodle,portuguese-water-dog,lagotto,barbet,spanish-water-dog": "Göndör vízi kutyák: az uszkár nyírt és elegáns; a portugál erősebb, gyakran oroszlánnyírással; a lagotto kerek fejű, sűrű fürtökkel; a barbet hosszú szakállú és gyapjas szőrű.",
+		"old-english-sheepdog,bearded-collie,polish-lowland-sheepdog,briard,tibetan-terrier": "Bozontos kutyák: a bobtail tömör, szürke-fehér, farok nélkül. A szakállas collie szikár, választékos szőrrel. A lengyel alföldi juhászkutya zömök és kisebb. A briard nagy, dupla farkaskarommal. A tibeti terriernek hótalpszerű mancsai vannak.",
+		"chihuahua,russian-toy,prague-ratter,miniature-pinscher": "A csivava feje boltozatos, almaszerű. Az orosz toy magasabb lábú, nagy (gyakran rojtos) fülekkel. A prágai patkányfogó apró fekete-cser, kerekebb fejjel. A törpe pinscher sima szőrű és magasan lép.",
+		"brussels-griffon,griffon-belge,petit-brabancon,affenpinscher": "A belga griffonoknak ugyanaz az arcuk: a vörös durva szőrű a brüsszeli, a fekete durva szőrű a belga, a sima szőrű a kis brabanti. Az affenpinscher fekete, kócosabb, majomarcú.",
+		"grand-bleu-de-gascogne,petit-bleu-de-gascogne,griffon-bleu-de-gascogne,basset-bleu-de-gascogne": "A gascogne-i kék kopók méretben és szőrben különböznek: a grand nagy, a petit kisebb, a griffon durva szőrű, a basset alacsony.",
+		"anglo-francais-tricolore,anglo-francais-blanc-noir,anglo-francais-blanc-orange,french-tricolour-hound,french-white-black-hound,french-white-orange-hound": "A nagy francia falkakopókat a színükről ismerni fel: háromszínű, fehér-fekete vagy fehér-narancs. Az angol-francia fajták erősebbek, angol vérrel.",
+		"swiss-hound,small-swiss-hound": "Ugyanaz a négy szín: a kis svájci kopó a rövid lábú.",
+		"hanover-hound,bavarian-mountain-hound": "Mindkettő vörös, sötét maszkkal. A hannoveri nehezebb és ráncosabb; a bajor könnyebb és mozgékonyabb.",
+		"istrian-shorthaired,istrian-coarsehaired": "Mindkettő fehér naranccsal: rövid vagy durva szőr.",
+		"hamiltonstovare,finnish-hound,schillerstovare,smaland-hound": "A hamiltonstövare és a finn kopó háromszínű, fekete nyereggel és fehér hókával. A schillerstövare fekete-cser fehér nélkül. A smålandi kopó fekete-cser és zömök.",
+		"czechoslovakian-wolfdog,saarloos-wolfdog,siberian-husky": "A farkaskutyák magasabbak és szikárabbak a huskynál, borostyánszínű szemmel; a huskynak maszkja és gyakran kék szeme van.",
+		"pointer,dalmatian": "Foltos fehér, rövid szőrű kutya: a dalmatát apró kerek foltok borítják; a pointer foltjai nagyobbak, orrháta homorú."
+	}
+}

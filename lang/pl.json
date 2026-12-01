@@ -1,0 +1,1693 @@
+{
+	"ui": {
+		"home_aria": "Strona główna SampleSize_1",
+		"sub": "Naucz się rozpoznawać każdą rasę",
+		"groups_aria": "Grupy",
+		"groups_title": "Grupy",
+		"tool_name": "Dog Breeds",
+		"settings": "Ustawienia",
+		"how": "Jak to działa",
+		"clean_exit": "Wyjdź z czystego widoku",
+		"stat_acc": "Trafność",
+		"stat_streak": "Seria",
+		"stat_time": "Czas",
+		"done": "Gotowe",
+		"mode": "Tryb",
+		"set": "Rasy",
+		"answer": "Odpowiadaj",
+		"answer_choose": "Wybierając",
+		"answer_type": "Wpisując",
+		"restart": "Od nowa",
+		"clean_view": "Czysty widok",
+		"credit": "Zdjęcia: Wikimedia Commons i Flickr, każde sprawdzone na oko i podpisane na zdjęciu nazwiskiem autora (tylko wolne licencje), pokazywane prosto stamtąd, gdzie są; zdjęcia z Flickr znalezione przez Openverse. Rasy: nomenklatura FCI, lista ras AKC i jego ranking 2025 oraz UKC. Nazwy, grupy i notatki napisane dla tego narzędzia. Autor: @samplesize_1.",
+		"intro_title": "Poznaj każdą rasę psa",
+		"intro_1": "<b>387 ras</b>: każda rasa uznana przez FCI, każda rasa AKC i kilka popularnych, które prowadzi tylko United Kennel Club. Zacznij od <b>Popularnych</b> (60), potem 206 ras <b>AKC</b>, potem <b>Wszystkie rasy</b>.",
+		"intro_2": "Wybieranie jest łatwiejsze niż wpisywanie: przełącz <b>Odpowiadaj</b> w ustawieniach, gdy będziesz gotowy. <b>Mieszańce</b> (labradoodle, cavapoo…) to nie rasy: tam nazywasz oboje rodziców.",
+		"intro_3": "Zdjęcia pochodzą z Wikimedia Commons i Flickr, każde sprawdzone na oko, i wczytują się w trakcie gry. Twoje postępy zostają w tej przeglądarce. Nazwy ras po polsku; notatki są po angielsku.",
+		"start": "Start",
+		"key_space": "Spacja",
+		"set.popular": "Popularne",
+		"set.akc": "AKC",
+		"set.every": "Wszystkie rasy",
+		"set.crosses": "Mieszańce",
+		"set_hint.popular": "{n} ras, które najpewniej spotkasz: top 50 AKC z 2025 roku i dziesięć innych, popularnych na całym świecie.",
+		"set_hint.akc": "Wszystkie rasy uznane przez American Kennel Club, razem {n} (jego collie w obu odmianach sierści, uczony jako dwie).",
+		"set_hint.every": "Wszystkie, razem {n}: każda rasa FCI, każda rasa AKC i siedem popularnych ras UKC, takich jak pitbul.",
+		"set_hint.crosses": "Mieszańce designerskie, razem {n}. To nie rasy i różnią się za bardzo, by rozpoznać je na zdjęciu, więc nazywasz ich dwie rasy rodzicielskie.",
+		"set_title.popular": "Popularne rasy: {n}",
+		"set_title.akc": "Rasy AKC: {n}",
+		"set_title.every": "Wszystkie rasy: {n}",
+		"group_title": "{group}: {n}",
+		"crosses_title": "Mieszańce designerskie: {n}",
+		"group.herding": "Owczarki i psy pasterskie",
+		"group.pinscher": "Pinczery i sznaucery",
+		"group.mastiff": "Molosy i psy górskie",
+		"group.terrier": "Teriery",
+		"group.spitz": "Szpice i psy w typie pierwotnym",
+		"group.scent": "Psy gończe",
+		"group.pointer": "Wyżły i setery",
+		"group.retriever": "Retrievery i spaniele",
+		"group.companion": "Psy do towarzystwa",
+		"group.sighthound": "Charty",
+		"kind.herding": "pies pasterski",
+		"kind.pinscher": "pinczer albo sznaucer",
+		"kind.mastiff": "molos albo pies górski",
+		"kind.terrier": "terier",
+		"kind.spitz": "szpic albo pies w typie pierwotnym",
+		"kind.scent": "pies gończy",
+		"kind.pointer": "wyżeł albo seter",
+		"kind.retriever": "retriever, spaniel albo pies dowodny",
+		"kind.companion": "pies do towarzystwa",
+		"kind.sighthound": "chart",
+		"size.T": "Miniaturowy",
+		"size.S": "Mały",
+		"size.M": "Średni",
+		"size.L": "Duży",
+		"size.G": "Olbrzymi",
+		"all_groups": "Wszystkie grupy",
+		"all_crosses": "Wszystkie mieszańce",
+		"rail_path": "Grupy idą za FCI: psy hodowane do tej samej pracy zwykle wyglądają podobnie.",
+		"rail_crosses": "Pierwsze krzyżówki dwóch ras, nazwane od rodziców.",
+		"mode_hint.study": "Przeglądaj rasy. Dotknij jednej, żeby zobaczyć zdjęcia, na co zwracać uwagę i jej sobowtóry.",
+		"mode_hint.practice": "Nazwij rasę na każdym zdjęciu. Rasy, których jeszcze nie znasz, pojawiają się najczęściej, a pomyłki wracają.",
+		"mode_hint.test": "Wszystkie ({n}) po razie, na czas, bez pomocy. Twój najlepszy wynik zostaje zapisany.",
+		"mode_hint_crosses.study": "Przeglądaj mieszańce. Dotknij jednego, żeby zobaczyć jego dwie rasy rodzicielskie.",
+		"mode_hint_crosses.practice": "Nazwij dwie rasy rodzicielskie każdego mieszańca. Pomyłki wracają.",
+		"mode_hint_crosses.test": "Wszystkie mieszańce ({n}) po razie, na czas. Twój najlepszy wynik zostaje zapisany.",
+		"answer_hint.choose": "Wybierz spośród czterech. Złe odpowiedzi to jej sobowtóry, jeśli jakieś ma.",
+		"answer_hint.type": "Wpisz nazwę. Inne nazwy też się liczą (także angielskie), podobnie jak drobna literówka w długiej nazwie.",
+		"answer_hint_crosses": "Mieszańce zawsze się wybiera: cztery pary rodziców.",
+		"keys_study": "<kbd>←</kbd> <kbd>→</kbd> poprzednia i następna rasa · <kbd>Spacja</kbd> następne zdjęcie · <kbd>B</kbd> z powrotem do wszystkich · <kbd>P</kbd> ćwicz",
+		"keys_choose": "<kbd>1</kbd>–<kbd>4</kbd> wybierz · <kbd>Spacja</kbd> dalej",
+		"keys_type": "<kbd>Enter</kbd> sprawdź · <kbd>Spacja</kbd> dalej",
+		"best_test": "Najlepszy test tutaj: <b>{score}/{total}</b> w {time}",
+		"no_test": "Tu nie było jeszcze testu.",
+		"which_breed": "Jaka to rasa?",
+		"pick_meta": "Wybierz jej nazwę",
+		"type_meta": "Wpisz jej nazwę",
+		"type_ph": "Nazwa rasy",
+		"type_aria": "Nazwa rasy",
+		"check": "Sprawdź",
+		"hint": "Podpowiedź",
+		"hint_1": "{kind} · rozmiar: {size} · pochodzenie: {country}",
+		"show_answer": "Pokaż odpowiedź",
+		"skip": "Pomiń",
+		"which_one": "Który {word}?",
+		"be_specific": "Tak nazywa się więcej niż jedna rasa: podaj którą",
+		"could_be": "Może to być: {names}.",
+		"cross_ask": "Z jakich dwóch ras powstaje {name}?",
+		"cross_meta": "Wybierz rodziców",
+		"cross_short": "Mieszaniec designerski",
+		"cross_note": "{name} to pierwsza krzyżówka dwóch ras, a nie osobna rasa: szczenięta się różnią, nawet w jednym miocie.",
+		"again": "jeszcze raz",
+		"n_of": "{i} z {n}",
+		"correct": "Dobrze",
+		"correct_spelled": "Dobrze: pisze się {name}",
+		"correct_hinted": "Dobrze, z podpowiedzią",
+		"not_quite": "Nie całkiem",
+		"the_answer": "Odpowiedź",
+		"you_said": "Odpowiedziałeś: {name}",
+		"you_said_short": "odpowiedziałeś: {name}",
+		"not_a_breed": "„{text}” to nie rasa, którą znamy",
+		"that_was": "{name}: {note}",
+		"to_come_back": {
+			"one": "Wróci: {n}",
+			"few": "Wrócą: {n}",
+			"many": "Wróci: {n}",
+			"other": "Wróci: {n}"
+		},
+		"also_called": "Inne nazwy: {names}",
+		"next": "Dalej",
+		"test_was": "To była ta",
+		"result": "wynik",
+		"perfect": "Idealnie!",
+		"score_line": "{score} z {total} dobrze",
+		"in_time": "w {time}",
+		"new_best": "nowy rekord",
+		"skipped_n": {
+			"one": "{n} zdjęcie się nie wczytało",
+			"few": "{n} zdjęcia się nie wczytały",
+			"many": "{n} zdjęć się nie wczytało",
+			"other": "{n} zdjęcia się nie wczytało"
+		},
+		"missed_below": "Pomyłki są poniżej. Dotknij jednej, żeby ją poznać.",
+		"nothing_missed": "Bez pomyłek.",
+		"score": "Wynik",
+		"time": "Czas",
+		"skipped": "pominięte",
+		"study_it": "Poznaj tę rasę",
+		"try_again": "Spróbuj jeszcze raz",
+		"study_tip": "Dotknij rasy, żeby zobaczyć ją z bliska. Zaznaczone są poznane: dwa razy z rzędu dobrze w ćwiczeniu albo dobrze w teście.",
+		"crosses_tip": "Dotknij mieszańca, żeby zobaczyć jego rodziców.",
+		"learned_n": "Poznane: {n} z {total}",
+		"look_for": "Na co zwracać uwagę",
+		"mixed_up_with": "Łatwo pomylić z",
+		"wikipedia": "Więcej w Wikipedii (po angielsku)",
+		"all_breeds": "Wszystkie rasy",
+		"prev_breed": "Poprzednia",
+		"next_breed": "Następna",
+		"practise_these": "Ćwicz te",
+		"fci_no": "FCI {n}",
+		"akc_rank": "AKC nr {n} w 2025",
+		"akc_new": "AKC, nowa w 2026",
+		"ukc": "UKC",
+		"nothing_here": "Brak ras",
+		"nothing_here_meta": "W tym zestawie nie ma ras z tej grupy. Wybierz inną grupę albo zestaw.",
+		"photo_loading": "Wczytywanie zdjęcia",
+		"photo_alt": "Pies: {name}",
+		"photo_alt_quiz": "Pies do nazwania",
+		"photo_prev": "Poprzednie zdjęcie",
+		"photo_next": "Następne zdjęcie",
+		"photo_credit": "Zdjęcie: {who}{licence} · {src}",
+		"photo_credit_src": "Zdjęcie{licence} · {src}",
+		"commons": "Wikimedia Commons",
+		"flickr": "Flickr",
+		"no_photo": "Nie udało się wczytać zdjęcia",
+		"no_photo_title": "Brak zdjęcia"
+	},
+	"breeds": {
+		"groenendael": [
+			"Groenendael",
+			"Owczarek belgijski groenendael"
+		],
+		"tervuren": [
+			"Tervueren",
+			"Owczarek belgijski tervueren"
+		],
+		"malinois": [
+			"Malinois",
+			"Owczarek belgijski malinois"
+		],
+		"laekenois": [
+			"Laekenois",
+			"Owczarek belgijski laekenois"
+		],
+		"old-english-sheepdog": [
+			"Owczarek staroangielski",
+			"Bobtail"
+		],
+		"cardigan-corgi": [
+			"Welsh corgi cardigan"
+		],
+		"pembroke-corgi": [
+			"Welsh corgi pembroke"
+		],
+		"beauceron": [
+			"Owczarek francuski beauceron",
+			"Beauceron"
+		],
+		"catalan-sheepdog": [
+			"Owczarek kataloński"
+		],
+		"shetland-sheepdog": [
+			"Owczarek szetlandzki",
+			"Sheltie"
+		],
+		"portuguese-sheepdog": [
+			"Owczarek portugalski"
+		],
+		"briard": [
+			"Owczarek francuski briard",
+			"Briard"
+		],
+		"pyrenean-shepherd": [
+			"Owczarek pirenejski"
+		],
+		"slovak-cuvac": [
+			"Czuwacz słowacki"
+		],
+		"rough-collie": [
+			"Owczarek szkocki długowłosy",
+			"Collie"
+		],
+		"german-shepherd": [
+			"Owczarek niemiecki"
+		],
+		"berger-picard": [
+			"Owczarek pikardyjski"
+		],
+		"bouvier-des-flandres": [
+			"Flandryjski pies pasterski",
+			"Bouvier des Flandres"
+		],
+		"bergamasco": [
+			"Owczarek bergamaski"
+		],
+		"maremma": [
+			"Owczarek maremmański",
+			"Owczarek maremmano-abruzzese"
+		],
+		"dutch-shepherd": [
+			"Owczarek holenderski"
+		],
+		"polish-lowland-sheepdog": [
+			"Polski owczarek nizinny",
+			"PON"
+		],
+		"tatra-shepherd": [
+			"Polski owczarek podhalański",
+			"Owczarek podhalański"
+		],
+		"croatian-sheepdog": [
+			"Owczarek chorwacki"
+		],
+		"australian-cattle-dog": [
+			"Australijski pies pasterski",
+			"Blue heeler"
+		],
+		"australian-kelpie": [
+			"Australijski kelpie",
+			"Kelpie"
+		],
+		"smooth-collie": [
+			"Owczarek szkocki krótkowłosy"
+		],
+		"saarloos-wolfdog": [
+			"Wilczak saarlooski"
+		],
+		"schapendoes": [
+			"Holenderski owczarek schapendoes",
+			"Schapendoes"
+		],
+		"majorca-shepherd": [
+			"Owczarek majorkański"
+		],
+		"south-russian-shepherd": [
+			"Owczarek południoworosyjski"
+		],
+		"czechoslovakian-wolfdog": [
+			"Czechosłowacki wilczak"
+		],
+		"australian-shepherd": [
+			"Owczarek australijski",
+			"Aussie"
+		],
+		"white-swiss-shepherd": [
+			"Biały owczarek szwajcarski"
+		],
+		"mioritic-shepherd": [
+			"Owczarek rumuński mioritic"
+		],
+		"carpathian-shepherd": [
+			"Owczarek rumuński karpacki"
+		],
+		"stumpy-tail-cattle-dog": [
+			"Australijski pies pasterski krótkoogonowy"
+		],
+		"bohemian-shepherd": [
+			"Owczarek czeski",
+			"Chodský pes"
+		],
+		"mini-american-shepherd": [
+			"Miniaturowy owczarek amerykański"
+		],
+		"austrian-pinscher": [
+			"Pinczer austriacki"
+		],
+		"dobermann": [
+			"Doberman"
+		],
+		"giant-schnauzer": [
+			"Sznaucer olbrzym"
+		],
+		"standard-schnauzer": [
+			"Sznaucer średni"
+		],
+		"miniature-schnauzer": [
+			"Sznaucer miniaturowy"
+		],
+		"german-pinscher": [
+			"Pinczer średni",
+			"Pinczer niemiecki"
+		],
+		"miniature-pinscher": [
+			"Pinczer miniaturowy",
+			"Ratlerek"
+		],
+		"affenpinscher": [
+			"Affenpinczer"
+		],
+		"dutch-smoushond": [
+			"Holenderski smoushond"
+		],
+		"black-russian-terrier": [
+			"Czarny terier rosyjski"
+		],
+		"sharplaninac": [
+			"Owczarek szarpłaniński"
+		],
+		"bernese": [
+			"Berneński pies pasterski"
+		],
+		"entlebucher": [
+			"Entlebucher sennenhund",
+			"Entlebucher"
+		],
+		"newfoundland": [
+			"Nowofundland"
+		],
+		"greater-swiss": [
+			"Duży szwajcarski pies pasterski"
+		],
+		"st-bernard": [
+			"Bernardyn"
+		],
+		"spanish-mastiff": [
+			"Mastif hiszpański"
+		],
+		"pyrenean-mastiff": [
+			"Mastif pirenejski"
+		],
+		"dogue-de-bordeaux": [
+			"Dog z Bordeaux"
+		],
+		"pyrenean-mountain-dog": [
+			"Pirenejski pies górski"
+		],
+		"boxer": [
+			"Bokser"
+		],
+		"bulldog": [
+			"Buldog angielski"
+		],
+		"castro-laboreiro": [
+			"Pies z Castro Laboreiro"
+		],
+		"estrela-mountain-dog": [
+			"Owczarek z Serra da Estrela"
+		],
+		"neapolitan-mastiff": [
+			"Mastif neapolitański"
+		],
+		"tibetan-mastiff": [
+			"Mastif tybetański"
+		],
+		"great-dane": [
+			"Dog niemiecki"
+		],
+		"ca-de-bou": [
+			"Pies z Majorki",
+			"Ca de bou"
+		],
+		"mastiff": [
+			"Mastif angielski",
+			"Mastif"
+		],
+		"karst-shepherd": [
+			"Owczarek krasowy"
+		],
+		"dogo-argentino": [
+			"Dog argentyński"
+		],
+		"kangal": [
+			"Owczarek kangal",
+			"Kangal"
+		],
+		"caucasian-shepherd": [
+			"Owczarek kaukaski"
+		],
+		"central-asian-shepherd": [
+			"Owczarek środkowoazjatycki",
+			"Alabai"
+		],
+		"saint-miguel-cattle-dog": [
+			"Pies z São Miguel",
+			"Cão fila de São Miguel"
+		],
+		"presa-canario": [
+			"Dog kanaryjski"
+		],
+		"cimarron-uruguayo": [
+			"Cimarron urugwajski"
+		],
+		"danish-swedish-farmdog": [
+			"Duńsko-szwedzki pies gospodarski"
+		],
+		"bucovina-shepherd": [
+			"Owczarek rumuński z Bukowiny"
+		],
+		"transmontano-mastiff": [
+			"Mastif z Trás-os-Montes"
+		],
+		"continental-bulldog": [
+			"Buldog kontynentalny"
+		],
+		"romanian-raven-shepherd": [
+			"Owczarek rumuński corb"
+		],
+		"campeiro-bulldog": [
+			"Buldog campeiro"
+		],
+		"kerry-blue": [
+			"Kerry blue terier"
+		],
+		"cairn-terrier": [
+			"Cairn terier"
+		],
+		"airedale": [
+			"Airedale terier"
+		],
+		"australian-terrier": [
+			"Terier australijski"
+		],
+		"bedlington": [
+			"Bedlington terier"
+		],
+		"border-terrier": [
+			"Border terier"
+		],
+		"bull-terrier": [
+			"Bulterier"
+		],
+		"smooth-fox-terrier": [
+			"Foksterier krótkowłosy"
+		],
+		"english-toy-terrier": [
+			"Toy terier angielski"
+		],
+		"wheaten-terrier": [
+			"Irish soft coated wheaten terier",
+			"Terier irlandzki pszeniczny"
+		],
+		"lakeland-terrier": [
+			"Lakeland terier"
+		],
+		"manchester-terrier": [
+			"Manchester terier"
+		],
+		"norwich-terrier": [
+			"Norwich terier"
+		],
+		"scottish-terrier": [
+			"Szkocki terier",
+			"Scottie"
+		],
+		"sealyham": [
+			"Sealyham terier"
+		],
+		"skye-terrier": [
+			"Skye terier"
+		],
+		"staffordshire-bull-terrier": [
+			"Staffordshire bulterier"
+		],
+		"welsh-terrier": [
+			"Welsh terier"
+		],
+		"west-highland": [
+			"West highland white terier",
+			"Westie"
+		],
+		"yorkshire-terrier": [
+			"Yorkshire terier",
+			"York"
+		],
+		"german-hunting-terrier": [
+			"Niemiecki terier myśliwski",
+			"Jagdterier"
+		],
+		"irish-terrier": [
+			"Terier irlandzki"
+		],
+		"dandie-dinmont": [
+			"Dandie dinmont terier"
+		],
+		"wire-fox-terrier": [
+			"Foksterier szorstkowłosy"
+		],
+		"australian-silky": [
+			"Silky terier",
+			"Australijski silky terier"
+		],
+		"cesky-terrier": [
+			"Terier czeski"
+		],
+		"japanese-terrier": [
+			"Terier japoński"
+		],
+		"norfolk-terrier": [
+			"Norfolk terier"
+		],
+		"american-staffordshire": [
+			"Amerykański staffordshire terier",
+			"Amstaff"
+		],
+		"glen-of-imaal": [
+			"Irlandzki glen of imaal terier"
+		],
+		"parson-russell": [
+			"Parson russell terier"
+		],
+		"brazilian-terrier": [
+			"Terier brazylijski"
+		],
+		"jack-russell": [
+			"Jack russell terier"
+		],
+		"miniature-bull-terrier": [
+			"Bulterier miniaturowy"
+		],
+		"valencian-terrier": [
+			"Terier walencki",
+			"Ratonero valenciano"
+		],
+		"andalusian-terrier": [
+			"Terier andaluzyjski",
+			"Ratonero bodeguero andaluz"
+		],
+		"american-hairless-terrier": [
+			"Amerykański terier bezwłosy"
+		],
+		"biewer": [
+			"Biewer terier",
+			"Biewer yorkshire terier"
+		],
+		"rat-terrier": [
+			"Rat terier"
+		],
+		"teddy-roosevelt-terrier": [
+			"Terier Teddy’ego Roosevelta"
+		],
+		"toy-fox-terrier": [
+			"Toy foksterier"
+		],
+		"pit-bull": [
+			"Amerykański pit bull terier",
+			"Pitbul"
+		],
+		"american-bully": [
+			"Amerykański bully"
+		],
+		"patterdale": [
+			"Patterdale terier"
+		],
+		"dachshund": [
+			"Jamnik"
+		],
+		"swedish-vallhund": [
+			"Szwedzki vallhund",
+			"Västgötaspets"
+		],
+		"karelian-bear-dog": [
+			"Karelski pies na niedźwiedzie"
+		],
+		"finnish-spitz": [
+			"Szpic fiński"
+		],
+		"ibizan-hound": [
+			"Podenco z Ibizy",
+			"Podenco ibicenco"
+		],
+		"portuguese-podengo": [
+			"Podengo portugalski"
+		],
+		"keeshond": [
+			"Szpic wilczy",
+			"Keeshond"
+		],
+		"pomeranian": [
+			"Szpic miniaturowy",
+			"Pomeranian"
+		],
+		"german-spitz": [
+			"Szpic niemiecki"
+		],
+		"swedish-lapphund": [
+			"Lapphund szwedzki"
+		],
+		"finnish-lapphund": [
+			"Lapphund fiński"
+		],
+		"volpino": [
+			"Szpic włoski",
+			"Volpino italiano"
+		],
+		"canadian-eskimo-dog": [
+			"Kanadyjski pies eskimoski"
+		],
+		"samoyed": [
+			"Samojed"
+		],
+		"xoloitzcuintle": [
+			"Meksykański pies bezwłosy",
+			"Xoloitzcuintle"
+		],
+		"norwegian-buhund": [
+			"Buhund norweski"
+		],
+		"norwegian-elkhound": [
+			"Szary norweski elkhund",
+			"Elkhund"
+		],
+		"pharaoh-hound": [
+			"Pies faraona"
+		],
+		"japanese-spitz": [
+			"Szpic japoński"
+		],
+		"lundehund": [
+			"Lundehund norweski"
+		],
+		"black-norwegian-elkhound": [
+			"Czarny norweski elkhund"
+		],
+		"canaan-dog": [
+			"Pies kanaański"
+		],
+		"greenland-dog": [
+			"Pies grenlandzki"
+		],
+		"lapponian-herder": [
+			"Lapoński pies pasterski"
+		],
+		"icelandic-sheepdog": [
+			"Szpic islandzki",
+			"Islandzki pies pasterski"
+		],
+		"russo-european-laika": [
+			"Łajka rosyjsko-europejska"
+		],
+		"east-siberian-laika": [
+			"Łajka wschodniosyberyjska"
+		],
+		"west-siberian-laika": [
+			"Łajka zachodniosyberyjska"
+		],
+		"peruvian-hairless": [
+			"Peruwiański pies bezwłosy"
+		],
+		"podenco-canario": [
+			"Podenco kanaryjski"
+		],
+		"jindo": [
+			"Koreański jindo",
+			"Jindo"
+		],
+		"thai-ridgeback": [
+			"Tajski ridgeback"
+		],
+		"american-akita": [
+			"Akita amerykańska"
+		],
+		"taiwan-dog": [
+			"Pies tajwański"
+		],
+		"thai-bangkaew": [
+			"Tajski bangkaew"
+		],
+		"kintamani": [
+			"Pies kintamani-bali",
+			"Kintamani"
+		],
+		"yakutian-laika": [
+			"Łajka jakucka"
+		],
+		"american-eskimo": [
+			"Amerykański pies eskimoski"
+		],
+		"carolina-dog": [
+			"Pies z Karoliny",
+			"Amerykańskie dingo"
+		],
+		"griffon-nivernais": [
+			"Gryfon nivernais"
+		],
+		"briquet-griffon-vendeen": [
+			"Gryfon vendeeński briquet"
+		],
+		"gascon-saintongeois": [
+			"Gończy gaskońsko-saintongeski"
+		],
+		"grand-bleu-de-gascogne": [
+			"Duży niebieski gończy gaskoński"
+		],
+		"artois-hound": [
+			"Gończy z Artois"
+		],
+		"petit-bleu-de-gascogne": [
+			"Mały niebieski gończy gaskoński"
+		],
+		"griffon-bleu-de-gascogne": [
+			"Gryfon niebieski gaskoński"
+		],
+		"gbgv": [
+			"Duży gryfon vendeeński basset"
+		],
+		"basset-artesien-normand": [
+			"Basset artezyjsko-normandzki"
+		],
+		"basset-bleu-de-gascogne": [
+			"Basset niebieski gaskoński"
+		],
+		"basset-fauve": [
+			"Basset płowy bretoński"
+		],
+		"finnish-hound": [
+			"Gończy fiński"
+		],
+		"polish-hound": [
+			"Ogar polski"
+		],
+		"swiss-hound": [
+			"Szwajcarski pies gończy"
+		],
+		"small-swiss-hound": [
+			"Mały szwajcarski pies gończy"
+		],
+		"styrian-hound": [
+			"Styryjski gończy szorstkowłosy"
+		],
+		"brandlbracke": [
+			"Austriacki gończy gładkowłosy",
+			"Brandlbracke"
+		],
+		"griffon-fauve": [
+			"Gryfon płowy bretoński"
+		],
+		"pbgv": [
+			"Mały gryfon vendeeński basset"
+		],
+		"tyrolean-hound": [
+			"Gończy tyrolski"
+		],
+		"bloodhound": [
+			"Posokowiec świętego Huberta",
+			"Bloodhound"
+		],
+		"westphalian-dachsbracke": [
+			"Westfalski dachsbracke"
+		],
+		"smaland-hound": [
+			"Gończy smalandzki"
+		],
+		"schillerstovare": [
+			"Gończy Schillera"
+		],
+		"hamiltonstovare": [
+			"Gończy Hamiltona"
+		],
+		"rhodesian-ridgeback": [
+			"Rodezjański grzbietowiec",
+			"Ridgeback"
+		],
+		"serbian-hound": [
+			"Gończy serbski"
+		],
+		"istrian-shorthaired": [
+			"Gończy istryjski krótkowłosy"
+		],
+		"istrian-coarsehaired": [
+			"Gończy istryjski szorstkowłosy"
+		],
+		"dalmatian": [
+			"Dalmatyńczyk"
+		],
+		"posavac": [
+			"Gończy posawski"
+		],
+		"barak": [
+			"Gończy bośniacki szorstkowłosy",
+			"Barak"
+		],
+		"english-foxhound": [
+			"Foxhound angielski"
+		],
+		"segugio-italiano": [
+			"Gończy włoski",
+			"Segugio italiano"
+		],
+		"dunker": [
+			"Gończy norweski",
+			"Dunker"
+		],
+		"sabueso-espanol": [
+			"Gończy hiszpański"
+		],
+		"hanover-hound": [
+			"Posokowiec hanowerski"
+		],
+		"hellenic-hound": [
+			"Gończy grecki"
+		],
+		"bavarian-mountain-hound": [
+			"Posokowiec bawarski"
+		],
+		"french-tricolour-hound": [
+			"Francuski gończy trójbarwny"
+		],
+		"french-white-black-hound": [
+			"Francuski gończy biało-czarny"
+		],
+		"serbian-tricolour-hound": [
+			"Serbski gończy trójbarwny"
+		],
+		"transylvanian-hound": [
+			"Gończy siedmiogrodzki"
+		],
+		"slovak-hound": [
+			"Gończy słowacki"
+		],
+		"alpine-dachsbracke": [
+			"Alpejski gończy krótkonożny"
+		],
+		"hygen-hound": [
+			"Gończy Hygena"
+		],
+		"halden-hound": [
+			"Gończy haldeński"
+		],
+		"brazilian-tracker": [
+			"Tropowiec brazylijski"
+		],
+		"montenegrin-hound": [
+			"Czarnogórski gończy górski"
+		],
+		"grand-griffon-vendeen": [
+			"Duży gryfon vendeeński"
+		],
+		"german-hound": [
+			"Gończy niemiecki"
+		],
+		"black-and-tan-coonhound": [
+			"Coonhound czarny podpalany"
+		],
+		"american-foxhound": [
+			"Foxhound amerykański"
+		],
+		"french-white-orange-hound": [
+			"Francuski gończy biało-pomarańczowy"
+		],
+		"anglo-francais-tricolore": [
+			"Duży gończy angielsko-francuski trójbarwny"
+		],
+		"anglo-francais-blanc-noir": [
+			"Duży gończy angielsko-francuski biało-czarny"
+		],
+		"anglo-francais-blanc-orange": [
+			"Duży gończy angielsko-francuski biało-pomarańczowy"
+		],
+		"anglo-francais-petite-venerie": [
+			"Mały gończy angielsko-francuski"
+		],
+		"gonczy-polski": [
+			"Gończy polski"
+		],
+		"segugio-maremmano": [
+			"Gończy maremmański"
+		],
+		"estonian-hound": [
+			"Gończy estoński"
+		],
+		"segugio-appennino": [
+			"Gończy apeniński"
+		],
+		"sabueso-fino-colombiano": [
+			"Kolumbijski gończy fino"
+		],
+		"american-english-coonhound": [
+			"Amerykański coonhound angielski"
+		],
+		"pointer": [
+			"Pointer angielski",
+			"Pointer"
+		],
+		"english-setter": [
+			"Seter angielski"
+		],
+		"gordon-setter": [
+			"Seter szkocki gordon",
+			"Gordon setter"
+		],
+		"vizsla": [
+			"Wyżeł węgierski krótkowłosy",
+			"Vizsla"
+		],
+		"burgos-pointer": [
+			"Wyżeł z Burgos"
+		],
+		"brittany": [
+			"Spaniel bretoński",
+			"Epagneul breton"
+		],
+		"german-wirehaired-pointer": [
+			"Wyżeł niemiecki szorstkowłosy",
+			"Drahthaar"
+		],
+		"weimaraner": [
+			"Wyżeł weimarski",
+			"Weimaraner"
+		],
+		"small-munsterlander": [
+			"Mały münsterländer"
+		],
+		"blue-picardy-spaniel": [
+			"Niebieski spaniel pikardyjski"
+		],
+		"wirehaired-pointing-griffon": [
+			"Gryfon Korthalsa"
+		],
+		"picardy-spaniel": [
+			"Spaniel pikardyjski"
+		],
+		"pont-audemer-spaniel": [
+			"Spaniel z Pont-Audemer"
+		],
+		"braque-saint-germain": [
+			"Wyżeł Saint-Germain"
+		],
+		"german-longhaired-pointer": [
+			"Wyżeł niemiecki długowłosy"
+		],
+		"large-munsterlander": [
+			"Duży münsterländer"
+		],
+		"german-shorthaired-pointer": [
+			"Wyżeł niemiecki krótkowłosy",
+			"Kurzhaar"
+		],
+		"irish-setter": [
+			"Seter irlandzki czerwony",
+			"Seter irlandzki"
+		],
+		"braque-francais": [
+			"Wyżeł francuski"
+		],
+		"spinone": [
+			"Spinone włoski",
+			"Spinone"
+		],
+		"french-spaniel": [
+			"Spaniel francuski"
+		],
+		"ariege-pointer": [
+			"Wyżeł z Ariège"
+		],
+		"braque-bourbonnais": [
+			"Wyżeł burboński"
+		],
+		"braque-auvergne": [
+			"Wyżeł z Owernii"
+		],
+		"portuguese-pointer": [
+			"Wyżeł portugalski"
+		],
+		"bracco-italiano": [
+			"Wyżeł włoski krótkowłosy",
+			"Bracco italiano"
+		],
+		"drentsche-patrijshond": [
+			"Płochacz holenderski",
+			"Drentsche patrijshond"
+		],
+		"german-roughhaired-pointer": [
+			"Wyżeł niemiecki ostrowłosy",
+			"Stichelhaar"
+		],
+		"wirehaired-vizsla": [
+			"Wyżeł węgierski szorstkowłosy"
+		],
+		"cesky-fousek": [
+			"Wyżeł czeski fousek"
+		],
+		"old-danish-pointer": [
+			"Staroduński wyżeł"
+		],
+		"slovak-roughhaired-pointer": [
+			"Wyżeł słowacki szorstkowłosy"
+		],
+		"irish-red-white-setter": [
+			"Seter irlandzki czerwono-biały"
+		],
+		"english-cocker": [
+			"Cocker spaniel angielski"
+		],
+		"portuguese-water-dog": [
+			"Portugalski pies dowodny"
+		],
+		"german-spaniel": [
+			"Płochacz niemiecki",
+			"Wachtelhund"
+		],
+		"curly-coated-retriever": [
+			"Retriever kędzierzawy"
+		],
+		"flat-coated-retriever": [
+			"Retriever płaskowłosy",
+			"Flat coated retriever"
+		],
+		"irish-water-spaniel": [
+			"Irlandzki spaniel dowodny"
+		],
+		"english-springer": [
+			"Springer spaniel angielski"
+		],
+		"welsh-springer": [
+			"Springer spaniel walijski"
+		],
+		"american-cocker": [
+			"Cocker spaniel amerykański"
+		],
+		"wetterhoun": [
+			"Fryzyjski pies dowodny",
+			"Wetterhoun"
+		],
+		"american-water-spaniel": [
+			"Amerykański spaniel dowodny"
+		],
+		"toller": [
+			"Retriever z Nowej Szkocji",
+			"Toller"
+		],
+		"kooikerhondje": [
+			"Holenderski kooikerhondje",
+			"Kooikerhondje"
+		],
+		"spanish-water-dog": [
+			"Hiszpański pies dowodny"
+		],
+		"maltese": [
+			"Maltańczyk"
+		],
+		"papillon": [
+			"Kontynentalny spaniel miniaturowy papillon",
+			"Papillon"
+		],
+		"brussels-griffon": [
+			"Gryfonik brukselski"
+		],
+		"griffon-belge": [
+			"Gryfonik belgijski"
+		],
+		"petit-brabancon": [
+			"Gryfonik brabancki",
+			"Petit brabançon"
+		],
+		"french-bulldog": [
+			"Buldog francuski"
+		],
+		"boston-terrier": [
+			"Boston terier"
+		],
+		"poodle": [
+			"Pudel"
+		],
+		"bolognese": [
+			"Bolończyk"
+		],
+		"japanese-chin": [
+			"Chin japoński"
+		],
+		"pekingese": [
+			"Pekińczyk"
+		],
+		"tibetan-terrier": [
+			"Terier tybetański"
+		],
+		"tibetan-spaniel": [
+			"Spaniel tybetański"
+		],
+		"lowchen": [
+			"Mały pies lwi",
+			"Löwchen"
+		],
+		"havanese": [
+			"Hawańczyk"
+		],
+		"pug": [
+			"Mops"
+		],
+		"chinese-crested": [
+			"Grzywacz chiński"
+		],
+		"russian-toy": [
+			"Russkij toy",
+			"Rosyjski toy terier"
+		],
+		"prague-ratter": [
+			"Krysarik praski",
+			"Pražský krysařík"
+		],
+		"bolonka": [
+			"Rosyjska bolonka kolorowa",
+			"Bolonka"
+		],
+		"irish-wolfhound": [
+			"Wilczarz irlandzki"
+		],
+		"sloughi": [
+			"Sloughi",
+			"Chart arabski"
+		],
+		"borzoi": [
+			"Chart rosyjski borzoj",
+			"Borzoj"
+		],
+		"italian-greyhound": [
+			"Charcik włoski"
+		],
+		"afghan-hound": [
+			"Chart afgański"
+		],
+		"magyar-agar": [
+			"Chart węgierski"
+		],
+		"galgo": [
+			"Galgo hiszpański",
+			"Chart hiszpański"
+		],
+		"polish-greyhound": [
+			"Chart polski"
+		],
+		"kazakh-tazy": [
+			"Tazy kazachski"
+		],
+		"anatolian-shepherd": [
+			"Owczarek anatolijski"
+		],
+		"american-bulldog": [
+			"Buldog amerykański"
+		]
+	},
+	"countries": {
+		"Belgium": "Belgia",
+		"Great Britain": "Wielka Brytania",
+		"France": "Francja",
+		"Hungary": "Węgry",
+		"Spain": "Hiszpania",
+		"Portugal": "Portugalia",
+		"Slovakia": "Słowacja",
+		"Germany": "Niemcy",
+		"Italy": "Włochy",
+		"Netherlands": "Holandia",
+		"Poland": "Polska",
+		"Croatia": "Chorwacja",
+		"Australia": "Australia",
+		"Russia": "Rosja",
+		"Czechoslovakia": "Czechosłowacja",
+		"United States": "USA",
+		"Switzerland": "Szwajcaria",
+		"Romania": "Rumunia",
+		"England": "Anglia",
+		"Czechia": "Czechy",
+		"Austria": "Austria",
+		"North Macedonia": "Macedonia Północna",
+		"Serbia": "Serbia",
+		"Canada": "Kanada",
+		"Brazil": "Brazylia",
+		"Tibet (China)": "Tybet (Chiny)",
+		"Morocco": "Maroko",
+		"Japan": "Japonia",
+		"Slovenia": "Słowenia",
+		"Argentina": "Argentyna",
+		"China": "Chiny",
+		"Denmark": "Dania",
+		"Turkey": "Turcja",
+		"Uruguay": "Urugwaj",
+		"Bosnia and Herzegovina": "Bośnia i Hercegowina",
+		"Sweden": "Szwecja",
+		"Ireland": "Irlandia",
+		"Central Africa": "Afryka Środkowa",
+		"Finland": "Finlandia",
+		"Mexico": "Meksyk",
+		"Norway": "Norwegia",
+		"Malta": "Malta",
+		"Israel": "Izrael",
+		"Greenland": "Grenlandia",
+		"Iceland": "Islandia",
+		"Peru": "Peru",
+		"South Korea": "Korea Południowa",
+		"Thailand": "Tajlandia",
+		"Taiwan": "Tajwan",
+		"Indonesia": "Indonezja",
+		"South Africa": "RPA",
+		"Greece": "Grecja",
+		"Montenegro": "Czarnogóra",
+		"Estonia": "Estonia",
+		"Colombia": "Kolumbia",
+		"Mediterranean": "Basen Morza Śródziemnego",
+		"Cuba": "Kuba",
+		"Madagascar": "Madagaskar",
+		"Afghanistan": "Afganistan",
+		"Middle East": "Bliski Wschód",
+		"Mali": "Mali",
+		"Kazakhstan": "Kazachstan"
+	},
+	"notes": {
+		"groenendael": "Długowłosy czarny owczarek belgijski: jednolicie czarna sierść z dużą kryzą, stojące uszy i suchą, elegancką głową.",
+		"tervuren": "Długowłosy płowy owczarek belgijski: mahoniowa sierść z czarnymi końcówkami, czarna maska i obfita kryza.",
+		"malinois": "Krótkowłosy płowy owczarek belgijski: suchy, kwadratowy i wysokonożny, z czarną maską i stojącymi uszami. Lżejszy od owczarka niemieckiego, z prostym grzbietem.",
+		"laekenois": "Szorstkowłosy owczarek belgijski: zmierzwiona, szorstka płowa sierść i brodaty pysk na tym samym smukłym ciele.",
+		"old-english-sheepdog": "Duży, kudłaty, szaro-biały pies z włosem opadającym na oczy i ciałem w kształcie gruszki, wyższy w zadzie niż w kłębie.",
+		"cardigan-corgi": "Długi, niski corgi z długim lisim ogonem, dużymi zaokrąglonymi uszami, często blue merle albo pręgowany.",
+		"pembroke-corgi": "Krótkonożny rudo-biały pies pasterski ze spiczastymi stojącymi uszami, zwykle bez ogona. Cardigan ma długi ogon.",
+		"beauceron": "Duży czarny podpalany owczarek francuski z podpalanymi „czerwonymi skarpetkami” i podwójnymi wilczymi pazurami na tylnych łapach.",
+		"komondor": "Ogromny biały pies stróżujący pokryty od głowy po ogon długimi, sfilcowanymi sznurami, jak chodzący mop.",
+		"kuvasz": "Duży, całkiem biały węgierski pies stróżujący z falistą sierścią i klinowatą głową o ciemnych oczach.",
+		"puli": "Średni węgierski owczarek ze sznurowatą sierścią, zwykle czarny. Dużo mniejszy od białego komondora.",
+		"pumi": "Węgierski owczarek o kręconej sierści, z długą głową i stojącymi uszami o załamanych końcach.",
+		"schipperke": "Mały czarny belgijski pies z lisim pyskiem, stojącymi uszami i obfitą kryzą, przez którą przód wydaje się większy niż tył.",
+		"catalan-sheepdog": "Kudłaty średni owczarek z Katalonii, z płowo-szarą sierścią w kilku odcieniach i długim włosem na pysku.",
+		"shetland-sheepdog": "Wygląda jak mały długowłosy collie: długa podwójna sierść, grzywa, uszy z załamanymi końcami i delikatna klinowata głowa.",
+		"portuguese-sheepdog": "Kudłaty średni owczarek o brodatym, małpim pysku, płowy, szary albo czarny.",
+		"briard": "Duży owczarek francuski z długą, lekko falistą sierścią, włosem na oczach i podwójnymi wilczymi pazurami z tyłu.",
+		"pyrenean-shepherd": "Najmniejszy owczarek francuski: suchy i żywy, ze zmierzwioną sierścią i trójkątnym pyskiem (długowłosy lub z gładką twarzą).",
+		"slovak-cuvac": "Biały słowacki pies górski, jak lżejszy kuvasz z gęstą, falistą sierścią.",
+		"rough-collie": "Duży collie z długą, opadającą sierścią, obfitą grzywą i długą, gładką klinowatą głową (Lassie). Większy od sheltie.",
+		"german-shepherd": "Duży owczarek o stojących uszach i opadającym grzbiecie, zwykle czarny podpalany z czaprakiem. Dłuższy i głębszy w budowie niż malinois.",
+		"bouvier-des-ardennes": "Szorstkowłosy belgijski pies do bydła, bardziej rozczochrany i mniejszy od flandryjskiego, często bez ogona.",
+		"berger-picard": "Smukły owczarek francuski z szorstką płową lub pręgowaną sierścią, dużymi stojącymi uszami i ogonem w kształcie litery J.",
+		"bouvier-des-flandres": "Duży, masywny pies do bydła z szorstką sierścią, gęstą brodą i wąsami oraz masywną, jakby przystrzyżoną głową.",
+		"bergamasco": "Duży owczarek włoski, którego szara sierść tworzy płaskie, sfilcowane płaty zamiast okrągłych sznurów.",
+		"maremma": "Duży biały włoski pies do pilnowania stad z szorstką sierścią, niedźwiedzią głową i grzywą wokół szyi.",
+		"dutch-shepherd": "Zbudowany jak malinois, ale zawsze pręgowany (złoto lub srebrno), krótko-, długo- lub szorstkowłosy.",
+		"mudi": "Węgierski owczarek o falistej sierści, krótkiej kufie i stojących uszach, często marmurkowy, czarny lub brązowy.",
+		"polish-lowland-sheepdog": "Średni, zwarty, kudłaty owczarek z włosem na oczach, trochę jak mały bearded collie.",
+		"tatra-shepherd": "Duży biały polski pies górski z gęstą sierścią, ciemnymi oczami i grzywą.",
+		"bearded-collie": "Smukły, wydłużony kudłaty owczarek z długą sierścią z przedziałkiem na grzbiecie, brodą i wesołym, czujnym wyrazem.",
+		"croatian-sheepdog": "Średni czarny owczarek z falistą lub kręconą sierścią na tułowiu i krótkim włosem na pysku.",
+		"australian-cattle-dog": "Muskularny, zwarty pies pasterski z nakrapianą niebieską lub rudą sierścią, maską na jednym lub obu oczach i stojącymi uszami.",
+		"australian-kelpie": "Suchy, lisowaty australijski pies pasterski ze stojącymi uszami i krótką sierścią czarną, rudą lub podpalaną.",
+		"smooth-collie": "Ta sama budowa i głowa co collie długowłosy, ale z krótką, gęstą sierścią.",
+		"border-collie": "Średni, atletyczny owczarek, zwykle czarno-biały, o przyczajonym, wpatrzonym spojrzeniu i półstojących uszach.",
+		"saarloos-wolfdog": "Wysoki, tyczkowaty pies podobny do wilka, z jasnożółtymi oczami i wilczastoszarą lub rudawą sierścią.",
+		"schapendoes": "Średni holenderski owczarek z długą, suchą, kudłatą sierścią i długim, wysoko noszonym ogonem z frędzlami.",
+		"majorca-shepherd": "Duży, suchy, całkiem czarny owczarek hiszpański z długą głową i krótką lub długą sierścią.",
+		"south-russian-shepherd": "Ogromny rosyjski pies stróżujący pod długą, białą, kudłatą sierścią zasłaniającą oczy.",
+		"czechoslovakian-wolfdog": "Wilk skrzyżowany z owczarkiem niemieckim: wilczastoszary z jasną maską, bursztynowymi oczami i krótkimi stojącymi uszami.",
+		"australian-shepherd": "Średni owczarek, często blue merle lub red merle, z miedzianymi i białymi znaczeniami, obfitą sierścią i krótkim lub kopiowanym ogonem.",
+		"white-swiss-shepherd": "Zbudowany jak owczarek niemiecki, ale czysto biały i z prostszym grzbietem.",
+		"mioritic-shepherd": "Duży, kudłaty rumuński pies stróżujący, biały lub jasnoszary, jak olbrzymi owczarek staroangielski bez krótkiego ogona.",
+		"carpathian-shepherd": "Duży rumuński pies do pilnowania stad o wilczastym umaszczeniu, z gęstą sierścią i jaśniejszym płowoszarym tułowiem.",
+		"stumpy-tail-cattle-dog": "Jak wyższy australijski pies pasterski z naturalnie krótkim ogonem, nakrapiany niebiesko lub rudo.",
+		"lancashire-heeler": "Mały, wydłużony czarny podpalany pies do bydła ze stojącymi uszami, jak malutki manchester terier na nogach corgi.",
+		"bohemian-shepherd": "Średni czeski owczarek z długą czarną podpalaną sierścią, kryzą i małymi stojącymi uszami.",
+		"mini-american-shepherd": "Mniejszy owczarek australijski: ta sama sierść merle, miedziane znaczenia i krótki ogon przy około dwóch trzecich wielkości.",
+		"austrian-pinscher": "Krzepki średni pies gospodarski, żółty lub rudy z białymi znaczeniami, z szeroką głową i uszami różyczkowymi.",
+		"dobermann": "Gładki, kwadratowy i muskularny, czarny (lub brązowy) z rdzawymi znaczeniami nad oczami, na kufie i na piersi.",
+		"giant-schnauzer": "Największy sznaucer: czarny lub pieprz i sól, z brodą i brwiami na dużym, mocnym ciele.",
+		"standard-schnauzer": "Pierwotny, średni sznaucer: szorstka sierść pieprz i sól lub czarna, krzaczaste brwi i broda.",
+		"miniature-schnauzer": "Mały sznaucer z brodą, brwiami i szorstką sierścią, często pieprz i sól, czarny ze srebrem albo biały.",
+		"german-pinscher": "Średni gładkowłosy pies, czarny podpalany albo rudy, jak mały doberman.",
+		"miniature-pinscher": "Malutki pies o wysokim, unoszącym się kroku i gładkiej sierści rudej albo czarnej podpalanej. To nie mały doberman, choć go przypomina.",
+		"affenpinscher": "Malutki czarny pies o małpiej twarzy: krzaczaste brwi, krótka kufa i szorstka sierść.",
+		"dutch-smoushond": "Mały żółty pies z szorstką, zmierzwioną sierścią, brodą i wąsami, jak słomkowy terier.",
+		"black-russian-terrier": "Ogromny czarny pies z grubą, falistą sierścią i brodą, zbudowany jak sznaucer olbrzym.",
+		"sharplaninac": "Duży bałkański pies do pilnowania stad z gęstą sierścią stalowoszarą, ciemniejszą na grzbiecie.",
+		"bernese": "Duży długowłosy trójbarwny pies: czarny z podpalaniem, białą strzałką i piersią. Jedyny długowłosy szwajcarski pies pasterski.",
+		"appenzeller": "Średni krótkowłosy trójbarwny pies szwajcarski z ogonem ciasno zwiniętym na grzbiecie.",
+		"entlebucher": "Najmniejszy szwajcarski trójbarwny pies, krótkowłosy i zwarty, często z naturalnie krótkim ogonem.",
+		"newfoundland": "Ogromny, ciężki pies wodny, zwykle czarny (także brązowy albo czarno-biały), z szeroką głową i gęstą, tłustą sierścią.",
+		"greater-swiss": "Największy szwajcarski trójbarwny pies, krótkowłosy: jak berneński pies pasterski z gładką sierścią i większą muskulaturą.",
+		"st-bernard": "Masywny rudo-biały pies górski z dużą głową i ciemną maską, krótko- lub długowłosy.",
+		"spanish-mastiff": "Ogromny hiszpański pies do pilnowania bydła z luźną skórą i głębokim podgardlem, zwykle płowy, pręgowany lub wilczastoszary.",
+		"pyrenean-mastiff": "Olbrzymi biały mastif z dużymi, wyraźnymi łatami na głowie i dłuższą sierścią niż mastif hiszpański.",
+		"rafeiro-alentejo": "Duży portugalski mastif z niedźwiedzią głową, zwykle czarny, wilczastoszary lub płowy z bielą.",
+		"dogue-de-bordeaux": "Masywny rudopłowy mastif z ogromną, pomarszczoną głową, krótką kufą z przodozgryzem i bez czarnej maski.",
+		"pyrenean-mountain-dog": "Ogromny, majestatyczny biały pies z gęstą sierścią, często z borsuczymi lub szarymi łatami na głowie i podwójnymi wilczymi pazurami z tyłu.",
+		"boxer": "Kwadratowy, muskularny, płowy lub pręgowany, z czarną maską i krótką, zadartą kufą z przodozgryzem.",
+		"leonberger": "Olbrzymi pies od złotego do rudego, z lwią grzywą i czarną maską.",
+		"rottweiler": "Mocny czarny pies z wyraźnymi rdzawymi znaczeniami na policzkach, kufie, piersi i łapach oraz szeroką głową.",
+		"bulldog": "Niski, szeroki i ciężki, ze spłaszczonym pyskiem, dużą pomarszczoną głową, przodozgryzem i uszami różyczkowymi.",
+		"bullmastiff": "Mocny płowy, rudy lub pręgowany pies stróżujący z czarną maską i kwadratową, pomarszczoną głową. Niższy i bardziej zwarty niż mastif.",
+		"castro-laboreiro": "Suchy portugalski pies górski o wilczastym umaszczeniu, ciemno pręgowany z ciemniejszą maską.",
+		"estrela-mountain-dog": "Duży portugalski pies stróżujący, płowy lub wilczastoszary z ciemną maską, długo- lub krótkowłosy, z hakowatym ogonem.",
+		"hovawart": "Długowłosy niemiecki pies stróżujący, czarny, czarny podpalany (złoto) albo blond. Wygląda jak smuklejszy golden retriever z dłuższą głową; czarny ze złotym to klasyczne umaszczenie.",
+		"neapolitan-mastiff": "Ogromny mastif pokryty luźnymi fałdami i zmarszczkami, zwykle szary (niebieski), czarny lub mahoniowy.",
+		"fila-brasileiro": "Duży brazylijski mastif z luźną skórą, podgardlem, wiszącymi uszami i grzbietem wyższym w zadzie niż w kłębie.",
+		"landseer": "Olbrzymi biały pies z czarnymi łatami, zbudowany jak nowofundland, ale wyższy i lżejszy.",
+		"tibetan-mastiff": "Masywny pies z lwią grzywą, często czarny podpalany, złoty lub rudy, z ogonem zwiniętym na grzbiecie.",
+		"great-dane": "Olbrzymi, elegancki pies z długą, prostokątną głową, płowy, pręgowany, niebieski, czarny, arlekin lub merle.",
+		"aidi": "Marokański pies górski z gęstą sierścią, puszystym ogonem i niedźwiedzią głową, zwykle biały lub płowy.",
+		"ca-de-bou": "Średni do dużego hiszpański molos, płowy lub pręgowany, z szeroką głową, uszami różyczkowymi i czarną maską.",
+		"tosa": "Duży japoński mastif bojowy, zwykle rudopłowy, z szeroką głową i małymi opadającymi uszami.",
+		"mastiff": "Jedna z najcięższych ras: morelowy, płowy lub pręgowany, z czarną maską i uszami oraz szeroką, kwadratową głową.",
+		"karst-shepherd": "Słoweński pies do pilnowania stad z gęstą sierścią stalowoszarą, ciemniejszą na grzbiecie, i ciemną maską.",
+		"dogo-argentino": "Duży, całkiem biały, muskularny pies myśliwski z krótką sierścią i mocną głową.",
+		"shar-pei": "Średni pies pokryty głębokimi zmarszczkami, z „hipopotamią” kufą, malutkimi uszami i niebieskoczarnym językiem.",
+		"broholmer": "Duży duński mastif, żółty z czarną maską (lub czarny), lżejszy od mastifa angielskiego.",
+		"caucasian-shepherd": "Ogromny, ciężki pies stróżujący z gęstą sierścią jak niedźwiedź, często szary, płowy lub rudy z ciemną maską.",
+		"kangal": "Duży turecki pies stróżujący z krótką, gęstą jasnopłową sierścią, czarną maską i uszami oraz zwiniętym ogonem.",
+		"central-asian-shepherd": "Masywny pies do pilnowania stad z szeroką głową, często kopiowanymi uszami i krótką lub średnią sierścią w wielu kolorach.",
+		"saint-miguel-cattle-dog": "Muskularny pies do bydła z Azorów, prawie zawsze pręgowany, z szeroką głową i często kopiowanymi uszami.",
+		"cane-corso": "Duży, atletyczny włoski mastif, czarny, szary lub płowy, z szeroką głową i mniej luźnej skóry niż mastif neapolitański.",
+		"presa-canario": "Mocny molos z Wysp Kanaryjskich, płowy lub pręgowany, z czarną maską i dużą kwadratową głową.",
+		"cimarron-uruguayo": "Muskularny urugwajski pies, pręgowany lub płowy z czarną maską, krótką sierścią i średniej wielkości głową mastifa.",
+		"bosnian-shepherd": "Duży bałkański pies górski z długą, gęstą sierścią, przeważnie białą z kolorowymi łatami, i pióropuszowym ogonem.",
+		"danish-swedish-farmdog": "Mały, zwarty biały pies z czarnymi, podpalanymi lub brązowymi łatami, jak krzepki jack russell.",
+		"bucovina-shepherd": "Ogromny rumuński pies stróżujący, biały lub jasny z czarnymi lub szarymi łatami, z gęstą sierścią.",
+		"transmontano-mastiff": "Duży portugalski pies do pilnowania bydła z gęstą sierścią, często o wilczastym umaszczeniu lub łaciaty, z ciemną maską.",
+		"continental-bulldog": "Szwajcarski buldog hodowany, by lepiej oddychał: dłuższa kufa i nogi oraz mniej zmarszczek niż u buldoga angielskiego.",
+		"romanian-raven-shepherd": "Duży rumuński pies do stad, czarny lub czarny podpalany, z gęstą sierścią.",
+		"campeiro-bulldog": "Brazylijski buldog do bydła z dużą głową, płową lub pręgowaną sierścią i dłuższą kufą niż buldog angielski.",
+		"kerry-blue": "Średni terier z miękką, falistą niebieskoszarą sierścią (czarną u szczeniąt) i długą brodą.",
+		"cairn-terrier": "Mały, rozczochrany szkocki terier z lisim pyskiem, małymi stojącymi uszami i odporną sierścią pszeniczną, rudą, szarą lub pręgowaną (Toto).",
+		"airedale": "Największy terier: podpalany z czarnym czaprakiem, szorstka sierść, długa broda i małe załamane uszy.",
+		"australian-terrier": "Mały, wydłużony terier, niebieski podpalany lub rudy, z miękkim czubkiem i kryzą dłuższego włosa na szyi.",
+		"bedlington": "Wygląda jak jagnię: gruszkowata głowa bez stopu, miękka kręcona sierść, czubek i wygięty w łuk grzbiet.",
+		"border-terrier": "Mały, skromny terier pracujący z wydrzą głową, szorstką sierścią (ruda, grizzle z podpalaniem, niebieska podpalana) i małymi opadającymi uszami.",
+		"bull-terrier": "Muskularny terier z niepowtarzalną jajowatą głową, małymi trójkątnymi oczami i bez stopu między czołem a nosem.",
+		"smooth-fox-terrier": "Kwadratowy, przeważnie biały terier z podpalanymi lub czarnymi łatami, płaską czaszką i załamanymi uszami w kształcie V. Krótka, gładka sierść.",
+		"english-toy-terrier": "Malutki gładki czarny podpalany terier ze stojącymi uszami w kształcie płomienia świecy: miniaturowy manchester terier.",
+		"wheaten-terrier": "Średni irlandzki terier z miękką, jedwabistą, falistą sierścią w kolorze dojrzałej pszenicy, opadającą na oczy.",
+		"lakeland-terrier": "Mały, kwadratowy szorstkowłosy terier, często czarny podpalany lub rudy, z brodą: jak mały welsh albo airedale.",
+		"manchester-terrier": "Gładki czarny podpalany terier z wyraźnym podpalaniem, długą klinowatą głową i uszami guzikowatymi lub stojącymi.",
+		"norwich-terrier": "Jeden z najmniejszych terierów pracujących: szorstki, rudy, pszeniczny, czarny podpalany lub grizzle, ze stojącymi uszami.",
+		"scottish-terrier": "Krótkonożny czarny (albo pszeniczny, pręgowany) terier z długą głową, dużą brodą, brwiami i stojącymi uszami.",
+		"sealyham": "Krótkonożny, przeważnie biały terier z długą głową, gęstą brodą i załamanymi uszami.",
+		"skye-terrier": "Długi, niski terier z długą, prostą sierścią opadającą do ziemi i na pysk, z uszami z frędzlami.",
+		"staffordshire-bull-terrier": "Zwarty, muskularny terier z szeroką głową, wyraźnymi policzkami i krótką sierścią. Mniejszy i niższy niż amerykański staffordshire terier.",
+		"welsh-terrier": "Kwadratowy czarny podpalany szorstkowłosy terier z brodą, jak mniejszy airedale.",
+		"west-highland": "Mały biały terier z okrągłą głową jak chryzantema, stojącymi uszami i szorstką sierścią.",
+		"yorkshire-terrier": "Malutki terier z długą, jedwabistą sierścią stalowoniebieską z podpalaniem, często związaną w kitkę.",
+		"german-hunting-terrier": "Zwarty czarny podpalany terier pracujący, szorstko- lub gładkowłosy, z mocną szczęką.",
+		"irish-terrier": "Wysokonożny, całkiem rudy szorstkowłosy terier z brodą i załamanymi uszami, dłuższy w tułowiu niż airedale czy welsh.",
+		"dandie-dinmont": "Długi, niski terier z dużą okrągłą głową pod jedwabistym czubkiem, dużymi oczami i wygiętym grzbietem. Pieprzowy albo musztardowy.",
+		"wire-fox-terrier": "Kwadratowy, przeważnie biały terier z podpalanymi lub czarnymi łatami i gęstą, szorstką sierścią z brodą.",
+		"australian-silky": "Niebieski podpalany terier miniaturowy z jedwabistą sierścią z przedziałkiem na grzbiecie, ale krótszą niż u yorka i niesięgającą ziemi.",
+		"cesky-terrier": "Długi, niski szary terier z miękką, falistą sierścią, brwiami i brodą, strzyżony jak sznaucer.",
+		"japanese-terrier": "Mały gładki, przeważnie biały terier z czarną głową i czarnymi lub podpalanymi plamami.",
+		"norfolk-terrier": "Jak norwich, ale z załamanymi (opadającymi) uszami: mały, szorstki, rudy, pszeniczny, czarny podpalany lub grizzle.",
+		"american-staffordshire": "Muskularny, krępy terier z szeroką głową i mocnymi szczękami, wyższy i cięższy od staffordshire bulteriera.",
+		"glen-of-imaal": "Długi, niski irlandzki terier z wygiętymi przednimi łapami, szorstką sierścią pszeniczną lub niebiesko pręgowaną i uszami różyczkowymi lub półstojącymi.",
+		"parson-russell": "Wyższa i kwadratowa wersja jack russella: przeważnie biały z podpalaniem lub czernią, z nogami tak długimi jak tułów.",
+		"brazilian-terrier": "Mały gładki trójbarwny terier (biały z czarnym i podpalaniem), lżejszy i wyższy od jack russella.",
+		"jack-russell": "Mały biały terier z podpalaniem lub czernią, dłuższy niż wyższy, gładko-, łamano- lub szorstkowłosy.",
+		"miniature-bull-terrier": "Mały bulterier: ta sama jajowata głowa i trójkątne oczy na zwartym ciele.",
+		"valencian-terrier": "Mały gładki trójbarwny szczurołap z Walencji z dużymi stojącymi uszami, jak lekki jack russell.",
+		"andalusian-terrier": "Mały gładki biały terier z trójbarwną głową i dużymi stojącymi uszami, z piwnic sherry w Jerez.",
+		"american-hairless-terrier": "Mały pies o sylwetce rat teriera, bezwłosy (skóra często plamista) albo z bardzo krótką sierścią.",
+		"biewer": "York w bieli, czerni i podpalaniu: malutki, z długą, jedwabistą sierścią z przedziałkiem.",
+		"rat-terrier": "Gładki, zwarty łaciaty terier (biały z czarnym, podpalanym lub rudym) ze stojącymi lub załamanymi na końcach uszami.",
+		"teddy-roosevelt-terrier": "Krótkonożny kuzyn rat teriera: gładka łaciata sierść, dłuższy niż wyższy.",
+		"toy-fox-terrier": "Malutki gładki terier z białym tułowiem i czarną podpalaną lub podpalaną głową oraz dużymi stojącymi uszami.",
+		"pit-bull": "Muskularny, atletyczny bulterier z szeroką głową i krótką sierścią. Smuklejszy i wyższy niż amerykański bully.",
+		"american-bully": "Bardzo szeroka, mocno umięśniona rasa typu bull z dużą, masywną głową, niższa i szersza niż pit bull.",
+		"patterdale": "Zwarty terier pracujący z gór północnej Anglii, zwykle jednolicie czarny lub wątrobiany, gładko- lub łamanowłosy.",
+		"dachshund": "Bardzo długi tułów na bardzo krótkich nogach, z długimi opadającymi uszami; krótko-, długo- lub szorstkowłosy, w odmianie standardowej i miniaturowej.",
+		"swedish-vallhund": "Niski, krzepki szpic jak szary corgi, z wilczastoszarą sierścią, jaśniejszym rysunkiem jak szelki i stojącymi uszami.",
+		"jamthund": "Duży szwedzki szpic do polowań na łosie, szary z kremowymi „szwedzkimi znaczeniami” na policzkach, gardle i łapach. Wyższy niż norweski elkhund.",
+		"basenji": "Mały krótkowłosy afrykański pies myśliwski z pomarszczonym czołem, stojącymi uszami i ciasno zwiniętym ogonem. Zamiast szczekać, wydaje coś w rodzaju jodłowania.",
+		"karelian-bear-dog": "Średni fiński szpic, czarny z wyraźnymi białymi znaczeniami na głowie, piersi i łapach.",
+		"finnish-spitz": "Lisoworudy szpic z puszystym zwiniętym ogonem i spiczastymi stojącymi uszami; bardzo przypomina lisa.",
+		"ibizan-hound": "Wysoki, suchy pies o sylwetce jelenia, z ogromnymi stojącymi uszami, rudo-biały, gładko- lub szorstkowłosy.",
+		"portuguese-podengo": "Pierwotny portugalski pies myśliwski z trójkątnymi stojącymi uszami i klinowatą głową, w trzech wielkościach, gładko- lub szorstkowłosy.",
+		"keeshond": "Średni wilczastoszary szpic z gęstą grzywą i ciemnymi „okularami” wokół oczu.",
+		"pomeranian": "Najmniejszy szpic: puszysta kulka sierści (często pomarańczowa) z lisim pyskiem, malutkimi uszami i ogonem na grzbiecie.",
+		"german-spitz": "Większy od szpica miniaturowego: puszysty szpic biały, czarny lub pomarańczowy, z kryzą i ogonem zwiniętym na grzbiecie.",
+		"swedish-lapphund": "Średni szpic z Laponii, zwykle jednolicie czarny lub brązowy, z gęstą sierścią i zwiniętym ogonem.",
+		"finnish-lapphund": "Średni lapoński pies pasterski z bardzo gęstą sierścią i łagodnym wyrazem, często z okularami i dwubarwnymi znaczeniami.",
+		"volpino": "Mały włoski szpic, zwykle biały (lub rudy), ze spiczastym lisim pyskiem i obfitą sierścią.",
+		"cirneco": "Mały, smukły sycylijski pies myśliwski, płowy, z dużymi stojącymi uszami. Mała wersja psa faraona.",
+		"chow-chow": "Krzepki pies z lwią grzywą, zachmurzonym wyrazem, małymi uszami, niebieskoczarnym językiem i prostymi tylnymi nogami.",
+		"canadian-eskimo-dog": "Mocny arktyczny pies zaprzęgowy z gęstą sierścią w każdym kolorze, klinowatą głową i dużym zwiniętym ogonem.",
+		"samoyed": "Puszysty biały pies zaprzęgowy z „uśmiechem samojeda” (uniesionymi kącikami pyska), ciemnymi oczami i zwiniętym ogonem.",
+		"xoloitzcuintle": "Bezwłosy pies Meksyku: gładka ciemna skóra, duże nietoperzowe uszy i najwyżej kępka włosów; jest też odmiana owłosiona. W trzech wielkościach.",
+		"norwegian-buhund": "Średni norweski szpic gospodarski, pszeniczny lub czarny, z ciasno zwiniętym ogonem i stojącymi uszami.",
+		"norwegian-elkhound": "Kwadratowy szary szpic z ciemniejszym czaprakiem, czarną kufą i ciasno zwiniętym ogonem.",
+		"alaskan-malamute": "Duży, ciężki pies zaprzęgowy z puszystym ogonem noszonym nad grzbietem, brązowymi oczami i kapturem lub maską na pysku. Większy od husky.",
+		"pharaoh-hound": "Elegancki rudopłowy pies z dużymi stojącymi uszami i bursztynowymi oczami; „rumieni się” (nos i uszy różowieją).",
+		"akita": "Duży japoński szpic, zwykle rudy, sezamowy lub biały z białymi znaczeniami „urajiro”, małymi oczami i zwiniętym ogonem. Lżejszy i bardziej lisowaty niż akita amerykańska.",
+		"shiba-inu": "Mały, lisowaty japoński szpic, zwykle rudy z białymi znaczeniami urajiro, ze zwiniętym ogonem.",
+		"hokkaido": "Średni japoński szpic, krzepki i gęstowłosy, często rudy, biały, czarny podpalany lub pręgowany, z małymi oczami.",
+		"japanese-spitz": "Mały czysto biały szpic ze spiczastym pyskiem, gęstą, odstającą sierścią i puszystym ogonem.",
+		"lundehund": "Mały rudo-biały szpic z sześcioma palcami u każdej łapy i uszami, które potrafi zamknąć; stworzony do wspinania się po klifach za maskonurami.",
+		"black-norwegian-elkhound": "Mniejszy, całkiem czarny norweski elkhund z ciasno zwiniętym ogonem.",
+		"siberian-husky": "Średni pies zaprzęgowy, często o niebieskich lub różnobarwnych oczach, z maską na pysku i ogonem jak szczotka. Lżejszy i mniejszy od malamuta.",
+		"canaan-dog": "Średni pierwotny pies z Bliskiego Wschodu z klinowatą głową, nisko osadzonymi stojącymi uszami i ogonem jak szczotka, często piaskowy lub biały.",
+		"greenland-dog": "Mocny arktyczny pies zaprzęgowy z gęstą sierścią w każdym kolorze i małymi trójkątnymi uszami.",
+		"norrbottenspets": "Mały szwedzki szpic myśliwski, biały z żółtymi lub rudymi łatami, stojącymi uszami i zwiniętym ogonem.",
+		"lapponian-herder": "Fiński pies do wypasu reniferów: mniej puszysty i wyższy szpic niż lapphund fiński, zwykle czarny podpalany.",
+		"icelandic-sheepdog": "Średni nordycki szpic z gęstą sierścią, podwójnymi wilczymi pazurami i zwiniętym ogonem, często płowy lub czekoladowy z bielą.",
+		"eurasier": "Średni niemiecki szpic z chow chowa, szpica wilczego i samojeda: płowy, wilczastoszary lub rudy, o spokojnym wyrazie.",
+		"russo-european-laika": "Średni rosyjski szpic myśliwski, zwykle czarno-biały, ze stojącymi uszami i zwiniętym ogonem.",
+		"east-siberian-laika": "Duży syberyjski szpic myśliwski w wielu kolorach, o mocniejszym kośćcu niż łajka zachodniosyberyjska.",
+		"west-siberian-laika": "Wilkowaty syberyjski szpic myśliwski, często biały lub biało-szary, z ostrymi stojącymi uszami i zwiniętym ogonem.",
+		"peruvian-hairless": "Smukły, elegancki bezwłosy pies z kępką włosów na głowie, czasem o ciemnej skórze; w trzech wielkościach.",
+		"kai-ken": "Średni japoński szpic, zawsze pręgowany (czarno, rudo lub zwyczajnie), z ogonem zwiniętym lub sierpowatym.",
+		"kishu": "Średni japoński szpic, zwykle biały, z małymi stojącymi uszami i zwiniętym ogonem.",
+		"shikoku": "Średni japoński szpic, zwykle sezamowy (rudy z czarnymi końcówkami), z wilczym pyskiem.",
+		"podenco-canario": "Suchy płowo-biały pies z Wysp Kanaryjskich z dużymi stojącymi uszami, wielkością między podenco z Ibizy a psem faraona.",
+		"jindo": "Średni koreański szpic, zwykle biały lub płowy, z ogonem zwiniętym lub sierpowatym i stojącymi uszami.",
+		"thai-ridgeback": "Średni krótkowłosy pies z grzebieniem włosa rosnącego pod włos wzdłuż kręgosłupa, często niebieski, rudy lub czarny.",
+		"american-akita": "Cięższa, z niedźwiedzią głową, dopuszczalna czarna maska i każdy kolor. Rasa akita w rozumieniu AKC.",
+		"taiwan-dog": "Średni, suchy, krótkowłosy pies myśliwski ze stojącymi uszami i sierpowatym ogonem, często czarny, pręgowany lub płowy.",
+		"thai-bangkaew": "Średni tajski szpic, biały z łatami, z gęstą kryzą i puszystym ogonem.",
+		"kintamani": "Pies typu szpic z Bali, zwykle biały, z gęstą kryzą i zwiniętym ogonem.",
+		"yakutian-laika": "Zaprzęgowy pies typu szpic z Jakucji, zwykle biały z czarnymi lub brązowymi łatami, często z niebieskimi oczami.",
+		"american-eskimo": "Biały, puszysty szpic z czarnym pigmentem i lwią kryzą, w odmianie toy, miniaturowej i standardowej.",
+		"chinook": "Amerykański pies zaprzęgowy, płowy (od miodowego do rudozłotego) z ciemną kufą i brzegami uszu; bez zwiniętego ogona szpica.",
+		"alaskan-klee-kai": "Wygląda jak mały husky syberyjski, z tą samą maską i często niebieskimi oczami, przy jednej trzeciej wielkości.",
+		"carolina-dog": "Średni rudawy pies podobny do dingo, z dużymi stojącymi uszami i ogonem jak haczyk na ryby.",
+		"griffon-nivernais": "Smukły, kudłaty francuski pies gończy z szorstką, rozczochraną sierścią wilczastoszarą lub szaropłową i długą głową.",
+		"briquet-griffon-vendeen": "Średni, kudłaty pies gończy z Wandei z szorstką sierścią i długimi uszami; wielkością między dużym gryfonem a bassetami.",
+		"ariegeois": "Elegancki francuski pies gończy, biały z czarnymi łatami i podpalaniem, delikatniejszy i lżejszy od gaskońsko-saintongeskiego.",
+		"gascon-saintongeois": "Wysoki francuski pies gończy do sfory, biały z czarnymi łatami i czarnym nakrapianiem, podpalany na policzkach i nad oczami.",
+		"grand-bleu-de-gascogne": "Duży, dostojny pies gończy z niebieską nakrapianą sierścią (czarne kropki na bieli), czarnymi łatami, podpalanymi brwiami i bardzo długimi uszami.",
+		"poitevin": "Wysoki, suchy, szybki francuski pies gończy, trójbarwny z czarnym czaprakiem lub pomarańczowo-biały, z długą, wąską głową.",
+		"billy": "Duży, jasny francuski pies gończy, biały lub kawowy z mlekiem z pomarańczowymi lub cytrynowymi łatami, bardzo atletyczny.",
+		"artois-hound": "Krzepki średni trójbarwny francuski pies gończy z płową głową „w kolorze zająca” i czarnym płaszczem.",
+		"porcelaine": "Lśniąco biały francuski pies gończy jak porcelana, z okrągłymi pomarańczowymi plamkami, zwłaszcza na uszach.",
+		"petit-bleu-de-gascogne": "Mniejszy grand bleu: niebieska nakrapiana sierść z czarnymi łatami, podpalanymi brwiami i długimi zwiniętymi uszami.",
+		"griffon-bleu-de-gascogne": "Szorstkowłosy gaskoński pies gończy: niebiesko nakrapiany z czarnymi łatami, z brodą i krzaczastymi brwiami.",
+		"gbgv": "Długi, niski, kudłaty pies gończy jak większy i wyższy PBGV, z długim ogonem noszonym jak szabla.",
+		"basset-artesien-normand": "Długi, niski, gładkowłosy francuski basset, trójbarwny lub płowo-biały, lżejszy i mniej pomarszczony niż basset hound.",
+		"basset-bleu-de-gascogne": "Długi, niski pies gończy z niebieską nakrapianą sierścią i podpalanymi brwiami gaskońskich psów gończych.",
+		"basset-fauve": "Mały szorstkowłosy płowy lub rudy basset z Bretanii, szybszy i lżejszy od innych bassetów.",
+		"finnish-hound": "Trójbarwny fiński pies gończy: czarny czaprak, podpalana głowa i nogi, biała strzałka, pierś i łapy.",
+		"polish-hound": "Ciężki czarny podpalany polski pies gończy z luźnymi wargami, długimi uszami i głęboką klatką.",
+		"swiss-hound": "Długogłowy szwajcarski pies gończy z bardzo długimi zwisającymi uszami; trójbarwny, czarny podpalany, niebiesko nakrapiany lub biało-pomarańczowy, zależnie od kantonu.",
+		"small-swiss-hound": "Krótkonożny szwajcarski pies gończy, z tymi samymi długimi uszami i tymi samymi czterema odmianami barwnymi.",
+		"styrian-hound": "Austriacki górski pies gończy z szorstką rudą lub płową sierścią i najeżoną brodą.",
+		"brandlbracke": "Gładki czarny austriacki pies gończy z podpalanymi plamami „czterookimi” nad oczami i podpalanymi nogami.",
+		"griffon-fauve": "Szorstkowłosy płowy lub rudy bretoński pies gończy: wyższa wersja basseta płowego.",
+		"pbgv": "Mały, długi, niski, rozczochrany pies gończy, biały z cytrynowymi, pomarańczowymi lub trójbarwnymi znaczeniami, z brodą i długimi brwiami.",
+		"tyrolean-hound": "Austriacki pies gończy, rudy lub czarny podpalany, często z białą obrożą lub strzałką, z gęstą sierścią.",
+		"bloodhound": "Duży pies gończy z głębokimi zmarszczkami, długimi zwisającymi uszami, obwisłymi wargami i oczami, czarny podpalany, wątrobiany podpalany lub rudy.",
+		"westphalian-dachsbracke": "Krótkonożny niemiecki pies gończy, trójbarwny z białą strzałką, obrożą i końcem ogona; wyższy od jamnika.",
+		"smaland-hound": "Zwarty czarny podpalany szwedzki pies gończy, czasem rodzi się z krótkim ogonem.",
+		"drever": "Krótkonożny szwedzki pies gończy w dowolnym kolorze z bielą na pysku, szyi, łapach i końcu ogona.",
+		"schillerstovare": "Szwedzki czarny podpalany pies gończy z czarnym czaprakiem: lżejszy i elegantszy niż gończy Hamiltona.",
+		"hamiltonstovare": "Szwedzki trójbarwny: czarny czaprak, głowa i nogi głęboko brązowe, biała strzałka, pierś, łapy i koniec ogona.",
+		"rhodesian-ridgeback": "Duży pszeniczny pies z grzebieniem włosa rosnącego pod włos wzdłuż kręgosłupa.",
+		"serbian-hound": "Bałkański pies gończy, rudy lub płowy z czarnym czaprakiem sięgającym do głowy.",
+		"istrian-shorthaired": "Suchy, gładki biały pies gończy z pomarańczowymi plamami, często na uszach, z Istrii.",
+		"istrian-coarsehaired": "Szorstkowłosy biały pies gończy z pomarańczowymi łatami i najeżonym pyskiem.",
+		"dalmatian": "Biały pies pokryty okrągłymi czarnymi (lub wątrobianymi) cętkami, gładki i atletyczny.",
+		"posavac": "Chorwacki pies gończy, pszenicznorudy z białymi znaczeniami na głowie i piersi.",
+		"barak": "Szorstkowłosy bośniacki pies gończy, pszeniczny lub rudawoszary z białymi znaczeniami i najeżonym pyskiem.",
+		"english-foxhound": "Krzepki pies gończy do sfory o mocnym kośćcu, zwykle trójbarwny, z prostymi nogami i okrągłymi łapami.",
+		"beagle": "Mały, zwarty pies gończy, trójbarwny lub cytrynowo-biały, z długimi miękkimi uszami i białym końcem ogona.",
+		"basset-hound": "Ciężki, niski i długi pies gończy z bardzo długimi uszami, obwisłymi oczami i luźną skórą; cięższy niż każdy inny basset.",
+		"segugio-italiano": "Włoski pies gończy z długą, wąską głową, ogromnymi płaskimi uszami, płowy lub czarny podpalany, szorstko- lub krótkowłosy.",
+		"dunker": "Norweski pies gończy, czarny lub blue merle z podpalaniem i białymi znaczeniami; często z niebieskimi oczami.",
+		"sabueso-espanol": "Wydłużony hiszpański pies gończy z luźną skórą, bardzo długimi uszami, biały z pomarańczowymi lub czarnymi łatami.",
+		"hanover-hound": "Ciężki niemiecki posokowiec, rudo pręgowany z ciemną maską i pomarszczonym czołem.",
+		"hellenic-hound": "Czarny podpalany grecki pies gończy z krótką sierścią i długą głową.",
+		"bavarian-mountain-hound": "Lekki, zwinny posokowiec, rudy lub płowy z ciemną maską: lżejszy posokowiec hanowerski.",
+		"french-tricolour-hound": "Duży francuski pies gończy do sfory, trójbarwny z czarnym czaprakiem i podpalaną głową.",
+		"french-white-black-hound": "Duży francuski pies gończy do sfory, biały z czarnymi łatami i niebieskim nakrapianiem, z podpalaniem nad oczami.",
+		"serbian-tricolour-hound": "Serbski pies gończy, rudo podpalany z czarnym czaprakiem i bielą na pysku, piersi i łapach.",
+		"transylvanian-hound": "Węgierski pies gończy, czarny z podpalaniem i odrobiną bieli na piersi, na długich nogach.",
+		"slovak-hound": "Czarny podpalany słowacki pies gończy z krótką, gęstą sierścią i podpalanymi brwiami.",
+		"alpine-dachsbracke": "Krótkonożny austriacki pies gończy, jeleniorudy lub czarny podpalany, krzepszy od jamnika.",
+		"hygen-hound": "Zwarty norweski pies gończy, rudobrązowy z czernią, często z białymi znaczeniami.",
+		"halden-hound": "Norweski pies gończy, biały z czarnymi łatami obrzeżonymi podpalaniem.",
+		"brazilian-tracker": "Brazylijski tropowiec typu coonhound z niebiesko nakrapianą lub trójbarwną sierścią i długimi uszami.",
+		"montenegrin-hound": "Czarny podpalany czarnogórski pies gończy z gęstą sierścią.",
+		"grand-griffon-vendeen": "Największy gryfon vendeeński: wysoki, kudłaty, biały z pomarańczowymi, szarymi lub trójbarwnymi znaczeniami.",
+		"beagle-harrier": "Średni trójbarwny francuski pies gończy, wielkością między beaglem a harrierem.",
+		"otterhound": "Duży, kudłaty, szorstkowłosy pies gończy z błoną między palcami i długimi, mocno owłosionymi uszami.",
+		"harrier": "Średniej wielkości foxhound angielski: trójbarwny lub cytrynowo-biały, większy od beagle'a.",
+		"german-hound": "Trójbarwny niemiecki pies gończy z białą strzałką, obrożą, piersią i łapami.",
+		"black-and-tan-coonhound": "Duży czarny pies gończy z głębokim podpalaniem, bardzo długimi uszami i długą kufą.",
+		"american-foxhound": "Wyższy i lżejszy od foxhounda angielskiego, z dłuższymi nogami i lekko wysklepionymi lędźwiami.",
+		"french-white-orange-hound": "Duży francuski pies gończy do sfory, biały z pomarańczowymi lub cytrynowymi łatami.",
+		"anglo-francais-tricolore": "Duży francuski pies gończy do sfory z angielską krwią, trójbarwny z czarnym czaprakiem.",
+		"anglo-francais-blanc-noir": "Duży pies gończy do sfory, biały z czarnymi łatami i podpalaniem.",
+		"anglo-francais-blanc-orange": "Duży pies gończy do sfory, biały z pomarańczowymi łatami.",
+		"anglo-francais-petite-venerie": "Średni francuski pies gończy do sfory na drobną zwierzynę, trójbarwny lub biało-pomarańczowy.",
+		"gonczy-polski": "Lżejszy polski pies gończy, czarny podpalany, elegantszy od ogara polskiego.",
+		"segugio-maremmano": "Mniejszy włoski pies gończy, płowy lub czarny podpalany, krótko- lub szorstkowłosy.",
+		"estonian-hound": "Estoński pies gończy podobny do beagle'a, trójbarwny, nieco wyższy od beagle'a.",
+		"segugio-appennino": "Najmniejszy włoski pies gończy, płowy lub czarny podpalany, z Apeninów.",
+		"sabueso-fino-colombiano": "Kolumbijski pies gończy, czarny podpalany lub rudy, z długimi uszami i suchą budową.",
+		"american-english-coonhound": "Coonhound z nakrapianą („ticked”) sierścią, często redtick lub bluetick z bielą.",
+		"bluetick-coonhound": "Coonhound z ciemnoniebieską, gęsto nakrapianą sierścią, podpalaniem i czarnymi łatami.",
+		"redbone-coonhound": "Jednolicie głęboko rudy coonhound z długimi uszami.",
+		"treeing-walker": "Trójbarwny coonhound jak duży foxhound, biały z czernią i podpalaniem.",
+		"plott-hound": "Muskularny pręgowany pies gończy (często czarno pręgowany) hodowany do polowań na niedźwiedzie i dziki.",
+		"pointer": "Suchy, gładki pies wystawiający z wklęsłym grzbietem nosa, zwykle biały z wątrobianymi, czarnymi, pomarańczowymi lub cytrynowymi łatami.",
+		"english-setter": "Elegancki seter z białą sierścią nakrapianą („belton”) na niebiesko, pomarańczowo, cytrynowo lub wątrobiano, z długimi piórami.",
+		"gordon-setter": "Najcięższy seter: lśniąco czarny z mahoniowym podpalaniem i długimi piórami.",
+		"vizsla": "Suchy, gładki węgierski wyżeł w kolorze złotej rdzy, z dopasowanym rudawym nosem i jasnymi oczami.",
+		"burgos-pointer": "Ciężki hiszpański pies wystawiający, wątrobiano dereszowaty z wątrobianymi łatami, luźnymi wargami i długimi uszami.",
+		"brittany": "Zwarty, wysokonożny pies myśliwski, pomarańczowo-biały lub wątrobiano-biały, często urodzony z krótkim ogonem.",
+		"german-wirehaired-pointer": "Wątrobiano-biały lub wątrobiano dereszowaty wyżeł z twardą, szorstką sierścią, brodą i brwiami.",
+		"weimaraner": "Gładki srebrnoszary wyżeł z jasnobursztynowymi lub niebieskoszarymi oczami i długimi uszami.",
+		"small-munsterlander": "Średni niemiecki wyżeł z długą, falistą brązowo-białą lub brązowo dereszowatą sierścią i uszami z frędzlami.",
+		"blue-picardy-spaniel": "Francuski spaniel typu seter z szaroczarną nakrapianą (niebiesko dereszowatą) sierścią i czarnymi łatami.",
+		"wirehaired-pointing-griffon": "Rustykalny pies wystawiający z twardą, rozczochraną szarobrązową sierścią, brodą i krzaczastymi brwiami.",
+		"picardy-spaniel": "Francuski spaniel wystawiający, szaro nakrapiany z brązowymi łatami i podpalaniem na głowie i nogach.",
+		"pont-audemer-spaniel": "Francuski spaniel z kręconą brązową lub brązowo dereszowatą sierścią, gładkim pyskiem i czubkiem z loków.",
+		"braque-saint-germain": "Francuski wyżeł, biały z pomarańczowymi łatami i różowym nosem.",
+		"german-longhaired-pointer": "Niemiecki wyżeł z długą, falistą sierścią wątrobianą lub wątrobiano dereszowatą, jak duży seter.",
+		"large-munsterlander": "Długowłosy niemiecki wyżeł, biało-czarny lub czarno dereszowaty, z czarną głową.",
+		"german-shorthaired-pointer": "Atletyczny krótkowłosy wyżeł, wątrobiany lub wątrobiano-biały (często nakrapiany), z kopiowanym ogonem.",
+		"irish-setter": "Wysoki, lśniąco jednolicie mahoniowo-rudy seter z długimi, jedwabistymi piórami.",
+		"braque-francais": "Francuski wyżeł, biały z brązowymi (wątrobianymi) łatami i nakrapianiem, z długimi uszami i luźnymi wargami.",
+		"spinone": "Duży szorstkowłosy włoski pies wystawiający, biały lub pomarańczowo/brązowo dereszowaty, z brodą i łagodnym wyrazem.",
+		"french-spaniel": "Duży francuski spaniel wystawiający, biały z wątrobianymi łatami i piórami na uszach i nogach.",
+		"ariege-pointer": "Duży, ciężki francuski wyżeł, biały z pomarańczowym lub wątrobianym nakrapianiem i łatami.",
+		"braque-bourbonnais": "Francuski wyżeł pokryty drobnym wątrobianym lub płowym nakrapianiem (sierść „kwiat brzoskwini”), często bez ogona.",
+		"braque-auvergne": "Francuski wyżeł, biały z gęstym czarnym nakrapianiem i czarnymi łatami, z czarną głową.",
+		"portuguese-pointer": "Kwadratowy portugalski pies wystawiający, żółty lub brązowy z bielą, z szeroką głową i trójkątnymi uszami.",
+		"bracco-italiano": "Duży włoski wyżeł z luźną skórą, długimi uszami i długą głową, biały z pomarańczowym lub brązowym.",
+		"pudelpointer": "Pudel x pointer z Niemiec: szorstka sierść wątrobiana lub brązowa z brodą i brwiami.",
+		"stabyhoun": "Holenderski pies wystawiający, czarny, brązowy lub pomarańczowy z bielą, z długą gładką sierścią i lekko falistym grzbietem.",
+		"drentsche-patrijshond": "Holenderski spaniel wystawiający, biały z brązowymi lub pomarańczowymi łatami i ogonem z frędzlami.",
+		"german-roughhaired-pointer": "Niemiecki wyżeł ze szczecinowatą brązowo dereszowatą sierścią i brodą, mniej szorstki niż drahthaar.",
+		"wirehaired-vizsla": "Wyżeł węgierski w szorstkiej sierści w kolorze złotej rdzy, z brodą i brwiami.",
+		"cesky-fousek": "Czeski szorstkowłosy wyżeł, brązowy lub brązowo dereszowaty, z brodą.",
+		"old-danish-pointer": "Ciężki duński wyżeł, biały z wątrobianymi łatami i nakrapianiem, z luźną skórą.",
+		"slovak-roughhaired-pointer": "Szorstkowłosy wyżeł, szaro dereszowaty z brązowymi łatami, z brodą i bursztynowymi oczami.",
+		"irish-red-white-setter": "Seter z białą sierścią i wyraźnymi rudymi łatami, cięższy od setera irlandzkiego czerwonego.",
+		"english-cocker": "Wesoły spaniel o długich uszach, z dłuższą kufą i nogami niż cocker amerykański i mniejszą ilością sierści.",
+		"portuguese-water-dog": "Średni pies wodny z kręconą lub falistą sierścią czarną, brązową lub białą, często w strzyżeniu „na lwa”.",
+		"german-spaniel": "Niemiecki płochacz z długą, falistą brązową lub brązowo dereszowatą sierścią i uszami z frędzlami.",
+		"barbet": "Francuski pies wodny pod gęstą, wełnistą, kręconą sierścią, z brodą (barbe) i długimi uszami.",
+		"clumber-spaniel": "Najcięższy spaniel: długi, niski i biały z cytrynowymi lub pomarańczowymi znaczeniami na głowie.",
+		"curly-coated-retriever": "Wysoki retriever pokryty ciasnymi, drobnymi lokami (czarnymi lub wątrobianymi), z gładkim pyskiem.",
+		"golden-retriever": "Retriever od złotego do kremowego z gęstą, falistą sierścią, piórami i łagodnym wyrazem.",
+		"flat-coated-retriever": "Czarny lub wątrobiany retriever z długą, płaską, lśniącą sierścią, długą głową i lżejszą budową niż golden.",
+		"labrador": "Jednolicie czarny, biszkoptowy lub czekoladowy retriever z krótką, gęstą sierścią, szeroką głową i wydrzym ogonem.",
+		"field-spaniel": "Długi, niski spaniel, zwykle jednolicie czarny lub wątrobiany, dłuższy w tułowiu niż cocker.",
+		"irish-water-spaniel": "Wysoki wątrobiany spaniel z ciasnymi lokami, kręconym czubkiem i gładkim, szczurzym ogonem.",
+		"english-springer": "Średni spaniel, wątrobiano-biały lub czarno-biały (często nakrapiany), wyższy od cockera.",
+		"welsh-springer": "Jak rudo-biały springer, z mniejszymi uszami i nieco mniejszą budową.",
+		"sussex-spaniel": "Niski, ciężki spaniel w głębokim złotowątrobianym kolorze, z zachmurzonym wyrazem.",
+		"american-cocker": "Mały spaniel z kopulastą głową, krótką kufą i obfitą sierścią okrywającą nogi.",
+		"wetterhoun": "Krzepki fryzyjski pies wodny, czarny lub wątrobiany, z kręconą sierścią i zwiniętym ogonem.",
+		"chesapeake": "Mocny retriever z falistą, tłustą sierścią w kolorze brązu, turzycy lub zeschłej trawy i żółtymi oczami.",
+		"lagotto": "Włoski pies wodny do szukania trufli z gęstą kręconą sierścią, złamanej bieli, brązową lub pomarańczową, z okrągłą głową.",
+		"american-water-spaniel": "Średni brązowy spaniel z kręconą lub falistą sierścią, mniejszy od irlandzkiego spaniela dowodnego i z ogonem z frędzlami.",
+		"toller": "Najmniejszy retriever: rudy lub pomarańczowy z bielą na pysku, piersi, łapach i końcu ogona.",
+		"kooikerhondje": "Mały holenderski spaniel, pomarańczowo-rudy z bielą, z czarnymi końcami uszu („kolczykami”).",
+		"spanish-water-dog": "Średni pies wodny z wełnistą sierścią, która rosnąc tworzy sznury, czarny, brązowy, biały lub beżowy.",
+		"boykin": "Średni, jednolicie wątrobianobrązowy spaniel z falistą sierścią, z Karoliny Południowej.",
+		"maltese": "Pies miniaturowy z długą, prostą, jedwabistą białą sierścią do ziemi i ciemnymi oczami.",
+		"papillon": "Miniaturowy spaniel z dużymi uszami z frędzlami jak skrzydła motyla (odmiana z opadającymi uszami to phalène).",
+		"brussels-griffon": "Malutki rudy szorstkowłosy pies z krótkim, niemal ludzkim pyskiem z brodą.",
+		"griffon-belge": "Czarna lub czarna podpalana wersja gryfonika brukselskiego, szorstka i brodata.",
+		"petit-brabancon": "Gładkowłosa wersja belgijskich gryfoników, z tym samym płaskim pyskiem i dużymi oczami.",
+		"french-bulldog": "Mały, zwarty buldog z dużymi nietoperzowymi uszami, płaskim pyskiem i krótką sierścią.",
+		"king-charles-spaniel": "Miniaturowy spaniel z kopulastą głową i płaskim, zadartym pyskiem; cavalier ma dłuższą kufę i płaską czaszkę.",
+		"cavalier": "Mały spaniel z długimi uszami z frędzlami i dużymi oczami, w umaszczeniu blenheim, trójbarwnym, ruby lub czarnym podpalanym.",
+		"boston-terrier": "Mały, zwarty czarno-biały pies z rysunkiem „smokingu”, krótkim pyskiem i stojącymi uszami.",
+		"poodle": "Ciasno kręcona sierść w jednym kolorze, często strzyżona; w wielkościach toy, miniaturowej, średniej i dużej.",
+		"kromfohrlander": "Mały niemiecki pies do towarzystwa, biały z podpalanymi łatami na głowie, gładko- lub szorstkowłosy.",
+		"bolognese": "Mały biały bichon z puszystą sierścią w kosmykach, niestrzyżoną i otwartą, inaczej niż u bichona frise.",
+		"japanese-chin": "Mały, arystokratyczny pies z płaskim pyskiem, szeroko rozstawionymi oczami i uszami z frędzlami, zwykle czarno-biały.",
+		"pekingese": "Mały, niski, lwopodobny pies z gęstą grzywą, płaskim pyskiem i krótkimi, wygiętymi nogami.",
+		"shih-tzu": "Mały pies z długą, opadającą sierścią, krótkim, kwadratowym pyskiem i włosem na nosie rosnącym do góry.",
+		"tibetan-terrier": "Średni kudłaty pies z długą sierścią na oczach i dużymi, płaskimi łapami jak rakiety śnieżne; nie jest prawdziwym terierem.",
+		"bichon-frise": "Mały biały pies z puszystą, kręconą sierścią jak puszek do pudru, strzyżoną na okrągło, i ciemnymi oczami.",
+		"chihuahua": "Najmniejsza rasa: kopulasta głowa jak jabłko, ogromne stojące uszy i duże oczy, krótko- lub długowłosy.",
+		"lhasa-apso": "Mały, krzepki tybetański pies z obfitą, długą, prostą sierścią i dłuższą kufą niż shih tzu.",
+		"tibetan-spaniel": "Mały pies z lekko kopulastą głową, krótką kufą, grzywą na szyi i puszystym ogonem.",
+		"lowchen": "Mały pies tradycyjnie strzyżony na lwa: długa grzywa z przodu, krótko ogolony z tyłu.",
+		"havanese": "Mały, krzepki bichon z długą, jedwabistą, falistą sierścią w wielu kolorach.",
+		"pug": "Mały kwadratowy pies z pomarszczonym, płaskim czarnym pyskiem, zwiniętym ogonem i płową lub czarną sierścią.",
+		"coton-de-tulear": "Biała, długa sierść o fakturze bawełny na małym, krzepkim ciele, z wesołym wyrazem.",
+		"chinese-crested": "Bezwłosy, z jedwabistym włosem na głowie, łapach i ogonie (albo cały owłosiony, odmiana puderkowa).",
+		"russian-toy": "Malutki, wysokonożny pies z dużymi uszami (z frędzlami w odmianie długowłosej), delikatniejszy od chihuahua.",
+		"prague-ratter": "Malutki czeski szczurołap, zwykle czarny podpalany, jak miniaturowy pinczer miniaturowy z okrąglejszą głową.",
+		"bolonka": "Mały rosyjski piesek do towarzystwa z miękką, falistą sierścią w każdym kolorze oprócz białego.",
+		"greyhound": "Wysoki, suchy chart wyścigowy z głęboką klatką, podkasanym brzuchem i krótką sierścią w wielu kolorach.",
+		"irish-wolfhound": "Najwyższa rasa: olbrzymi szorstkowłosy chart, zwykle szary.",
+		"whippet": "Średni greyhound: ta sama sucha sylwetka z głęboką klatką przy około połowie wielkości.",
+		"deerhound": "Bardzo wysoki, szorstkowłosy, niebieskoszary chart; smuklejszy i bardziej podobny do greyhounda niż wilczarz irlandzki.",
+		"sloughi": "Gładkowłosy północnoafrykański chart, od piaskowego do rudego z ciemną maską; bez piór na uszach i ogonie.",
+		"borzoi": "Wysoki, jedwabistowłosy rosyjski chart z długim, wąskim garbatym nosem i wygiętym grzbietem.",
+		"italian-greyhound": "Najmniejszy chart: greyhound w rozmiarze miniaturowym, o delikatnej, kruchej budowie.",
+		"afghan-hound": "Wysoki chart z długą, jedwabistą sierścią, czubkiem, krótkowłosym pyskiem i ogonem zakręconym w pierścień.",
+		"magyar-agar": "Węgierski chart, krzepszy i o mocniejszym kośćcu niż greyhound.",
+		"saluki": "Wdzięczny chart z Bliskiego Wschodu z długimi piórami na uszach i ogonie (lub gładkowłosy).",
+		"galgo": "Hiszpański chart z dłuższą, delikatniejszą głową i płaskimi mięśniami w porównaniu z greyhoundem.",
+		"azawakh": "Bardzo wysoki, bardzo chudy zachodnioafrykański chart z długimi nogami, krótką sierścią i białymi skarpetkami.",
+		"polish-greyhound": "Duży, mocny polski chart z mocną kufą i krótką sierścią.",
+		"kazakh-tazy": "Środkowoazjatycki chart z uszami i ogonem z piórami, z wyglądu między saluki a borzojem.",
+		"anatolian-shepherd": "Duży turecki pies do pilnowania stad w wielu kolorach, często płowy z czarną maską. Kangal według FCI to jego odmiana.",
+		"boerboel": "Duży południowoafrykański mastif, płowy, rudy lub pręgowany z czarną maską, kwadratową głową i krótką sierścią.",
+		"american-bulldog": "Duży, atletyczny buldog, przeważnie biały z łatami, wyższy i z dłuższą kufą niż buldog angielski.",
+		"catahoula": "Duży pies pracujący z efektowną „lamparcią” sierścią merle i często szklanoniebieskimi lub różnobarwnymi oczami."
+	},
+	"tells": {
+		"alaskan-malamute,siberian-husky,alaskan-klee-kai": "Malamut to ten duży: cięższy, z brązowymi oczami i puszystym ogonem noszonym nad grzbietem. Husky jest średni i lżejszy, często niebieskooki, z ogonem jak szczotka. Klee kai to mały husky.",
+		"golden-retriever,labrador,flat-coated-retriever,toller": "Najpierw sierść: labrador ma krótką i gęstą, z wydrzym ogonem; golden długą, falistą i złotą; flat długą, płaską, czarną lub wątrobianą. Toller jest dużo mniejszy, rudy, z bielą na pysku, piersi i łapach.",
+		"labrador,chesapeake,curly-coated-retriever": "Sierść labradora jest krótka i gładka; chesapeake'a falista i tłusta, z żółtymi oczami; curly jest pokryty ciasnymi lokami wszędzie poza pyskiem.",
+		"german-shepherd,malinois,dutch-shepherd,tervuren": "Owczarek niemiecki jest dłuższy i głębszy, z opadającym grzbietem i czaprakiem. Malinois jest lżejszy i kwadratowy, płowy z czarną maską. Owczarek holenderski jest zbudowany jak malinois, ale zawsze pręgowany. Tervueren to długowłosy płowy Belg.",
+		"groenendael,tervuren,malinois,laekenois": "Cztery owczarki belgijskie mają jedno ciało: długi i czarny to groenendael, długi i płowy tervueren, krótki i płowy malinois, szorstki i płowy laekenois.",
+		"german-shepherd,white-swiss-shepherd,czechoslovakian-wolfdog,saarloos-wolfdog": "Biały pies o sylwetce owczarka niemieckiego to biały owczarek szwajcarski. Wilczaki są smuklejsze i wilczastoszare, z jasnymi oczami: czechosłowacki ma jasną maskę i krótkie uszy, saarlooski jest wyższy i bardziej tyczkowaty.",
+		"rough-collie,shetland-sheepdog,smooth-collie": "Sheltie wygląda jak mały długowłosy collie: około 35 cm w kłębie wobec 60 u collie. Collie krótkowłosy to collie długowłosy z krótką sierścią.",
+		"border-collie,australian-shepherd,mini-american-shepherd,australian-kelpie": "Border collie ma długi ogon i zwykle jest czarno-biały. Owczarek australijski jest często merle, z miedzianymi znaczeniami i krótkim ogonem. Miniaturowy owczarek amerykański to mniejszy aussie. Kelpie jest suchy, z lisim pyskiem i krótką sierścią.",
+		"pembroke-corgi,cardigan-corgi,swedish-vallhund,lancashire-heeler": "Pembroke nie ma ogona i ma spiczaste uszy; cardigan ma długi lisi ogon i bardziej zaokrąglone uszy. Vallhund jest wilczastoszary. Lancashire heeler jest czarny podpalany.",
+		"australian-cattle-dog,stumpy-tail-cattle-dog": "Oba są nakrapiane niebiesko lub rudo. Krótkoogonowy jest wyższy i rodzi się z krótkim ogonem; australijski pies pasterski ma pełny ogon.",
+		"bulldog,french-bulldog,boston-terrier,continental-bulldog": "Buldog angielski jest duży, niski i szeroki, z uszami różyczkowymi. Francuski jest mały, z nietoperzowymi uszami. Boston jest smuklejszy, czarno-biały w smoking. Buldog kontynentalny ma dłuższą kufę i nogi.",
+		"american-bulldog,dogo-argentino,boxer": "Dog argentyński jest czysto biały i gładki. Buldog amerykański jest przeważnie biały z łatami i ma szerszą głowę. Bokser jest płowy lub pręgowany, z czarną maską i przodozgryzem.",
+		"staffordshire-bull-terrier,american-staffordshire,pit-bull,american-bully": "Wielkość i sylwetka: staffik jest najmniejszy i najbardziej zwarty; amstaff wyższy i cięższy; pit bull smuklejszy i wyższy; amerykański bully najszerszy i najniższy, z ogromną głową.",
+		"bull-terrier,miniature-bull-terrier": "Ta sama jajowata głowa: różni je tylko wielkość.",
+		"dobermann,german-pinscher,miniature-pinscher,manchester-terrier,english-toy-terrier,prague-ratter": "Wszystkie gładkie, czarne podpalane. Doberman jest duży; pinczer średni średniej wielkości; pinczer miniaturowy malutki, z wysokim krokiem. Manchester ma dłuższą klinowatą głowę; toy terier angielski to miniaturowy manchester; krysarik praski jest malutki, z okrągłą głową.",
+		"miniature-schnauzer,standard-schnauzer,giant-schnauzer": "Trzy sznaucery różnią się wielkością: mały, średni i duży.",
+		"akita,american-akita,shiba-inu": "Akita japońska jest lisowata, ruda, sezamowa lub biała, bez czarnej maski. Akita amerykańska jest cięższa, z niedźwiedzią głową i często czarną maską. Shiba jest mała.",
+		"shiba-inu,jindo,finnish-spitz,kishu,shikoku,kai-ken,hokkaido": "Szpic fiński jest cały lisoworudy, z długim puszystym ogonem. Shiba jest mała, z białym urajiro. Jindo i kishu są większe, często białe. Shikoku jest sezamowy; kai zawsze pręgowany; hokkaido najkrzepszy.",
+		"samoyed,american-eskimo,japanese-spitz,german-spitz,volpino,kishu": "Białe szpice: samojed jest największy, z uśmiechem. Amerykański pies eskimoski ma czarne wargi i nos oraz lwią kryzę. Szpic japoński jest mały i spiczasty. Szpic włoski jest jeszcze mniejszy. Szpic niemiecki jest puszysty i okrągły.",
+		"pomeranian,german-spitz,keeshond,volpino": "Szpic miniaturowy to ten malutki. Szpic niemiecki jest większy, biały, czarny lub pomarańczowy. Szpic wilczy jest szary z ciemnymi okularami. Szpic włoski jest mały i zwykle biały.",
+		"keeshond,norwegian-elkhound,eurasier,swedish-vallhund": "Szpic wilczy ma okulary i gęstą grzywę. Elkhund jest szary z czarną kufą i ciasno zwiniętym ogonem. Eurasier ma spokojniejszy wyraz i występuje w wielu kolorach. Vallhund jest niski jak corgi.",
+		"jamthund,norwegian-elkhound,black-norwegian-elkhound,karelian-bear-dog": "Jämthund jest wyższy, z kremowymi policzkami i gardłem. Szary norweski elkhund ma ciemniejszy czaprak; czarny jest cały czarny. Karelski pies na niedźwiedzie jest czarny z białymi znaczeniami.",
+		"east-siberian-laika,west-siberian-laika,russo-european-laika,yakutian-laika": "Łajka zachodniosyberyjska wygląda jak wilk, często biała lub szara. Wschodniosyberyjska jest większa i cięższa. Rosyjsko-europejska jest czarno-biała. Jakucka to biały pies zaprzęgowy z łatami, często z niebieskimi oczami.",
+		"maltese,bichon-frise,bolognese,coton-de-tulear,havanese": "Małe białe pieski różni sierść: maltańczyk prosta i jedwabista do ziemi; bichon frise kręcona i strzyżona na okrągło; bolończyk puszysta i otwarta; coton miękka jak bawełna. Hawańczyk jest jedwabisty i falisty i występuje w wielu kolorach.",
+		"shih-tzu,lhasa-apso,tibetan-terrier,pekingese": "Shih tzu ma krótki, kwadratowy pysk; lhasa dłuższą kufę i twardszą sierść. Terier tybetański jest większy i bardziej kudłaty. Pekińczyk jest niski, z płaskim pyskiem i grzywą.",
+		"yorkshire-terrier,australian-silky,biewer,australian-terrier": "Sierść yorka jest długa, jedwabista, stalowoniebieska z podpalaniem; silky krótsza i niesięgająca ziemi; biewer dodaje biel. Terier australijski jest krzepszy, z kryzą i szorstką sierścią.",
+		"cavalier,king-charles-spaniel,papillon,japanese-chin": "Cavalier ma płaską czaszkę i krótką kufę; king charles kopulastą głowę i płaski, zadarty pysk. Papillon ma duże motyle uszy. Chin ma płaski pysk i szeroko rozstawione oczy.",
+		"english-cocker,american-cocker,english-springer,welsh-springer,field-spaniel,sussex-spaniel": "Cocker amerykański jest najmniejszy, z kopulastą głową i obfitą sierścią. Cocker angielski ma dłuższą kufę. Springer angielski jest wyższy, wątrobiany lub czarny z bielą; walijski rudo-biały. Field jest długi i niski; sussex niski, ciężki, złotowątrobiany.",
+		"greyhound,whippet,italian-greyhound,galgo,magyar-agar": "Najpierw wielkość: greyhound duży, whippet średni, charcik włoski miniaturowy. Galgo ma dłuższą, delikatniejszą głowę; chart węgierski jest krzepszy.",
+		"irish-wolfhound,deerhound": "Oba wysokie i szorstkowłose. Wilczarz irlandzki jest cięższy i mocniejszy; deerhound smuklejszy i bardziej podobny do greyhounda, zwykle niebieskoszary.",
+		"saluki,afghan-hound,borzoi,sloughi,azawakh,kazakh-tazy": "Afgan jest okryty długim jedwabiem, z czubkiem. Borzoj ma długi garbaty nos i jedwabistą sierść. Saluki jest gładki z piórami na uszach i ogonie; sloughi i azawakh nie mają piór, a azawakh jest bardzo wysoki i chudy. Tazy ma uszy z piórami i ogon w pierścień.",
+		"pharaoh-hound,ibizan-hound,cirneco,podenco-canario": "Duże stojące uszy u wszystkich czterech. Podenco z Ibizy jest najwyższe, rudo-białe; pies faraona jest jednolicie rudopłowy z bursztynowymi oczami; cirneco to mały faraon; kanaryjskie jest pośrodku wielkością.",
+		"beagle,harrier,english-foxhound,american-foxhound,estonian-hound,beagle-harrier": "Ten sam rysunek, inna wielkość: beagle jest mały, harrier średni, foxhoundy duże (amerykański wyższy i lżejszy od angielskiego).",
+		"basset-hound,basset-artesien-normand,basset-bleu-de-gascogne,drever,westphalian-dachsbracke": "Basset hound jest najcięższy, z luźną skórą i obwisłymi oczami. Artezyjsko-normandzki jest lżejszy, trójbarwny lub płowy. Basset niebieski jest niebiesko nakrapiany. Drever i westfalski dachsbracke są wyżsi, z białą strzałką.",
+		"pbgv,gbgv,basset-fauve,griffon-fauve,briquet-griffon-vendeen,grand-griffon-vendeen": "Gryfony vendeeńskie rosną z nazwą: mały basset najmniejszy, duży basset wyższy, briquet średni, duży gryfon wysoki. Bretońskie są płowe: basset płowy niski, gryfon płowy wysoki.",
+		"bloodhound,black-and-tan-coonhound,hanover-hound": "Posokowiec świętego Huberta ma głębokie zmarszczki i obwisłe oczy. Coonhound czarny podpalany jest gładszy, z długimi uszami. Posokowiec hanowerski jest rudo pręgowany z maską.",
+		"bluetick-coonhound,american-english-coonhound,treeing-walker,redbone-coonhound,plott-hound": "Bluetick jest ciemnoniebiesko nakrapiany. Amerykański angielski jest nakrapiany z bielą. Treeing walker jest biały z czernią i podpalaniem. Redbone jest jednolicie rudy; plott pręgowany.",
+		"vizsla,wirehaired-vizsla,rhodesian-ridgeback,redbone-coonhound": "Wyżeł węgierski jest suchy, złotordzawy, z rudym nosem. Szorstkowłosy ma brodę. Ridgeback jest większy, pszeniczny, z grzebieniem. Redbone ma długie uszy psa gończego.",
+		"weimaraner,german-shorthaired-pointer,pointer,braque-francais": "Wyżeł weimarski jest cały srebrnoszary. Wyżeł niemiecki krótkowłosy jest wątrobiany lub wątrobiano nakrapiany. Pointer ma wklęsły grzbiet nosa i łaty na bieli. Wyżeł francuski ma wątrobiane nakrapianie i dłuższe uszy.",
+		"irish-setter,irish-red-white-setter,english-setter,gordon-setter": "Setery rozróżnia kolor: jednolicie rudy irlandzki czerwony, rudo-biały irlandzki czerwono-biały, nakrapiany angielski, czarny podpalany gordon.",
+		"german-wirehaired-pointer,wirehaired-pointing-griffon,spinone,cesky-fousek,slovak-roughhaired-pointer,german-roughhaired-pointer": "Szorstkowłose psy wystawiające: drahthaar jest wątrobiano dereszowaty z brodą; gryfon Korthalsa bardziej rozczochrany, szarobrązowy; spinone duży, o łagodnym wyrazie, biały lub dereszowaty; fousek to czeski brązowy deresz; słowacki szary deresz z bursztynowymi oczami.",
+		"large-munsterlander,small-munsterlander,german-longhaired-pointer": "Duży münsterländer jest biało-czarny; mały brązowo-biały i mniejszy; wyżeł niemiecki długowłosy wątrobiany.",
+		"smooth-fox-terrier,wire-fox-terrier,jack-russell,parson-russell,rat-terrier,toy-fox-terrier": "Foksteriery są kwadratowe i wyższe; gładko- lub szorstkowłose. Jack russell jest dłuższy niż wyższy; parson to wysokonożny russell. Rat terier ma duże uszy i łaciatą sierść; toy foksterier jest malutki.",
+		"rat-terrier,teddy-roosevelt-terrier,american-hairless-terrier": "Terier Teddy’ego Roosevelta to krótkonożny rat terier; amerykański terier bezwłosy nie ma sierści.",
+		"airedale,welsh-terrier,lakeland-terrier,irish-terrier": "Airedale to ten duży; welsh to mniejszy airedale; lakeland jeszcze mniejszy i w większej liczbie kolorów. Irlandzki jest cały rudy.",
+		"norwich-terrier,norfolk-terrier,cairn-terrier,border-terrier": "Norwich ma stojące uszy, a norfolk załamane. Cairn jest bardziej rozczochrany, z lisim pyskiem. Border ma wydrzą głowę.",
+		"west-highland,cairn-terrier,scottish-terrier,sealyham": "Westie jest biały z okrągłą głową. Biały cairn ma bardziej lisi pysk. Szkocki terier ma długą głowę i zwykle jest czarny. Sealyham jest biały z załamanymi uszami i długą brodą.",
+		"bernese,greater-swiss,entlebucher,appenzeller": "Berneński to ten długowłosy. Duży szwajcarski jest duży i krótkowłosy; appenzeller średni ze zwiniętym ogonem; entlebucher najmniejszy, często z krótkim ogonem.",
+		"mastiff,bullmastiff,dogue-de-bordeaux,cane-corso,neapolitan-mastiff,boerboel": "Mastif jest ogromny, z czarną maską. Bullmastif jest mniejszy i zwarty. Dog z Bordeaux jest rudy, z ogromną głową i bez czarnej maski. Cane corso jest atletyczny, często czarny lub szary. Neapolitańczyk jest owinięty fałdami. Boerboel jest kwadratowy i muskularny.",
+		"pyrenean-mountain-dog,maremma,kuvasz,slovak-cuvac,tatra-shepherd": "Białe psy górskie: pirenejski ma podwójne wilcze pazury i często szare łaty na głowie. Maremmański jest szorstkowłosy, z niedźwiedzią głową. Kuvasz jest falisty. Czuwacz i podhalański są lżejsi, podhalański z gęstą grzywą.",
+		"pyrenean-mastiff,spanish-mastiff": "Mastif pirenejski jest biały z wyraźnymi łatami i dłuższą sierścią; mastif hiszpański zwykle płowy lub pręgowany, z cięższą luźną skórą.",
+		"newfoundland,landseer": "Nowofundland jest zwykle czarny; landseer biały z czarnymi łatami i wyższy.",
+		"kangal,anatolian-shepherd,central-asian-shepherd,caucasian-shepherd": "Kangal jest jasnopłowy z czarną maską. Owczarek anatolijski występuje w większej liczbie kolorów. Środkowoazjatycki jest masywny i krótkowłosy; kaukaski ma gęstą niedźwiedzią sierść.",
+		"mioritic-shepherd,carpathian-shepherd,bucovina-shepherd,romanian-raven-shepherd": "Mioritic jest kudłaty, biały lub jasnoszary; karpacki o wilczastym umaszczeniu; z Bukowiny biały z łatami; corb czarny.",
+		"komondor,puli,bergamasco,spanish-water-dog": "Sznurowata sierść: komondor jest ogromny i biały; puli średni i zwykle czarny; bergamaski szary z płaskimi płatami; hiszpański pies dowodny wełnisty i mniejszy.",
+		"poodle,portuguese-water-dog,lagotto,barbet,spanish-water-dog": "Kręcone psy wodne: pudel jest strzyżony i elegancki; portugalski krzepszy, często strzyżony na lwa; lagotto ma okrągłą głowę i gęste loki; barbet długą brodę i wełnistą sierść.",
+		"old-english-sheepdog,bearded-collie,polish-lowland-sheepdog,briard,tibetan-terrier": "Kudłate psy: owczarek staroangielski jest masywny, szaro-biały, bez ogona. Beardie jest smukły, z przedziałkiem. PON jest zwarty i mniejszy. Briard jest duży, z podwójnymi wilczymi pazurami. Terier tybetański ma łapy jak rakiety śnieżne.",
+		"chihuahua,russian-toy,prague-ratter,miniature-pinscher": "Chihuahua ma kopulastą głowę jak jabłko. Russkij toy jest wyższy, z dużymi (często z frędzlami) uszami. Krysarik praski to malutki czarny podpalany z okrąglejszą głową. Pinczer miniaturowy jest gładki, z wysokim krokiem.",
+		"brussels-griffon,griffon-belge,petit-brabancon,affenpinscher": "Belgijskie gryfoniki mają ten sam pysk: rudy i szorstki to brukselski, czarny i szorstki belgijski, gładki brabancki. Affenpinczer jest czarny, bardziej kudłaty, z małpią twarzą.",
+		"grand-bleu-de-gascogne,petit-bleu-de-gascogne,griffon-bleu-de-gascogne,basset-bleu-de-gascogne": "Niebieskie gaskońskie psy gończe różnią się wielkością i sierścią: duży jest duży, mały mniejszy, gryfon szorstkowłosy, basset niski.",
+		"anglo-francais-tricolore,anglo-francais-blanc-noir,anglo-francais-blanc-orange,french-tricolour-hound,french-white-black-hound,french-white-orange-hound": "Duże francuskie psy gończe do sfory poznaje się po kolorze: trójbarwny, biało-czarny lub biało-pomarańczowy. Angielsko-francuskie są krzepsze, z angielską krwią.",
+		"swiss-hound,small-swiss-hound": "Te same cztery kolory: mały szwajcarski pies gończy to ten krótkonożny.",
+		"hanover-hound,bavarian-mountain-hound": "Oba rude z ciemną maską. Hanowerski jest cięższy i pomarszczony; bawarski lżejszy i zwinniejszy.",
+		"istrian-shorthaired,istrian-coarsehaired": "Oba białe z pomarańczowym: sierść krótka albo szorstka.",
+		"hamiltonstovare,finnish-hound,schillerstovare,smaland-hound": "Gończy Hamiltona i gończy fiński są trójbarwne z czarnym czaprakiem i białą strzałką. Gończy Schillera jest czarny podpalany bez bieli. Gończy smalandzki jest czarny podpalany i zwarty.",
+		"czechoslovakian-wolfdog,saarloos-wolfdog,siberian-husky": "Wilczaki są wyższe i smuklejsze od husky, z bursztynowymi oczami; husky ma maskę i często niebieskie oczy.",
+		"pointer,dalmatian": "Cętkowany biały pies z krótką sierścią: dalmatyńczyk jest pokryty małymi okrągłymi cętkami; pointer ma większe łaty i wklęsły grzbiet nosa."
+	}
+}

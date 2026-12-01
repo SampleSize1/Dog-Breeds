@@ -1,0 +1,1365 @@
+{
+	"ui": {
+		"home_aria": "Startpagina van SampleSize_1",
+		"sub": "Leer elk ras herkennen",
+		"groups_aria": "Groepen",
+		"groups_title": "Groepen",
+		"tool_name": "Dog Breeds",
+		"settings": "Instellingen",
+		"how": "Hoe het werkt",
+		"clean_exit": "Vrij zicht verlaten",
+		"stat_acc": "Nauwkeurigheid",
+		"stat_streak": "Reeks",
+		"stat_time": "Tijd",
+		"done": "Klaar",
+		"mode": "Modus",
+		"set": "Rassen",
+		"answer": "Antwoorden door",
+		"answer_choose": "Kiezen",
+		"answer_type": "Typen",
+		"restart": "Opnieuw",
+		"clean_view": "Vrij zicht",
+		"credit": "Foto’s: Wikimedia Commons en Flickr, elk met het oog gecontroleerd en op de foto toegeschreven aan de fotograaf (alleen vrije licenties), rechtstreeks getoond vanaf waar ze staan; Flickr-foto’s gevonden via Openverse. Rassen: de FCI-nomenclatuur, de rassenlijst van de AKC en zijn ranglijst van 2025, en de UKC. Namen, groepen en notities geschreven voor deze tool. Gemaakt door @samplesize_1.",
+		"intro_title": "Leer elk hondenras",
+		"intro_1": "<b>387 rassen</b>: elk ras dat de FCI erkent, elk AKC-ras en een paar gangbare die alleen de United Kennel Club kent. Begin met <b>Populair</b> (60), dan de 206 van de <b>AKC</b>, dan <b>Alle rassen</b>.",
+		"intro_2": "Kiezen is makkelijker dan typen: zet <b>Antwoorden door</b> om in Instellingen als je er klaar voor bent. <b>Kruisingen</b> (Labradoodle, Cavapoo…) zijn geen rassen: daar noem je de twee ouders.",
+		"intro_3": "De foto’s komen van Wikimedia Commons en Flickr, elk met het oog gecontroleerd, en laden terwijl je speelt. Je voortgang blijft in deze browser. Rasnamen in het Nederlands; de notities zijn in het Engels.",
+		"start": "Starten",
+		"key_space": "Spatie",
+		"set.popular": "Populair",
+		"set.akc": "AKC",
+		"set.every": "Alle rassen",
+		"set.crosses": "Kruisingen",
+		"set_hint.popular": "De {n} rassen die je het vaakst tegenkomt: de top 50 van de AKC in 2025 en tien andere die wereldwijd veel voorkomen.",
+		"set_hint.akc": "Alle {n} rassen die de American Kennel Club erkent (zijn Collie in beide vachten, als twee geleerd).",
+		"set_hint.every": "Alle {n}: elk FCI-ras, elk AKC-ras en zeven gangbare UKC-rassen zoals de pitbull.",
+		"set_hint.crosses": "{n} designerkruisingen. Het zijn geen rassen en ze verschillen te veel om op een foto te herkennen, dus je noemt hun twee ouderrassen.",
+		"set_title.popular": "De {n} populaire rassen",
+		"set_title.akc": "De {n} AKC-rassen",
+		"set_title.every": "Alle {n} rassen",
+		"group_title": "{group}: {n}",
+		"crosses_title": "{n} designerkruisingen",
+		"group.herding": "Herders en veedrijvers",
+		"group.pinscher": "Pinschers en schnauzers",
+		"group.mastiff": "Molossers en berghonden",
+		"group.terrier": "Terriërs",
+		"group.spitz": "Spitsen en oertypes",
+		"group.scent": "Lopende honden",
+		"group.pointer": "Staande honden en setters",
+		"group.retriever": "Retrievers en spaniëls",
+		"group.companion": "Gezelschaps- en dwerghonden",
+		"group.sighthound": "Windhonden",
+		"kind.herding": "herdershond",
+		"kind.pinscher": "pinscher of schnauzer",
+		"kind.mastiff": "molosser of berghond",
+		"kind.terrier": "terriër",
+		"kind.spitz": "spits of hond van het oertype",
+		"kind.scent": "lopende hond",
+		"kind.pointer": "staande hond of setter",
+		"kind.retriever": "retriever, spaniël of waterhond",
+		"kind.companion": "gezelschapshond",
+		"kind.sighthound": "windhond",
+		"size.T": "Dwerg",
+		"size.S": "Klein",
+		"size.M": "Middel",
+		"size.L": "Groot",
+		"size.G": "Reus",
+		"all_groups": "Alle groepen",
+		"all_crosses": "Alle kruisingen",
+		"rail_path": "De groepen volgen die van de FCI: honden die voor hetzelfde werk zijn gefokt, lijken vaak op elkaar.",
+		"rail_crosses": "Eerste kruisingen van twee rassen, genoemd naar hun ouders.",
+		"mode_hint.study": "Blader door de rassen. Tik op een ras voor de foto’s, waar je op moet letten en de dubbelgangers.",
+		"mode_hint.practice": "Noem het ras op elke foto. Rassen die je nog niet kent komen het vaakst, en fouten komen terug.",
+		"mode_hint.test": "Alle {n} elk één keer, op tijd, zonder hulp. Je beste score wordt bewaard.",
+		"mode_hint_crosses.study": "Blader door de kruisingen. Tik op een kruising om de twee ouderrassen te zien.",
+		"mode_hint_crosses.practice": "Noem de twee ouderrassen van elke kruising. Fouten komen terug.",
+		"mode_hint_crosses.test": "Alle {n} kruisingen elk één keer, op tijd. Je beste score wordt bewaard.",
+		"answer_hint.choose": "Kies uit vier. De foute zijn de dubbelgangers als die er zijn.",
+		"answer_hint.type": "Typ de naam. Andere namen tellen ook (de Engelse ook), net als een kleine typefout in een lange naam.",
+		"answer_hint_crosses": "Kruisingen kies je altijd: vier ouderparen.",
+		"keys_study": "<kbd>←</kbd> <kbd>→</kbd> vorig en volgend ras · <kbd>Spatie</kbd> volgende foto · <kbd>B</kbd> terug naar alle · <kbd>P</kbd> oefenen",
+		"keys_choose": "<kbd>1</kbd>–<kbd>4</kbd> kiezen · <kbd>Spatie</kbd> volgende",
+		"keys_type": "<kbd>Enter</kbd> controleren · <kbd>Spatie</kbd> volgende",
+		"best_test": "Beste toets hier: <b>{score}/{total}</b> in {time}",
+		"no_test": "Hier nog geen toets gedaan.",
+		"which_breed": "Welk ras is dit?",
+		"pick_meta": "Kies de naam",
+		"type_meta": "Typ de naam",
+		"type_ph": "Naam van het ras",
+		"type_aria": "De naam van het ras",
+		"check": "Controleren",
+		"hint": "Hint",
+		"hint_1": "{kind} · grootte: {size} · herkomst: {country}",
+		"show_answer": "Antwoord tonen",
+		"skip": "Overslaan",
+		"which_one": "Welke {word}?",
+		"be_specific": "Meer dan één ras heet zo: zeg welke",
+		"could_be": "Het kan zijn: {names}.",
+		"cross_ask": "Welke twee rassen geven een {name}?",
+		"cross_meta": "Kies de ouders",
+		"cross_short": "Designerkruising",
+		"cross_note": "Een {name} is een eerste kruising van twee rassen, geen ras: de pups verschillen, zelfs in één nest.",
+		"again": "opnieuw",
+		"n_of": "{i} van {n}",
+		"correct": "Goed",
+		"correct_spelled": "Goed: je schrijft het als {name}",
+		"correct_hinted": "Goed, met een hint",
+		"not_quite": "Niet helemaal",
+		"the_answer": "Het antwoord",
+		"you_said": "Je zei {name}",
+		"you_said_short": "je zei {name}",
+		"not_a_breed": "‘{text}’ is geen ras dat we kennen",
+		"that_was": "{name}: {note}",
+		"to_come_back": {
+			"one": "{n} komt terug",
+			"other": "{n} komen terug"
+		},
+		"also_called": "Ook wel {names}",
+		"next": "Volgende",
+		"test_was": "Het was deze",
+		"result": "resultaat",
+		"perfect": "Perfect!",
+		"score_line": "{score} van {total} goed",
+		"in_time": "in {time}",
+		"new_best": "nieuw record",
+		"skipped_n": {
+			"one": "{n} foto laadde niet",
+			"other": "{n} foto’s laadden niet"
+		},
+		"missed_below": "Wat je miste staat hieronder. Tik erop om het te bestuderen.",
+		"nothing_missed": "Niets gemist.",
+		"score": "Score",
+		"time": "Tijd",
+		"skipped": "overgeslagen",
+		"study_it": "Dit ras bestuderen",
+		"try_again": "Opnieuw proberen",
+		"study_tip": "Tik op een ras om het van dichtbij te zien. Afgevinkte rassen ken je: twee keer achter elkaar goed bij het oefenen, of goed in een toets.",
+		"crosses_tip": "Tik op een kruising om de ouders te zien.",
+		"learned_n": "{n} van {total} geleerd",
+		"look_for": "Waar je op let",
+		"mixed_up_with": "Makkelijk te verwarren met",
+		"wikipedia": "Meer op Wikipedia (Engels)",
+		"all_breeds": "Alle rassen",
+		"prev_breed": "Vorige",
+		"next_breed": "Volgende",
+		"practise_these": "Deze oefenen",
+		"fci_no": "FCI {n}",
+		"akc_rank": "AKC nr. {n} in 2025",
+		"akc_new": "AKC, nieuw in 2026",
+		"ukc": "UKC",
+		"nothing_here": "Geen rassen hier",
+		"nothing_here_meta": "Deze selectie heeft geen rassen in deze groep. Kies een andere groep of selectie.",
+		"photo_loading": "Foto laden",
+		"photo_alt": "Een {name}",
+		"photo_alt_quiz": "Een hond om te benoemen",
+		"photo_prev": "Vorige foto",
+		"photo_next": "Volgende foto",
+		"photo_credit": "Foto: {who}{licence} · {src}",
+		"photo_credit_src": "Foto{licence} · {src}",
+		"commons": "Wikimedia Commons",
+		"flickr": "Flickr",
+		"no_photo": "Er kon geen foto laden",
+		"no_photo_title": "Geen foto"
+	},
+	"breeds": {
+		"groenendael": [
+			"Groenendaeler",
+			"Groenendael",
+			"Belgische herder groenendaeler"
+		],
+		"tervuren": [
+			"Tervuerense herder",
+			"Tervuren",
+			"Belgische herder tervuerense"
+		],
+		"malinois": [
+			"Mechelse herder",
+			"Malinois",
+			"Belgische herder mechelse"
+		],
+		"laekenois": [
+			"Laekense herder",
+			"Laekenois",
+			"Belgische herder laekense"
+		],
+		"old-english-sheepdog": [
+			"Bobtail",
+			"Old English Sheepdog"
+		],
+		"cardigan-corgi": [
+			"Welsh corgi cardigan"
+		],
+		"pembroke-corgi": [
+			"Welsh corgi pembroke"
+		],
+		"catalan-sheepdog": [
+			"Catalaanse herdershond"
+		],
+		"portuguese-sheepdog": [
+			"Portugese herdershond"
+		],
+		"pyrenean-shepherd": [
+			"Pyreneese herdershond"
+		],
+		"slovak-cuvac": [
+			"Slowaakse cuvac"
+		],
+		"rough-collie": [
+			"Langharige collie",
+			"Collie"
+		],
+		"german-shepherd": [
+			"Duitse herder"
+		],
+		"bergamasco": [
+			"Bergamasco"
+		],
+		"maremma": [
+			"Maremmaan-Abruzzese herdershond",
+			"Maremmano"
+		],
+		"dutch-shepherd": [
+			"Hollandse herder"
+		],
+		"polish-lowland-sheepdog": [
+			"Poolse laaglandherder"
+		],
+		"tatra-shepherd": [
+			"Poolse tatrahond"
+		],
+		"croatian-sheepdog": [
+			"Kroatische herdershond"
+		],
+		"australian-cattle-dog": [
+			"Australische veedrijver",
+			"Australian cattle dog"
+		],
+		"smooth-collie": [
+			"Kortharige collie"
+		],
+		"saarloos-wolfdog": [
+			"Saarlooswolfhond"
+		],
+		"schapendoes": [
+			"Nederlandse schapendoes",
+			"Schapendoes"
+		],
+		"majorca-shepherd": [
+			"Mallorcaanse herdershond"
+		],
+		"south-russian-shepherd": [
+			"Zuid-Russische herdershond"
+		],
+		"czechoslovakian-wolfdog": [
+			"Tsjechoslowaakse wolfhond"
+		],
+		"australian-shepherd": [
+			"Australische herder",
+			"Australian shepherd"
+		],
+		"white-swiss-shepherd": [
+			"Witte Zwitserse herder"
+		],
+		"mioritic-shepherd": [
+			"Roemeense mioritische herder"
+		],
+		"carpathian-shepherd": [
+			"Roemeense karpatenherder"
+		],
+		"bohemian-shepherd": [
+			"Boheemse herder"
+		],
+		"austrian-pinscher": [
+			"Oostenrijkse pinscher"
+		],
+		"giant-schnauzer": [
+			"Reuzenschnauzer"
+		],
+		"standard-schnauzer": [
+			"Middenslag schnauzer",
+			"Schnauzer"
+		],
+		"miniature-schnauzer": [
+			"Dwergschnauzer"
+		],
+		"german-pinscher": [
+			"Duitse pinscher"
+		],
+		"miniature-pinscher": [
+			"Dwergpinscher"
+		],
+		"dutch-smoushond": [
+			"Hollandse smoushond"
+		],
+		"black-russian-terrier": [
+			"Zwarte Russische terriër"
+		],
+		"bernese": [
+			"Berner sennenhond"
+		],
+		"appenzeller": [
+			"Appenzeller sennenhond"
+		],
+		"entlebucher": [
+			"Entlebucher sennenhond"
+		],
+		"newfoundland": [
+			"Newfoundlander"
+		],
+		"greater-swiss": [
+			"Grote Zwitserse sennenhond"
+		],
+		"st-bernard": [
+			"Sint-bernard"
+		],
+		"spanish-mastiff": [
+			"Spaanse mastiff"
+		],
+		"pyrenean-mastiff": [
+			"Pyreneese mastiff"
+		],
+		"dogue-de-bordeaux": [
+			"Bordeaux dog",
+			"Dogue de Bordeaux"
+		],
+		"pyrenean-mountain-dog": [
+			"Pyreneese berghond"
+		],
+		"boxer": [
+			"Boxer",
+			"Duitse boxer"
+		],
+		"bulldog": [
+			"Engelse bulldog",
+			"Bulldog"
+		],
+		"estrela-mountain-dog": [
+			"Estrela-berghond"
+		],
+		"neapolitan-mastiff": [
+			"Napolitaanse mastiff",
+			"Mastino napoletano"
+		],
+		"tibetan-mastiff": [
+			"Tibetaanse mastiff",
+			"Do-khyi"
+		],
+		"great-dane": [
+			"Duitse dog"
+		],
+		"karst-shepherd": [
+			"Karst herdershond"
+		],
+		"dogo-argentino": [
+			"Argentijnse dog"
+		],
+		"caucasian-shepherd": [
+			"Kaukasische herdershond"
+		],
+		"kangal": [
+			"Kangal"
+		],
+		"central-asian-shepherd": [
+			"Centraal-Aziatische herdershond"
+		],
+		"presa-canario": [
+			"Dogo canario",
+			"Presa canario"
+		],
+		"danish-swedish-farmdog": [
+			"Deens-Zweedse boerderijhond"
+		],
+		"bucovina-shepherd": [
+			"Roemeense bucovina-herder"
+		],
+		"smooth-fox-terrier": [
+			"Gladharige foxterriër"
+		],
+		"wire-fox-terrier": [
+			"Draadharige foxterriër"
+		],
+		"german-hunting-terrier": [
+			"Duitse jachtterriër",
+			"Jagdterrier"
+		],
+		"cesky-terrier": [
+			"Tsjechische terriër"
+		],
+		"japanese-terrier": [
+			"Japanse terriër"
+		],
+		"brazilian-terrier": [
+			"Braziliaanse terriër"
+		],
+		"australian-terrier": [
+			"Australische terriër"
+		],
+		"miniature-bull-terrier": [
+			"Miniatuur bullterriër"
+		],
+		"dachshund": [
+			"Teckel",
+			"Dashond",
+			"Dachshund"
+		],
+		"swedish-vallhund": [
+			"Zweedse vallhund",
+			"Västgötaspets"
+		],
+		"karelian-bear-dog": [
+			"Karelische berenhond"
+		],
+		"finnish-spitz": [
+			"Finse spits"
+		],
+		"ibizan-hound": [
+			"Ibizaanse podenco",
+			"Podenco ibicenco"
+		],
+		"portuguese-podengo": [
+			"Portugese podengo"
+		],
+		"keeshond": [
+			"Keeshond",
+			"Wolfskeeshond"
+		],
+		"pomeranian": [
+			"Dwergkeeshond",
+			"Pomeranian"
+		],
+		"german-spitz": [
+			"Duitse spits"
+		],
+		"swedish-lapphund": [
+			"Zweedse lappenhond"
+		],
+		"finnish-lapphund": [
+			"Finse lappenhond"
+		],
+		"canadian-eskimo-dog": [
+			"Canadese eskimohond"
+		],
+		"samoyed": [
+			"Samojeed"
+		],
+		"norwegian-buhund": [
+			"Noorse buhund"
+		],
+		"norwegian-elkhound": [
+			"Noorse elandhond grijs"
+		],
+		"pharaoh-hound": [
+			"Faraohond"
+		],
+		"japanese-spitz": [
+			"Japanse keeshond",
+			"Japanse spits"
+		],
+		"lundehund": [
+			"Noorse lundehund"
+		],
+		"black-norwegian-elkhound": [
+			"Noorse elandhond zwart"
+		],
+		"canaan-dog": [
+			"Kanaänhond"
+		],
+		"greenland-dog": [
+			"Groenlandse hond"
+		],
+		"icelandic-sheepdog": [
+			"IJslandse hond"
+		],
+		"russo-european-laika": [
+			"Russisch-Europese laika"
+		],
+		"east-siberian-laika": [
+			"Oost-Siberische laika"
+		],
+		"west-siberian-laika": [
+			"West-Siberische laika"
+		],
+		"peruvian-hairless": [
+			"Peruaanse naakthond"
+		],
+		"jindo": [
+			"Koreaanse jindo"
+		],
+		"american-akita": [
+			"Amerikaanse akita"
+		],
+		"taiwan-dog": [
+			"Taiwanese hond"
+		],
+		"yakutian-laika": [
+			"Jakoetische laika"
+		],
+		"american-eskimo": [
+			"Amerikaanse eskimohond"
+		],
+		"finnish-hound": [
+			"Finse brak"
+		],
+		"polish-hound": [
+			"Poolse brak"
+		],
+		"swiss-hound": [
+			"Zwitserse lopende hond"
+		],
+		"small-swiss-hound": [
+			"Kleine Zwitserse lopende hond"
+		],
+		"styrian-hound": [
+			"Stiermarkse ruwharige brak"
+		],
+		"brandlbracke": [
+			"Oostenrijkse gladharige brak",
+			"Brandlbracke"
+		],
+		"tyrolean-hound": [
+			"Tiroler brak"
+		],
+		"bloodhound": [
+			"Bloedhond",
+			"Bloodhound"
+		],
+		"westphalian-dachsbracke": [
+			"Westfaalse dasbrak"
+		],
+		"serbian-hound": [
+			"Servische brak"
+		],
+		"istrian-shorthaired": [
+			"Istrische kortharige brak"
+		],
+		"istrian-coarsehaired": [
+			"Istrische ruwharige brak"
+		],
+		"dalmatian": [
+			"Dalmatiër"
+		],
+		"english-foxhound": [
+			"Engelse foxhound"
+		],
+		"segugio-italiano": [
+			"Italiaanse brak",
+			"Segugio italiano"
+		],
+		"dunker": [
+			"Noorse brak",
+			"Dunker"
+		],
+		"sabueso-espanol": [
+			"Spaanse brak"
+		],
+		"hanover-hound": [
+			"Hannoverse zweethond"
+		],
+		"hellenic-hound": [
+			"Griekse brak"
+		],
+		"bavarian-mountain-hound": [
+			"Beierse bergzweethond"
+		],
+		"french-tricolour-hound": [
+			"Franse driekleurige lopende hond"
+		],
+		"french-white-black-hound": [
+			"Franse wit-zwarte lopende hond"
+		],
+		"serbian-tricolour-hound": [
+			"Servische driekleurige brak"
+		],
+		"transylvanian-hound": [
+			"Transsylvaanse brak"
+		],
+		"slovak-hound": [
+			"Slowaakse brak"
+		],
+		"alpine-dachsbracke": [
+			"Alpenlandse dasbrak"
+		],
+		"german-hound": [
+			"Duitse brak"
+		],
+		"american-foxhound": [
+			"Amerikaanse foxhound"
+		],
+		"french-white-orange-hound": [
+			"Franse wit-oranje lopende hond"
+		],
+		"gonczy-polski": [
+			"Poolse jachthond",
+			"Gończy polski"
+		],
+		"estonian-hound": [
+			"Estse brak"
+		],
+		"pointer": [
+			"Engelse pointer",
+			"Pointer"
+		],
+		"english-setter": [
+			"Engelse setter"
+		],
+		"gordon-setter": [
+			"Gordon setter"
+		],
+		"vizsla": [
+			"Hongaarse vizsla",
+			"Vizsla"
+		],
+		"burgos-pointer": [
+			"Burgos-staande hond"
+		],
+		"brittany": [
+			"Épagneul breton",
+			"Bretonse spaniël"
+		],
+		"german-wirehaired-pointer": [
+			"Duitse draadharige staande hond",
+			"Drahthaar"
+		],
+		"weimaraner": [
+			"Weimaraner"
+		],
+		"small-munsterlander": [
+			"Kleine münsterländer"
+		],
+		"blue-picardy-spaniel": [
+			"Blauwe picardische spaniël"
+		],
+		"wirehaired-pointing-griffon": [
+			"Korthals griffon"
+		],
+		"picardy-spaniel": [
+			"Picardische spaniël"
+		],
+		"pont-audemer-spaniel": [
+			"Pont-Audemer-spaniël"
+		],
+		"german-longhaired-pointer": [
+			"Duitse langharige staande hond"
+		],
+		"large-munsterlander": [
+			"Grote münsterländer"
+		],
+		"german-shorthaired-pointer": [
+			"Duitse kortharige staande hond",
+			"Kurzhaar"
+		],
+		"irish-setter": [
+			"Ierse setter"
+		],
+		"braque-francais": [
+			"Franse staande hond",
+			"Braque français"
+		],
+		"spinone": [
+			"Spinone italiano"
+		],
+		"french-spaniel": [
+			"Franse spaniël"
+		],
+		"portuguese-pointer": [
+			"Portugese staande hond"
+		],
+		"bracco-italiano": [
+			"Italiaanse staande hond",
+			"Bracco italiano"
+		],
+		"german-roughhaired-pointer": [
+			"Duitse stekelharige staande hond"
+		],
+		"wirehaired-vizsla": [
+			"Draadharige vizsla"
+		],
+		"cesky-fousek": [
+			"Boheemse ruwharige staande hond",
+			"Cesky fousek"
+		],
+		"old-danish-pointer": [
+			"Oud-Deense staande hond"
+		],
+		"slovak-roughhaired-pointer": [
+			"Slowaakse ruwharige staande hond"
+		],
+		"irish-red-white-setter": [
+			"Ierse rood-witte setter"
+		],
+		"english-cocker": [
+			"Engelse cockerspaniël"
+		],
+		"portuguese-water-dog": [
+			"Portugese waterhond"
+		],
+		"german-spaniel": [
+			"Duitse staande hond",
+			"Wachtelhund"
+		],
+		"curly-coated-retriever": [
+			"Curly coated retriever"
+		],
+		"labrador": [
+			"Labrador retriever",
+			"Labrador"
+		],
+		"irish-water-spaniel": [
+			"Ierse waterspaniël"
+		],
+		"english-springer": [
+			"Engelse springerspaniël"
+		],
+		"welsh-springer": [
+			"Welsh springerspaniël"
+		],
+		"american-cocker": [
+			"Amerikaanse cockerspaniël"
+		],
+		"wetterhoun": [
+			"Friese waterhond",
+			"Wetterhoun"
+		],
+		"chesapeake": [
+			"Chesapeake Bay retriever"
+		],
+		"american-water-spaniel": [
+			"Amerikaanse waterspaniël"
+		],
+		"toller": [
+			"Nova Scotia duck tolling retriever"
+		],
+		"kooikerhondje": [
+			"Kooikerhondje",
+			"Nederlandse kooikerhondje"
+		],
+		"spanish-water-dog": [
+			"Spaanse waterhond"
+		],
+		"maltese": [
+			"Maltezer"
+		],
+		"brussels-griffon": [
+			"Brussels griffonnetje"
+		],
+		"griffon-belge": [
+			"Belgisch griffonnetje"
+		],
+		"petit-brabancon": [
+			"Brabants griffonnetje",
+			"Petit brabançon"
+		],
+		"french-bulldog": [
+			"Franse bulldog"
+		],
+		"poodle": [
+			"Poedel"
+		],
+		"bolognese": [
+			"Bolognezer"
+		],
+		"japanese-chin": [
+			"Japanse spaniël",
+			"Chin"
+		],
+		"pekingese": [
+			"Pekinees"
+		],
+		"tibetan-terrier": [
+			"Tibetaanse terriër"
+		],
+		"bichon-frise": [
+			"Bichon frisé"
+		],
+		"tibetan-spaniel": [
+			"Tibetaanse spaniël"
+		],
+		"lowchen": [
+			"Leeuwhondje",
+			"Löwchen"
+		],
+		"havanese": [
+			"Havanezer"
+		],
+		"pug": [
+			"Mopshond",
+			"Mops"
+		],
+		"chinese-crested": [
+			"Chinese naakthond",
+			"Chinese kuifhond"
+		],
+		"russian-toy": [
+			"Russische toy"
+		],
+		"prague-ratter": [
+			"Praagse rattler"
+		],
+		"bolonka": [
+			"Russische bolonka"
+		],
+		"greyhound": [
+			"Greyhound",
+			"Engelse windhond"
+		],
+		"irish-wolfhound": [
+			"Ierse wolfshond"
+		],
+		"deerhound": [
+			"Schotse deerhound",
+			"Deerhound"
+		],
+		"borzoi": [
+			"Barzoi",
+			"Russische windhond"
+		],
+		"italian-greyhound": [
+			"Italiaans windhondje"
+		],
+		"afghan-hound": [
+			"Afghaanse windhond"
+		],
+		"magyar-agar": [
+			"Hongaarse windhond",
+			"Magyar agár"
+		],
+		"galgo": [
+			"Spaanse windhond",
+			"Galgo"
+		],
+		"polish-greyhound": [
+			"Poolse windhond"
+		],
+		"kazakh-tazy": [
+			"Kazachse tazy"
+		],
+		"anatolian-shepherd": [
+			"Anatolische herdershond"
+		],
+		"american-bulldog": [
+			"Amerikaanse bulldog"
+		]
+	},
+	"countries": {
+		"Belgium": "België",
+		"Great Britain": "Groot-Brittannië",
+		"France": "Frankrijk",
+		"Hungary": "Hongarije",
+		"Spain": "Spanje",
+		"Portugal": "Portugal",
+		"Slovakia": "Slowakije",
+		"Germany": "Duitsland",
+		"Italy": "Italië",
+		"Netherlands": "Nederland",
+		"Poland": "Polen",
+		"Croatia": "Kroatië",
+		"Australia": "Australië",
+		"Russia": "Rusland",
+		"Czechoslovakia": "Tsjechoslowakije",
+		"United States": "Verenigde Staten",
+		"Switzerland": "Zwitserland",
+		"Romania": "Roemenië",
+		"England": "Engeland",
+		"Czechia": "Tsjechië",
+		"Austria": "Oostenrijk",
+		"North Macedonia": "Noord-Macedonië",
+		"Serbia": "Servië",
+		"Canada": "Canada",
+		"Brazil": "Brazilië",
+		"Tibet (China)": "Tibet (China)",
+		"Morocco": "Marokko",
+		"Japan": "Japan",
+		"Slovenia": "Slovenië",
+		"Argentina": "Argentinië",
+		"China": "China",
+		"Denmark": "Denemarken",
+		"Turkey": "Turkije",
+		"Uruguay": "Uruguay",
+		"Bosnia and Herzegovina": "Bosnië en Herzegovina",
+		"Sweden": "Zweden",
+		"Ireland": "Ierland",
+		"Central Africa": "Centraal-Afrika",
+		"Finland": "Finland",
+		"Mexico": "Mexico",
+		"Norway": "Noorwegen",
+		"Malta": "Malta",
+		"Israel": "Israël",
+		"Greenland": "Groenland",
+		"Iceland": "IJsland",
+		"Peru": "Peru",
+		"South Korea": "Zuid-Korea",
+		"Thailand": "Thailand",
+		"Taiwan": "Taiwan",
+		"Indonesia": "Indonesië",
+		"South Africa": "Zuid-Afrika",
+		"Greece": "Griekenland",
+		"Montenegro": "Montenegro",
+		"Estonia": "Estland",
+		"Colombia": "Colombia",
+		"Mediterranean": "Middellandse Zeegebied",
+		"Cuba": "Cuba",
+		"Madagascar": "Madagaskar",
+		"Afghanistan": "Afghanistan",
+		"Middle East": "Midden-Oosten",
+		"Mali": "Mali",
+		"Kazakhstan": "Kazachstan"
+	},
+	"notes": {
+		"groenendael": "De langharige zwarte Belgische herder: effen zwarte vacht met een grote kraag, staande oren en een fijn, elegant hoofd.",
+		"tervuren": "De langharige fauve Belgische herder: mahoniekleurige vacht met zwarte punten, zwart masker en een dikke kraag.",
+		"malinois": "De kortharige fauve Belgische herder: droog, vierkant en hoog op de benen, met een zwart masker en staande oren. Lichter gebouwd dan een Duitse herder, met een rechte rug.",
+		"laekenois": "De ruwharige Belgische herder: warrige, stugge fauve vacht en een bebaarde snuit op hetzelfde slanke lijf.",
+		"old-english-sheepdog": "Grote, ruige grijs-witte hond met haar over de ogen en een peervormig lijf, hoger bij de heupen dan bij de schoft.",
+		"cardigan-corgi": "Lange, lage corgi met een lange vossenstaart, grote afgeronde oren en vaak blue merle of gestroomd.",
+		"pembroke-corgi": "Kortbenige rood-witte herder met puntige staande oren en meestal zonder staart. De Cardigan heeft een lange staart.",
+		"beauceron": "Grote zwart met tan Franse herder met tankleurige ‘rode sokken’ en dubbele wolfsklauwen aan de achterbenen.",
+		"komondor": "Een enorme witte waakhond die van kop tot staart bedekt is met lange vervilte koorden, als een lopende mop.",
+		"kuvasz": "Grote, geheel witte Hongaarse waakhond met een golvende vacht en een wigvormig hoofd met donkere ogen.",
+		"puli": "Middelgrote Hongaarse herder met een koordvacht, meestal zwart. Veel kleiner dan de witte komondor.",
+		"pumi": "Hongaarse herder met een krullende vacht, een lang hoofd en staande oren met omgeklapte puntjes.",
+		"schipperke": "Kleine zwarte Belgische hond met een vossenkop, staande oren en een dikke kraag waardoor de voorkant groter lijkt dan de achterkant.",
+		"catalan-sheepdog": "Ruige middelgrote herder uit Catalonië met een fauve-grijze vacht in meerdere tinten en lang haar in het gezicht.",
+		"shetland-sheepdog": "Lijkt op een kleine langharige collie: lange dubbele vacht, manen, kantelende oren en een verfijnd wigvormig hoofd.",
+		"portuguese-sheepdog": "Ruige middelgrote herder met een bebaard apengezicht, fauve, grijs of zwart.",
+		"briard": "Grote Franse herder met een lange, licht golvende vacht, haar over de ogen en dubbele wolfsklauwen achter.",
+		"pyrenean-shepherd": "De kleinste Franse herder: slank en levendig, met een ruige vacht en een driehoekig gezicht (langharig of met glad gezicht).",
+		"slovak-cuvac": "Witte Slowaakse berghond, als een lichter gebouwde kuvasz met een dikke, golvende vacht.",
+		"rough-collie": "Grote collie met een lange, vloeiende vacht, volle manen en een lang, glad wigvormig hoofd (Lassie). Groter dan een sheltie.",
+		"german-shepherd": "Grote herder met staande oren en een aflopende rug, meestal zwart met tan met een zadel. Langer en dieper gebouwd dan een malinois.",
+		"bouvier-des-ardennes": "Ruwharige Belgische veedrijver, ruiger en kleiner dan de bouvier des Flandres, vaak zonder staart.",
+		"berger-picard": "Lange Franse herder met een ruwe fauve of gestroomde vacht, grote staande oren en een J-vormige staart.",
+		"bouvier-des-flandres": "Grote, blokvormige veedrijver met een ruwe vacht, een zware baard en snor en een geknipt ogend, blokkig hoofd.",
+		"bergamasco": "Grote Italiaanse herder waarvan de grijze vacht platte, vervilte matten (plakken) vormt in plaats van ronde koorden.",
+		"maremma": "Grote witte Italiaanse kuddebewaker met een ruwe vacht, een berenkop en manen rond de hals.",
+		"dutch-shepherd": "Gebouwd als een malinois maar altijd gestroomd (goud of zilver), korthaar, langhaar of ruwhaar.",
+		"mudi": "Hongaarse herder met een golvende vacht, een kort gezicht en staande oren, vaak merle, zwart of bruin.",
+		"polish-lowland-sheepdog": "Middelgrote, compacte ruige herder met haar over de ogen, een beetje als een kleine bearded collie.",
+		"tatra-shepherd": "Grote witte Poolse berghond met een dikke vacht, donkere ogen en manen.",
+		"bearded-collie": "Slanke, langgerekte ruige herder met een lange, op de rug gescheiden vacht, een baard en een opgewekt, alert gezicht.",
+		"croatian-sheepdog": "Middelgrote zwarte herder met een golvende tot krullende vacht op het lijf en kort haar in het gezicht.",
+		"australian-cattle-dog": "Gespierde, compacte herder met een gespikkelde blauwe of rode vacht, een masker over een of beide ogen en staande oren.",
+		"australian-kelpie": "Slanke, vosachtige Australische herder met staande oren en een korte vacht in zwart, rood of tan.",
+		"smooth-collie": "Dezelfde bouw en hetzelfde hoofd als de langharige collie, maar met een korte, dichte vacht.",
+		"border-collie": "Middelgrote, atletische herder, meestal zwart-wit, met een gebukte, starende blik en half opstaande oren.",
+		"saarloos-wolfdog": "Grote, slungelige, wolfachtige hond met lichtgele ogen en een wolfsgrijze of roodachtige vacht.",
+		"schapendoes": "Middelgrote Nederlandse herder met een lange, droge, ruige vacht en een lange, hoog gedragen bevederde staart.",
+		"majorca-shepherd": "Grote, slanke, geheel zwarte Spaanse herder met een lang hoofd en een korte of lange vacht.",
+		"south-russian-shepherd": "Enorme Russische waakhond onder een lange, witte, ruige vacht die de ogen bedekt.",
+		"czechoslovakian-wolfdog": "Wolf gekruist met Duitse herder: wolfsgrijs met een licht masker, amberkleurige ogen en korte staande oren.",
+		"australian-shepherd": "Middelgrote herder, vaak blue of red merle, met koperen en witte aftekeningen, een volle vacht en een korte of gecoupeerde staart.",
+		"white-swiss-shepherd": "Gebouwd als een Duitse herder maar zuiver wit, met een rechtere rug.",
+		"mioritic-shepherd": "Grote, ruige Roemeense waakhond, wit of lichtgrijs, als een reuzenbobtail zonder stompe staart.",
+		"carpathian-shepherd": "Grote, wolfskleurige Roemeense kuddebewaker met een dikke vacht en een lichter grijsfauve lijf.",
+		"stumpy-tail-cattle-dog": "Als een hoogbenigere Australian cattle dog met een natuurlijk stompe staart, gespikkeld blauw of rood.",
+		"lancashire-heeler": "Kleine, langgerekte zwart met tan veedrijver met staande oren, als een piepkleine Manchester terriër op corgipootjes.",
+		"bohemian-shepherd": "Middelgrote Tsjechische herder met een lange zwart met tan vacht, een kraag en kleine staande oren.",
+		"mini-american-shepherd": "Een kleinere Australian shepherd: dezelfde merlekleuren, koperen aftekeningen en stompe staart op ongeveer twee derde van de grootte.",
+		"austrian-pinscher": "Stevige middelgrote boerderijhond, geel of rood met witte aftekeningen, met een breed hoofd en rozenoren.",
+		"dobermann": "Glad, vierkant en gespierd, zwart (of bruin) met roestbruine aftekeningen boven de ogen, op de snuit en op de borst.",
+		"giant-schnauzer": "De grootste schnauzer: zwart of peper-en-zout, met baard en wenkbrauwen op een groot, krachtig lijf.",
+		"standard-schnauzer": "De oorspronkelijke, middelgrote schnauzer: draadharige vacht in peper-en-zout of zwart, borstelige wenkbrauwen en baard.",
+		"miniature-schnauzer": "Kleine schnauzer met baard, wenkbrauwen en een draadharige vacht, vaak peper-en-zout, zwart-zilver of wit.",
+		"german-pinscher": "Middelgrote, gladde zwart-rode of rode hond, als een kleine dobermann.",
+		"miniature-pinscher": "Piepkleine hond met een hoog stappende gang en een gladde rode of zwart met tan vacht. Geen kleine dobermann, al lijkt hij er wel op.",
+		"affenpinscher": "Piepkleine zwarte hond met een apengezicht: borstelige wenkbrauwen, een korte snuit en een ruwe vacht.",
+		"dutch-smoushond": "Kleine gele hond met een ruwe, warrige vacht, baard en snor, als een strokleurige terriër.",
+		"black-russian-terrier": "Enorme zwarte hond met een grove, golvende vacht en een baard, gebouwd als een reuzenschnauzer.",
+		"sharplaninac": "Grote kuddebewaker uit de Balkan met een dikke ijzergrijze vacht, donkerder op de rug.",
+		"bernese": "Grote, langharige driekleur: zwart met roodbruin en een witte bles en borst. De enige langharige Zwitserse sennenhond.",
+		"appenzeller": "Middelgrote Zwitserse driekleur met een korte vacht en een staart die strak over de rug gekruld is.",
+		"entlebucher": "De kleinste Zwitserse driekleur, kortharig en compact, vaak met een natuurlijk stompe staart.",
+		"newfoundland": "Enorme, zware waterhond, meestal zwart (ook bruin of zwart-wit), met een breed hoofd en een dikke, vettige vacht.",
+		"greater-swiss": "De grootste Zwitserse driekleur, kortharig: als een berner met een gladde vacht en meer spieren.",
+		"st-bernard": "Massieve rood-witte berghond met een groot hoofd en een donker masker, korthaar of langhaar.",
+		"spanish-mastiff": "Enorme Spaanse veebewaker met losse huid en een diepe keelhuid, meestal fauve, gestroomd of wolfsgrijs.",
+		"pyrenean-mastiff": "Reusachtige witte mastiff met grote, scherp afgetekende platen op het hoofd en een langere vacht dan de Spaanse mastiff.",
+		"rafeiro-alentejo": "Grote Portugese mastiff met een berenkop, meestal zwart, wolfsgrijs of fauve met wit.",
+		"dogue-de-bordeaux": "Massieve roodfauve mastiff met een enorm, gerimpeld hoofd, een korte snuit met onderbeet en geen zwart masker.",
+		"pyrenean-mountain-dog": "Enorme, majestueuze witte hond met een dikke vacht, vaak met dasgrijze of grijze vlekken op het hoofd, en dubbele wolfsklauwen achter.",
+		"boxer": "Vierkant en gespierd, fauve of gestroomd, met een zwart masker en een korte, opgewipte snuit met onderbeet.",
+		"leonberger": "Reusachtige goud- tot roodkleurige hond met leeuwachtige manen en een zwart masker.",
+		"rottweiler": "Krachtige zwarte hond met duidelijke roestbruine aftekeningen op wangen, snuit, borst en poten, en een breed hoofd.",
+		"bulldog": "Laag, breed en zwaar, met een ingedrukt gezicht, een groot gerimpeld hoofd, een onderbeet en rozenoren.",
+		"bullmastiff": "Krachtige fauve, rode of gestroomde waakhond met een zwart masker en een vierkant, gerimpeld hoofd. Korter op de benen en compacter dan de mastiff.",
+		"castro-laboreiro": "Slanke, wolfskleurige Portugese berghond, donker gestroomd met een donkerder masker.",
+		"estrela-mountain-dog": "Grote Portugese waakhond, fauve of wolfsgrijs met een donker masker, langharig of kortharig en met een haakvormige staart.",
+		"hovawart": "Langharige Duitse waakhond in zwart, zwart-goud of blond. Lijkt op een slankere golden retriever met een langer hoofd; zwart-goud is de klassieke kleur.",
+		"neapolitan-mastiff": "Enorme mastiff bedekt met losse plooien en rimpels, meestal grijs (blauw), zwart of mahonie.",
+		"fila-brasileiro": "Grote Braziliaanse mastiff met losse huid, keelhuid, hangende oren en een rug die bij de heupen hoger is dan bij de schoft.",
+		"landseer": "Reusachtige witte hond met zwarte platen, gebouwd als een newfoundlander maar hoger en lichter.",
+		"tibetan-mastiff": "Massieve hond met leeuwachtige manen, vaak zwart met tan, goud of rood, en een over de rug gekrulde staart.",
+		"great-dane": "Reusachtige, elegante hond met een lang, rechthoekig hoofd, in fauve, gestroomd, blauw, zwart, harlekijn of merle.",
+		"aidi": "Marokkaanse berghond met een dikke vacht, een borstelige staart en een berenkop, meestal wit of geelbruin.",
+		"ca-de-bou": "Middelgrote tot grote Spaanse molosser, fauve of gestroomd, met een breed hoofd, rozenoren en een zwart masker.",
+		"tosa": "Grote Japanse vechtmastiff, meestal roodfauve, met een breed hoofd en kleine hangoren.",
+		"mastiff": "Een van de zwaarste rassen: abrikoos, fauve of gestroomd, met zwart masker en zwarte oren en een breed, vierkant hoofd.",
+		"karst-shepherd": "Sloveense kuddebewaker met een dikke ijzergrijze vacht, donkerder op de rug, en een donker masker.",
+		"dogo-argentino": "Grote, geheel witte, gespierde jachthond met een korte vacht en een krachtig hoofd.",
+		"shar-pei": "Middelgrote hond vol diepe rimpels, met een ‘nijlpaard’snuit, piepkleine oren en een blauwzwarte tong.",
+		"broholmer": "Grote Deense mastiff, geel met zwart masker (of zwart), lichter gebouwd dan een Engelse mastiff.",
+		"caucasian-shepherd": "Enorme, zware waakhond met een dikke vacht als een beer, vaak grijs, fauve of rood met een donker masker.",
+		"kangal": "Grote Turkse waakhond met een korte, dichte lichtfauve vacht, zwart masker, zwarte oren en een gekrulde staart.",
+		"central-asian-shepherd": "Massieve kuddebewaker met een breed hoofd, vaak gecoupeerde oren en een korte of halflange vacht in veel kleuren.",
+		"saint-miguel-cattle-dog": "Gespierde veedrijver van de Azoren, bijna altijd gestroomd, met een breed hoofd en vaak gecoupeerde oren.",
+		"cane-corso": "Grote, atletische Italiaanse mastiff, zwart, grijs of fauve, met een breed hoofd en minder losse huid dan een napolitaan.",
+		"presa-canario": "Krachtige molosser van de Canarische Eilanden, fauve of gestroomd, met een zwart masker en een groot vierkant hoofd.",
+		"cimarron-uruguayo": "Gespierde Uruguayaanse hond, gestroomd of fauve met een zwart masker, korte vacht en een middelgroot mastiffhoofd.",
+		"bosnian-shepherd": "Grote berghond uit de Balkan met een lange, dikke vacht, overwegend wit met gekleurde platen, en een bevederde staart.",
+		"danish-swedish-farmdog": "Kleine, compacte witte hond met zwarte, tan of bruine platen, als een stevige Jack Russell.",
+		"bucovina-shepherd": "Enorme Roemeense waakhond, wit of licht met zwarte of grijze platen, met een dikke vacht.",
+		"transmontano-mastiff": "Grote Portugese veebewaker met een dikke vacht, vaak wolfskleurig of gevlekt, en een donker masker.",
+		"continental-bulldog": "Zwitserse bulldog, gefokt om beter te ademen: langere snuit en poten en minder rimpels dan de Engelse bulldog.",
+		"romanian-raven-shepherd": "Grote Roemeense kuddehond, zwart of zwart met tan, met een dikke vacht.",
+		"campeiro-bulldog": "Braziliaanse veebulldog met een groot hoofd, fauve of gestroomde vacht en een langere snuit dan de Engelse bulldog.",
+		"kerry-blue": "Middelgrote terriër met een zachte, golvende blauwgrijze vacht (zwart als pup) en een lange baard.",
+		"cairn-terrier": "Kleine, ruige Schotse terriër met een vossengezicht, kleine staande oren en een weerbestendige vacht in tarwe, rood, grijs of gestroomd (Toto).",
+		"airedale": "De grootste terriër: tan met een zwart zadel, een draadharige vacht, een lange baard en kleine knikoren.",
+		"australian-terrier": "Kleine, langgerekte terriër, blauw met tan of rood, met een zachte kuif en een kraag van langer haar in de nek.",
+		"bedlington": "Lijkt op een lammetje: peervormig hoofd zonder stop, zachte krullende vacht, een kuif en een gewelfde rug.",
+		"border-terrier": "Kleine, eenvoudige werkterriër met een otterachtig hoofd, een draadharige vacht (rood, grizzle met tan, blauw met tan) en kleine hangoren.",
+		"bull-terrier": "Gespierde terriër met een uniek eivormig hoofd, kleine driehoekige ogen en geen stop tussen voorhoofd en neus.",
+		"smooth-fox-terrier": "Overwegend witte, vierkante terriër met tan of zwarte platen, een vlakke schedel en gevouwen V-oren. Korte, gladde vacht.",
+		"english-toy-terrier": "Piepkleine, gladde zwart met tan terriër met kaarsvlamvormige staande oren: een dwerg-Manchester terriër.",
+		"wheaten-terrier": "Middelgrote Ierse terriër met een zachte, zijdeachtige, golvende vacht in de kleur van rijpend graan, die over de ogen valt.",
+		"lakeland-terrier": "Kleine, vierkante, draadharige terriër, vaak zwart met tan of rood, met een baard: als een kleine Welsh of Airedale.",
+		"manchester-terrier": "Gladde zwart met tan terriër met scherp afgetekende tan, een lang wigvormig hoofd en knoop- of staande oren.",
+		"norwich-terrier": "Een van de kleinste werkterriërs: draadharig, rood, tarwe, zwart met tan of grizzle, met staande oren.",
+		"scottish-terrier": "Kortbenige zwarte (of tarwe, gestroomde) terriër met een lang hoofd, grote baard, wenkbrauwen en staande oren.",
+		"sealyham": "Kortbenige, overwegend witte terriër met een lang hoofd, een zware baard en gevouwen oren.",
+		"skye-terrier": "Lange, lage terriër met een lange, steile vacht die tot op de grond en over het gezicht hangt, met bevederde oren.",
+		"staffordshire-bull-terrier": "Compacte, gespierde terriër met een breed hoofd, uitgesproken wangen en een korte vacht. Kleiner en kortbeniger dan de American Staffordshire.",
+		"welsh-terrier": "Vierkante zwart met tan draadhaarterriër met een baard, als een kleinere Airedale.",
+		"west-highland": "Kleine witte terriër met een rond, chrysantachtig hoofd, staande oren en een harde vacht.",
+		"yorkshire-terrier": "Piepkleine terriër met een lange, zijdeachtige staalblauwe en tan vacht, vaak in een kuifje opgebonden.",
+		"german-hunting-terrier": "Compacte zwart met tan werkterriër met een ruwe of gladde vacht en een krachtige kaak.",
+		"irish-terrier": "Hoogbenige, geheel rode draadhaarterriër met een baard en knikoren, langer van lijf dan de Airedale of de Welsh.",
+		"dandie-dinmont": "Lange, lage terriër met een groot rond hoofd onder een zijdeachtige kuif, grote ogen en een gebogen rug. Peper of mosterd.",
+		"wire-fox-terrier": "Overwegend witte, vierkante terriër met tan of zwarte platen en een dichte draadharige vacht met baard.",
+		"australian-silky": "Blauw met tan dwergterriër met een zijdeachtige, op de rug gescheiden vacht, maar korter dan die van de yorkie en niet tot op de grond.",
+		"cesky-terrier": "Lange, lage grijze terriër met een zachte, golvende vacht, wenkbrauwen en baard, getrimd als een schnauzer.",
+		"japanese-terrier": "Kleine, gladde, overwegend witte terriër met een zwart hoofd en zwarte of tan vlekken.",
+		"norfolk-terrier": "Als de Norwich maar met knikoren (hangoren): klein, draadharig, rood, tarwe, zwart met tan of grizzle.",
+		"american-staffordshire": "Gespierde, gedrongen terriër met een breed hoofd en krachtige kaken, groter en zwaarder dan de Staffordshire bull terriër.",
+		"glen-of-imaal": "Lange, lage Ierse terriër met gebogen voorbenen, een ruwe tarwe of blauw gestroomde vacht en rozen- of halfstaande oren.",
+		"parson-russell": "De hoogbenigere, vierkante versie van de Jack Russell: overwegend wit met tan of zwart, de benen zo lang als het lijf.",
+		"brazilian-terrier": "Kleine, gladde driekleurige terriër (wit met zwart en tan), lichter en hoogbeniger dan een Jack Russell.",
+		"jack-russell": "Kleine witte terriër met tan of zwart, langer dan hoog, met een gladde, gebroken of ruwe vacht.",
+		"miniature-bull-terrier": "Een kleine bull terriër: hetzelfde eivormige hoofd en dezelfde driehoekige ogen op een compact lijf.",
+		"valencian-terrier": "Kleine, gladde driekleurige rattenvanger uit Valencia met grote staande oren, als een lichte Jack Russell.",
+		"andalusian-terrier": "Kleine, gladde witte terriër met een driekleurig hoofd en grote staande oren, uit de sherrykelders van Jerez.",
+		"american-hairless-terrier": "Kleine hond in rat-terriërvorm, haarloos (de huid vaak gevlekt) of met een heel korte vacht.",
+		"biewer": "Een yorkie in wit, zwart en tan: piepklein, met een lange, zijdeachtige, gescheiden vacht.",
+		"rat-terrier": "Gladde, compacte gevlekte terriër (wit met zwart, tan of rood) met staande of kantelende oren.",
+		"teddy-roosevelt-terrier": "Kortbenige neef van de rat terriër: gladde gevlekte vacht, langer dan hoog.",
+		"toy-fox-terrier": "Piepkleine gladde terriër met een wit lijf en een zwart met tan of tan hoofd, met grote staande oren.",
+		"pit-bull": "Gespierde, atletische bull terriër met een breed hoofd en een korte vacht. Slanker en hoogbeniger dan de American bully.",
+		"american-bully": "Heel brede, zwaar bespierde bullhond met een groot, blokkig hoofd, lager en breder gebouwd dan de pitbull.",
+		"patterdale": "Compacte werkterriër uit de fells, meestal effen zwart of leverkleurig, met een gladde of gebroken vacht.",
+		"dachshund": "Heel lang lijf op heel korte poten, met lange hangoren; korthaar, langhaar of ruwhaar, in standaard- en dwergmaat.",
+		"swedish-vallhund": "Lage, stevige spits als een grijze corgi, met een wolfsgrijze vacht, een lichtere tuigachtige tekening en staande oren.",
+		"jamthund": "Grote Zweedse elandjachtspits, grijs met crèmekleurige ‘Zweedse aftekeningen’ op wangen, keel en poten. Groter dan de Noorse elandhond.",
+		"basenji": "Kleine, kortharige Afrikaanse jager met een gerimpeld voorhoofd, staande oren en een strak gekrulde staart. Hij jodelt in plaats van te blaffen.",
+		"karelian-bear-dog": "Middelgrote Finse spits, zwart met duidelijke witte aftekeningen op hoofd, borst en poten.",
+		"finnish-spitz": "Vosrode spits met een pluimige krulstaart en puntige staande oren; lijkt sprekend op een vos.",
+		"ibizan-hound": "Hoge, slanke, hertachtige hond met enorme staande oren, rood-wit, met een gladde of ruwe vacht.",
+		"portuguese-podengo": "Oorspronkelijke Portugese jager met driehoekige staande oren en een wigvormig hoofd, in drie maten en glad- of ruwharig.",
+		"keeshond": "Middelgrote wolfsgrijze spits met dikke manen en een donkere ‘bril’ rond de ogen.",
+		"pomeranian": "De allerkleinste spits: een pluizig bolletje vacht (vaak oranje) met een vossenkop, piepkleine oren en een staart over de rug.",
+		"german-spitz": "Groter dan de dwergkeeshond: een pluizige spits in wit, zwart of oranje met een kraag en een over de rug gekrulde staart.",
+		"swedish-lapphund": "Middelgrote spits uit Lapland, meestal effen zwart of bruin, met een dikke vacht en een krulstaart.",
+		"finnish-lapphund": "Middelgrote Laplandse herder met een heel dikke vacht en een zacht gezicht, vaak met een bril en tweekleurige aftekeningen.",
+		"volpino": "Kleine Italiaanse spits, meestal wit (of rood), met een spitse vossenkop en een volle vacht.",
+		"cirneco": "Kleine, slanke Siciliaanse jager, tan met grote staande oren. Een kleine versie van de faraohond.",
+		"chow-chow": "Stevige hond met leeuwachtige manen, een nors gezicht, kleine oren, een blauwzwarte tong en rechte achterbenen.",
+		"canadian-eskimo-dog": "Krachtige arctische sledehond met een dikke vacht in elke kleur, een wigvormig hoofd en een grote krulstaart.",
+		"samoyed": "Pluizige witte sledehond met de ‘samojedenglimlach’ (opgetrokken mondhoeken), donkere ogen en een krulstaart.",
+		"xoloitzcuintle": "Mexico’s naakthond: gladde donkere huid, grote vleermuisoren en hooguit een plukje haar; er is ook een behaarde variëteit. In drie maten.",
+		"norwegian-buhund": "Middelgrote Noorse boerderijspits, tarwe of zwart, met een strak gekrulde staart en staande oren.",
+		"norwegian-elkhound": "Vierkante grijze spits met een donkerder zadel, een zwarte snuit en een strak gekrulde staart.",
+		"alaskan-malamute": "Grote, zware sledehond met een pluimige, over de rug gedragen staart, bruine ogen en een kap of masker op het gezicht. Groter dan een husky.",
+		"pharaoh-hound": "Elegante tanrode hond met grote staande oren en amberkleurige ogen; hij ‘bloost’ (neus en oren worden roze).",
+		"akita": "Grote Japanse spits, meestal rood, sesam of wit met witte ‘urajiro’-aftekeningen, kleine ogen en een krulstaart. Lichter en vosachtiger dan de Amerikaanse akita.",
+		"shiba-inu": "Kleine, vosachtige Japanse spits, meestal rood met witte urajiro-aftekeningen, met een krulstaart.",
+		"hokkaido": "Middelgrote Japanse spits, stevig en met een dikke vacht, vaak rood, wit, zwart met tan of gestroomd, met kleine ogen.",
+		"japanese-spitz": "Kleine zuiverwitte spits met een spits gezicht, een dikke uitstaande vacht en een pluimstaart.",
+		"lundehund": "Kleine rood-witte spits met zes tenen aan elke voet en oren die hij kan dichtvouwen; gebouwd om kliffen te beklimmen op zoek naar papegaaiduikers.",
+		"black-norwegian-elkhound": "Een kleinere, geheel zwarte Noorse elandhond met een strak gekrulde staart.",
+		"siberian-husky": "Middelgrote sledehond, vaak met blauwe of twee verschillende ogen, met een gezichtsmasker en een borstelstaart. Lichter en kleiner dan een malamute.",
+		"canaan-dog": "Middelgrote oorspronkelijke hond uit het Midden-Oosten met een wigvormig hoofd, laag aangezette staande oren en een borstelstaart, vaak zandkleurig of wit.",
+		"greenland-dog": "Krachtige arctische sledehond met een dikke vacht in elke kleur en kleine driehoekige oren.",
+		"norrbottenspets": "Kleine Zweedse jachtspits, wit met gele of rode platen, met staande oren en een krulstaart.",
+		"lapponian-herder": "Finse rendierherder: een minder pluizige, hoogbenigere spits dan de Finse lappenhond, meestal zwart met tan.",
+		"icelandic-sheepdog": "Middelgrote Noordse spits met een dikke vacht, dubbele wolfsklauwen en een krulstaart, vaak tan of chocolade met wit.",
+		"eurasier": "Middelgrote Duitse spits uit chow-chow, wolfskeeshond en samojeed: fauve, wolfsgrijs of rood, met een rustig gezicht.",
+		"russo-european-laika": "Middelgrote Russische jachtspits, meestal zwart-wit, met staande oren en een krulstaart.",
+		"east-siberian-laika": "Grote Siberische jachtspits in veel kleuren, zwaarder gebot dan de West-Siberische laika.",
+		"west-siberian-laika": "Wolfachtige Siberische jachtspits, vaak wit of grijswit, met scherpe staande oren en een krulstaart.",
+		"peruvian-hairless": "Slanke, elegante naakthond met een plukje haar op het hoofd, soms met een donkere huid; in drie maten.",
+		"kai-ken": "Middelgrote Japanse spits, altijd gestroomd (zwart, rood of gewoon), met een krul- of sikkelstaart.",
+		"kishu": "Middelgrote Japanse spits, meestal wit, met kleine staande oren en een krulstaart.",
+		"shikoku": "Middelgrote Japanse spits, meestal sesam (rood met zwarte punten), met een wolfachtig gezicht.",
+		"podenco-canario": "Slanke tan-witte hond van de Canarische Eilanden met grote staande oren, qua maat tussen de Ibizaanse podenco en de faraohond in.",
+		"jindo": "Middelgrote Koreaanse spits, meestal wit of fauve, met een krul- of sikkelstaart en staande oren.",
+		"thai-ridgeback": "Middelgrote kortharige hond met een kam van tegen de vleug in groeiend haar langs de ruggengraat, vaak blauw, rood of zwart.",
+		"american-akita": "Zwaarder en met een berenkop, zwart masker toegestaan en elke kleur. Het akitaras in de zin van de AKC.",
+		"taiwan-dog": "Middelgrote, slanke, kortharige jager met staande oren en een sikkelstaart, vaak zwart, gestroomd of fauve.",
+		"thai-bangkaew": "Middelgrote Thaise spits, wit met platen, een dikke kraag en een pluimstaart.",
+		"kintamani": "Spitsachtige hond van Bali, meestal wit, met een dikke kraag en een krulstaart.",
+		"yakutian-laika": "Spitsachtige sledehond uit Jakoetië, meestal wit met zwarte of bruine platen, vaak met blauwe ogen.",
+		"american-eskimo": "Witte, pluizige spits met zwarte pigmentatie en een leeuwenkraag, in toy-, dwerg- en standaardmaat.",
+		"chinook": "Amerikaanse sledehond, geelbruin (honing- tot roodgoud) met een donkere snuit en donkere oorranden; zonder spitskrulstaart.",
+		"alaskan-klee-kai": "Lijkt op een kleine Siberische husky, met hetzelfde masker en vaak blauwe ogen, op een derde van de grootte.",
+		"carolina-dog": "Middelgrote, gemberkleurige, dingoachtige hond met grote staande oren en een vishaakstaart.",
+		"griffon-nivernais": "Lange, ruige Franse lopende hond met een ruwe, warrige wolfsgrijze of grijsfauve vacht en een lang hoofd.",
+		"briquet-griffon-vendeen": "Middelgrote ruige lopende hond uit de Vendée met een ruwe vacht en lange oren; qua maat tussen de grand griffon en de bassets.",
+		"ariegeois": "Elegante Franse lopende hond, wit met zwarte platen en tan aftekeningen, fijner en lichter dan de gascon saintongeois.",
+		"gascon-saintongeois": "Hoge Franse meutehond, wit met zwarte platen en zwarte spikkeling, tan op de wangen en boven de ogen.",
+		"grand-bleu-de-gascogne": "Grote, plechtige lopende hond met een blauw gemêleerde vacht (zwarte spikkels op wit), zwarte platen, tan wenkbrauwen en heel lange oren.",
+		"poitevin": "Hoge, slanke, snelle Franse lopende hond, driekleur met zwart zadel of oranje-wit, met een lang, smal hoofd.",
+		"billy": "Grote, lichte Franse lopende hond, wit of koffie verkeerd met oranje of citroenkleurige vlekken, heel atletisch.",
+		"artois-hound": "Stevige middelgrote driekleurige Franse lopende hond met een fauve ‘haaskleurig’ hoofd en een zwarte mantel.",
+		"porcelaine": "Glanzend witte Franse lopende hond als porselein, met ronde oranje vlekken, vooral op de oren.",
+		"petit-bleu-de-gascogne": "Een kleinere grand bleu: blauw gemêleerde vacht met zwarte platen, tan wenkbrauwen en lange gevouwen oren.",
+		"griffon-bleu-de-gascogne": "De ruwharige lopende hond uit Gascogne: blauw gemêleerd met zwarte platen, met een baard en borstelige wenkbrauwen.",
+		"gbgv": "Lange, lage, ruige lopende hond als een grotere, hoogbenigere PBGV, met een lange staart die als een sabel gedragen wordt.",
+		"basset-artesien-normand": "Lange, lage, gladharige Franse basset, driekleur of fauve-wit, lichter en minder gerimpeld dan de basset hound.",
+		"basset-bleu-de-gascogne": "Lange, lage lopende hond met de blauw gemêleerde vacht en tan wenkbrauwen van de honden uit Gascogne.",
+		"basset-fauve": "Kleine, ruwharige fauve of rode basset uit Bretagne, vlugger en lichter dan andere bassets.",
+		"finnish-hound": "Driekleurige Finse brak: zwart zadel, tan hoofd en poten, witte bles, borst en voeten.",
+		"polish-hound": "Zware zwart met tan Poolse brak met losse lippen, lange oren en een diepe borst.",
+		"swiss-hound": "Langkoppige Zwitserse lopende hond met heel lange gevouwen oren; driekleur, zwart met tan, blauw gespikkeld of wit-oranje, afhankelijk van het kanton.",
+		"small-swiss-hound": "De kortbenige Zwitserse lopende hond, met dezelfde lange oren en dezelfde vier kleurslagen.",
+		"styrian-hound": "Oostenrijkse bergbrak met een ruwe rode of fauve vacht en een borstelige baard.",
+		"brandlbracke": "Gladde zwarte Oostenrijkse brak met tan ‘vieroog’-vlekken boven de ogen en tan poten.",
+		"griffon-fauve": "Ruwharige fauve of rode Bretonse lopende hond: een hoogbenigere versie van de basset fauve.",
+		"pbgv": "Kleine, lange, lage, slordige lopende hond, wit met citroenkleurige, oranje of driekleurige aftekeningen, met een baard en lange wenkbrauwen.",
+		"tyrolean-hound": "Oostenrijkse brak, rood of zwart met tan, vaak met een witte halsband of bles, met een dichte vacht.",
+		"bloodhound": "Grote lopende hond met diepe rimpels, lange hangende oren, hangende lippen en ogen, zwart met tan, lever met tan of rood.",
+		"westphalian-dachsbracke": "Kortbenige Duitse brak, driekleur met witte bles, halsband en staartpunt; hoogbeniger dan een teckel.",
+		"smaland-hound": "Compacte zwart met tan Zweedse brak, soms met een stompe staart geboren.",
+		"drever": "Kortbenige Zweedse brak, elke kleur met wit op gezicht, hals, voeten en staartpunt.",
+		"schillerstovare": "Zweedse zwart met tan brak met een zwart zadel: lichter en eleganter dan de hamiltonstövare.",
+		"hamiltonstovare": "Zweedse driekleur: zwart zadel, diepbruin hoofd en poten, en witte bles, borst, voeten en staartpunt.",
+		"rhodesian-ridgeback": "Grote tarwekleurige hond met een kam van tegen de vleug in groeiend haar langs de ruggengraat.",
+		"serbian-hound": "Rode of fauve lopende hond uit de Balkan met een zwart zadel dat tot aan het hoofd reikt.",
+		"istrian-shorthaired": "Slanke, gladde witte brak met oranje vlekken, vaak op de oren, uit Istrië.",
+		"istrian-coarsehaired": "Ruwharige witte brak met oranje platen en een borstelig gezicht.",
+		"dalmatian": "Witte hond bezaaid met ronde zwarte (of leverkleurige) vlekken, glad en atletisch.",
+		"posavac": "Kroatische lopende hond, tarwerood met witte aftekeningen op hoofd en borst.",
+		"barak": "Ruwharige Bosnische lopende hond, tarwekleurig of roodachtig grijs met witte aftekeningen en een borstelig gezicht.",
+		"english-foxhound": "Stevige, zwaargebotte meutehond, meestal driekleur, met rechte benen en ronde voeten.",
+		"beagle": "Kleine, compacte lopende hond, driekleur of citroen-wit, met lange zachte oren en een witte staartpunt.",
+		"basset-hound": "Zware, lage, lange lopende hond met heel lange oren, hangende ogen en losse huid; zwaarder dan elke andere basset.",
+		"segugio-italiano": "Italiaanse lopende hond met een lang, smal hoofd, enorme platte oren en fauve of zwart met tan, ruw- of kortharig.",
+		"dunker": "Noorse lopende hond, zwart of blue merle met tan en witte aftekeningen; vaak met blauwe ogen.",
+		"sabueso-espanol": "Langgerekte Spaanse lopende hond met losse huid, heel lange oren, wit met oranje of zwarte platen.",
+		"hanover-hound": "Zware Duitse zweethond, rood gestroomd met een donker masker en een gerimpeld voorhoofd.",
+		"hellenic-hound": "Zwart met tan Griekse lopende hond met een korte vacht en een lang hoofd.",
+		"bavarian-mountain-hound": "Lichte, wendbare rode of fauve zweethond met een donker masker: een lichtere Hannoverse zweethond.",
+		"french-tricolour-hound": "Grote Franse meutehond, driekleur met zwart zadel en tan hoofd.",
+		"french-white-black-hound": "Grote Franse meutehond, wit met zwarte platen en blauwe spikkeling, met tan boven de ogen.",
+		"serbian-tricolour-hound": "Servische lopende hond, rood-tan met een zwart zadel en wit op gezicht, borst en voeten.",
+		"transylvanian-hound": "Hongaarse brak, zwart met tan aftekeningen en wat wit op de borst, op lange benen.",
+		"slovak-hound": "Zwart met tan Slowaakse brak met een korte, dichte vacht en tan wenkbrauwen.",
+		"alpine-dachsbracke": "Kortbenige Oostenrijkse brak, hertrood of zwart met tan, steviger dan een teckel.",
+		"hygen-hound": "Compacte Noorse lopende hond, roodbruin met zwart, vaak met witte aftekeningen.",
+		"halden-hound": "Noorse lopende hond, wit met zwarte platen en tan eromheen.",
+		"brazilian-tracker": "Braziliaanse speurhond van het coonhoundtype met een blauw gemêleerde of driekleurige vacht en lange oren.",
+		"montenegrin-hound": "Zwart met tan Montenegrijnse lopende hond met een dichte vacht.",
+		"grand-griffon-vendeen": "De grootste griffon uit de Vendée: hoog, ruig, wit met oranje, grijze of driekleurige aftekeningen.",
+		"beagle-harrier": "Middelgrote driekleurige Franse lopende hond, qua maat tussen een beagle en een harrier in.",
+		"otterhound": "Grote, ruige, ruwharige lopende hond met zwemvliezen en lange, zwaar behaarde oren.",
+		"harrier": "Een middelgrote Engelse foxhound: driekleur of citroen-wit, groter dan een beagle.",
+		"german-hound": "Driekleurige Duitse brak met witte bles, halsband, borst en poten.",
+		"black-and-tan-coonhound": "Grote zwarte lopende hond met diepe tan aftekeningen, heel lange oren en een lange snuit.",
+		"american-foxhound": "Hoger en lichter dan de Engelse foxhound, met langere benen en een licht gewelfde lendenpartij.",
+		"french-white-orange-hound": "Grote Franse meutehond, wit met oranje of citroenkleurige platen.",
+		"anglo-francais-tricolore": "Grote Franse meutehond met Engels bloed, driekleur met zwart zadel.",
+		"anglo-francais-blanc-noir": "Grote meutehond, wit met zwarte platen en tan aftekeningen.",
+		"anglo-francais-blanc-orange": "Grote meutehond, wit met oranje platen.",
+		"anglo-francais-petite-venerie": "Middelgrote Franse meutehond voor klein wild, driekleur of wit-oranje.",
+		"gonczy-polski": "Lichtere Poolse brak, zwart met tan, eleganter dan de ogar polski.",
+		"segugio-maremmano": "Kleinere Italiaanse lopende hond, fauve of zwart met tan, met een korte of ruwe vacht.",
+		"estonian-hound": "Beagleachtige Estse brak, driekleur, iets hoogbeniger dan een beagle.",
+		"segugio-appennino": "De kleinste Italiaanse lopende hond, fauve of zwart met tan, uit de Apennijnen.",
+		"sabueso-fino-colombiano": "Colombiaanse lopende hond, zwart met tan of rood, met lange oren en een slanke bouw.",
+		"american-english-coonhound": "Coonhound met een gespikkelde (‘ticked’) vacht, vaak redtick of bluetick met wit.",
+		"bluetick-coonhound": "Coonhound met een donkerblauwe, sterk gemêleerde vacht, tan aftekeningen en zwarte vlekken.",
+		"redbone-coonhound": "Effen diep rode coonhound met lange oren.",
+		"treeing-walker": "Driekleurige coonhound als een grote foxhound, wit met zwart en tan.",
+		"plott-hound": "Gespierde gestroomde lopende hond (vaak zwart gestroomd), gefokt voor beer en wild zwijn.",
+		"pointer": "Slanke, gladde staande hond met een holle neusrug, meestal wit met lever, zwarte, oranje of citroenkleurige platen.",
+		"english-setter": "Elegante setter met een witte vacht, gespikkeld (‘belton’) met blauw, oranje, citroen of lever, en lange bevedering.",
+		"gordon-setter": "De zwaarste setter: glanzend zwart met mahoniekleurige tan aftekeningen en lange bevedering.",
+		"vizsla": "Slanke, gladde goudroestkleurige Hongaarse staande hond met een bijpassende roodachtige neus en lichte ogen.",
+		"burgos-pointer": "Zware Spaanse staande hond, leverschimmel met leverkleurige platen, losse lippen en lange oren.",
+		"brittany": "Compacte, hoogbenige jachthond, oranje-wit of lever-wit, vaak geboren met een korte staart.",
+		"german-wirehaired-pointer": "Lever-witte of leverschimmel staande hond met een harde draadharige vacht, baard en wenkbrauwen.",
+		"weimaraner": "Gladde zilvergrijze staande hond met licht amberkleurige of blauwgrijze ogen en lange oren.",
+		"small-munsterlander": "Middelgrote Duitse staande hond met een lange, golvende bruin-witte of bruinschimmel vacht en bevederde oren.",
+		"blue-picardy-spaniel": "Franse spaniël van het settertype met een grijszwart gespikkelde (blauwschimmel) vacht en zwarte platen.",
+		"wirehaired-pointing-griffon": "Robuuste staande hond met een harde, slordige grijsbruine vacht, een baard en borstelige wenkbrauwen.",
+		"picardy-spaniel": "Franse staande spaniël, grijs gemêleerd met bruine platen en tan op hoofd en poten.",
+		"pont-audemer-spaniel": "Franse spaniël met een krullende bruine of bruinschimmel vacht, een kaal gezicht en een kuif van krullen.",
+		"braque-saint-germain": "Franse staande hond, wit met oranje platen en een roze neus.",
+		"german-longhaired-pointer": "Duitse staande hond met een lange, golvende lever- of leverschimmel vacht, als een grote setter.",
+		"large-munsterlander": "Langharige Duitse staande hond, zwart-wit of zwartschimmel, met een zwart hoofd.",
+		"german-shorthaired-pointer": "Atletische, kortharige staande hond, lever of lever-wit (vaak gespikkeld), met een gecoupeerde staart.",
+		"irish-setter": "Hoge, glanzend effen mahonierode setter met lange, zijdeachtige bevedering.",
+		"braque-francais": "Franse staande hond, wit met bruine (leverkleurige) platen en spikkeling, met lange oren en losse lippen.",
+		"spinone": "Grote, ruwharige Italiaanse staande hond, wit of oranje-/bruinschimmel, met een baard en een vriendelijk gezicht.",
+		"french-spaniel": "Grote Franse staande spaniël, wit met leverkleurige platen en bevederde oren en poten.",
+		"ariege-pointer": "Grote, zware Franse staande hond, wit met oranje of leverkleurige spikkels en platen.",
+		"braque-bourbonnais": "Franse staande hond bezaaid met fijne lever- of fauvekleurige spikkeling (perzikbloesemvacht), vaak zonder staart.",
+		"braque-auvergne": "Franse staande hond, wit met zware zwarte spikkeling en zwarte platen, met een zwart hoofd.",
+		"portuguese-pointer": "Vierkante Portugese staande hond, geel of bruin met wit, met een breed hoofd en driehoekige oren.",
+		"bracco-italiano": "Grote Italiaanse staande hond met losse huid, lange oren en een lang hoofd, wit met oranje of bruin.",
+		"pudelpointer": "Duitse poedel x pointer: draadharige lever- of bruine vacht met baard en wenkbrauwen.",
+		"stabyhoun": "Nederlandse staande hond, zwart, bruin of oranje met wit, met een lange gladde vacht en een licht golvende rug.",
+		"drentsche-patrijshond": "Nederlandse staande spaniël, wit met bruine of oranje platen en een bevederde staart.",
+		"german-roughhaired-pointer": "Duitse staande hond met een borstelige bruinschimmel vacht en een baard, minder draadharig dan de drahthaar.",
+		"wirehaired-vizsla": "Een vizsla in een draadharige goudroestkleurige vacht, met baard en wenkbrauwen.",
+		"cesky-fousek": "Tsjechische ruwharige staande hond, bruin of bruinschimmel, met een baard.",
+		"old-danish-pointer": "Zware Deense staande hond, wit met leverkleurige platen en spikkeling, met losse huid.",
+		"slovak-roughhaired-pointer": "Ruwharige staande hond, grijsschimmel met bruine platen, met een baard en amberkleurige ogen.",
+		"irish-red-white-setter": "Setter met een witte vacht en duidelijke rode platen, zwaarder dan de Ierse setter.",
+		"english-cocker": "Vrolijke spaniël met lange oren, een langere snuit en langere benen dan de Amerikaanse cocker, en minder vacht.",
+		"portuguese-water-dog": "Middelgrote waterhond met een krullende of golvende zwarte, bruine of witte vacht, vaak in leeuwenscheersel.",
+		"german-spaniel": "Duitse jachthond met een lange, golvende bruine of bruinschimmel vacht en bevederde oren.",
+		"barbet": "Franse waterhond onder een dikke, wollige, krullende vacht, met een baard (barbe) en lange oren.",
+		"clumber-spaniel": "De zwaarste spaniël: lang, laag en wit met citroenkleurige of oranje aftekeningen op het hoofd.",
+		"curly-coated-retriever": "Hoge retriever bedekt met strakke, kroezige krullen (zwart of lever), met een glad gezicht.",
+		"golden-retriever": "Goud- tot crèmekleurige retriever met een dichte, golvende vacht, bevedering en een vriendelijk gezicht.",
+		"flat-coated-retriever": "Zwarte of leverkleurige retriever met een lange, vlakke, glanzende vacht, een lang hoofd en een lichtere bouw dan een golden.",
+		"labrador": "Effen zwarte, gele of chocoladebruine retriever met een korte dichte vacht, een breed hoofd en een otterstaart.",
+		"field-spaniel": "Lange, lage spaniël, meestal effen zwart of lever, langer van lijf dan een cocker.",
+		"irish-water-spaniel": "Hoge leverkleurige spaniël met strakke krullen, een gekrulde kuif en een gladde, rattenachtige staart.",
+		"english-springer": "Middelgrote spaniël, lever-wit of zwart-wit (vaak gespikkeld), hoger dan een cocker.",
+		"welsh-springer": "Als een rood-witte springer, met kleinere oren en een iets kleinere bouw.",
+		"sussex-spaniel": "Lage, zware spaniël in een diepe goudleverkleur, met een fronsende blik.",
+		"american-cocker": "Kleine spaniël met een gewelfd hoofd, een korte snuit en een zware vacht die de benen omhult.",
+		"wetterhoun": "Stevige Friese waterhond, zwart of lever, met een krullende vacht en een krulstaart.",
+		"chesapeake": "Krachtige retriever met een golvende, vettige vacht in bruin, zeggekleur of doodgraskleur en gele ogen.",
+		"lagotto": "Italiaanse truffelzoekende waterhond met een dichte krullende vacht, gebroken wit, bruin of oranje, met een rond hoofd.",
+		"american-water-spaniel": "Middelgrote bruine spaniël met een krullende of golvende vacht, kleiner dan de Ierse waterspaniël en met een bevederde staart.",
+		"toller": "De kleinste retriever: rood of oranje met wit op gezicht, borst, voeten en staartpunt.",
+		"kooikerhondje": "Kleine Nederlandse spaniël, oranjerood en wit, met zwarte oorpunten (‘oorbellen’).",
+		"spanish-water-dog": "Middelgrote waterhond met een wollige vacht die bij het groeien koorden vormt, zwart, bruin, wit of beige.",
+		"boykin": "Middelgrote effen leverbruine spaniël met een golvende vacht, uit South Carolina.",
+		"maltese": "Dwerghond met een lange, steile, zijdeachtige witte vacht tot op de grond en donkere ogen.",
+		"papillon": "Dwergspaniël met grote gefranjerde oren als vlindervleugels (de variant met hangoren is de phalène).",
+		"brussels-griffon": "Piepkleine rode, ruwharige hond met een kort, menselijk ogend gezicht en een bebaarde snuit.",
+		"griffon-belge": "De zwarte of zwart met tan versie van de Brusselse griffon, ruwharig en bebaard.",
+		"petit-brabancon": "De gladharige versie van de Belgische griffons, met hetzelfde platte gezicht en de grote ogen.",
+		"french-bulldog": "Kleine, compacte bulldog met grote vleermuisoren, een plat gezicht en een korte vacht.",
+		"king-charles-spaniel": "Dwergspaniël met een gewelfd hoofd en een plat, opgewipt gezicht; de cavalier heeft een langere snuit en een vlakke schedel.",
+		"cavalier": "Kleine spaniël met lange bevederde oren en grote ogen, in blenheim, driekleur, ruby of zwart met tan.",
+		"boston-terrier": "Kleine, compacte zwart-witte hond met een ‘smoking’-tekening, een kort gezicht en staande oren.",
+		"poodle": "Strakke krullende vacht in effen kleuren, vaak geknipt; in toy-, dwerg-, middenslag- en grote maat.",
+		"kromfohrlander": "Kleine Duitse gezelschapshond, wit met tan platen op het hoofd, glad- of ruwharig.",
+		"bolognese": "Kleine witte bichon met een pluizige vacht in vlokken, ongeknipt en open, anders dan die van de bichon frisé.",
+		"japanese-chin": "Kleine, aristocratische hond met een plat gezicht, wijd uiteenstaande ogen en bevederde oren, meestal zwart-wit.",
+		"pekingese": "Kleine, lage, leeuwachtige hond met zware manen, een plat gezicht en korte gebogen poten.",
+		"shih-tzu": "Kleine hond met een lange, vloeiende vacht, een kort vierkant gezicht en haar op de neus dat omhoog groeit.",
+		"tibetan-terrier": "Middelgrote ruige hond met lange vacht over de ogen en grote platte sneeuwschoenvoeten; geen echte terriër.",
+		"bichon-frise": "Kleine witte hond met een pluizige, poederdonsachtige krullende vacht, rond getrimd, en donkere ogen.",
+		"chihuahua": "Het kleinste ras: appelvormig gewelfd hoofd, enorme staande oren en grote ogen, korthaar of langhaar.",
+		"lhasa-apso": "Kleine, stevige Tibetaanse hond met een zware, lange, steile vacht en een langere snuit dan de shih tzu.",
+		"tibetan-spaniel": "Kleine hond met een licht gewelfd hoofd, een korte snuit, manen in de nek en een pluimstaart.",
+		"lowchen": "Kleine hond die traditioneel als een leeuw wordt geknipt: lange manen voor, kortgeschoren achter.",
+		"havanese": "Kleine, stevige bichon met een lange, zijdeachtige, golvende vacht in veel kleuren.",
+		"pug": "Kleine vierkante hond met een gerimpeld, plat zwart gezicht, een krulstaart en een fauve of zwarte vacht.",
+		"coton-de-tulear": "Witte, katoenachtige lange vacht op een klein, stevig lijf, met een vrolijk gezicht.",
+		"chinese-crested": "Haarloos met zijdeachtig haar op hoofd, voeten en staart (of geheel behaard als powderpuff).",
+		"russian-toy": "Piepkleine, hoogbenige hond met grote oren (gefranjerd bij de langharige variant), fijner dan een chihuahua.",
+		"prague-ratter": "Piepkleine Tsjechische rattenvanger, meestal zwart met tan, als een mini-dwergpinscher met een ronder hoofd.",
+		"bolonka": "Kleine Russische schoothond met een zachte, golvende vacht in elke kleur behalve wit.",
+		"greyhound": "Hoge, slanke renwindhond met een diepe borst, een opgetrokken buik en een korte vacht in veel kleuren.",
+		"irish-wolfhound": "Het hoogste ras: een reusachtige, ruwharige windhond, meestal grijs.",
+		"whippet": "Een middelgrote greyhound: dezelfde slanke vorm met diepe borst op ongeveer de helft van de grootte.",
+		"deerhound": "Heel hoge, ruwharige, blauwgrijze windhond; slanker en greyhoundachtiger dan de Ierse wolfshond.",
+		"sloughi": "Gladharige Noord-Afrikaanse windhond, zandkleurig tot rood met een donker masker; geen bevedering aan oren of staart.",
+		"borzoi": "Hoge, zijdeharige Russische windhond met een lange, smalle ramsneus en een gebogen rug.",
+		"italian-greyhound": "De kleinste windhond: een greyhound in dwergformaat met een fijne, tere bouw.",
+		"afghan-hound": "Hoge windhond met een lange, zijdeachtige vacht, een kuif, een kortharig gezicht en een ringstaart.",
+		"magyar-agar": "Hongaarse windhond, steviger en zwaarder gebot dan de Engelse greyhound.",
+		"saluki": "Sierlijke windhond uit het Midden-Oosten met lange bevedering aan oren en staart (of gladharig).",
+		"galgo": "Spaanse windhond met een langer, fijner hoofd en plattere spieren dan de greyhound.",
+		"azawakh": "Heel hoge, heel slanke West-Afrikaanse windhond met lange benen, een korte vacht en witte sokken.",
+		"polish-greyhound": "Grote, krachtige Poolse windhond met een sterke snuit en een korte vacht.",
+		"kazakh-tazy": "Centraal-Aziatische windhond met bevederde oren en staart, qua uiterlijk tussen een saluki en een barzoi in.",
+		"anatolian-shepherd": "Grote Turkse kuddebewaker in veel kleuren, vaak fauve met een zwart masker. De kangal van de FCI is er een type van.",
+		"boerboel": "Grote Zuid-Afrikaanse mastiff, fauve, rood of gestroomd met een zwart masker, vierkant hoofd en korte vacht.",
+		"american-bulldog": "Grote atletische bulldog, overwegend wit met platen, hoogbeniger en met een langere snuit dan de Engelse bulldog.",
+		"catahoula": "Grote werkhond met een opvallende merle ‘luipaard’vacht en vaak glasblauwe of twee verschillende ogen."
+	},
+	"tells": {
+		"alaskan-malamute,siberian-husky,alaskan-klee-kai": "De malamute is de grote: zwaarder, met bruine ogen en een pluimige staart over de rug. De husky is middelgroot en lichter, vaak met blauwe ogen en een borstelstaart. De klee kai is een kleine husky.",
+		"golden-retriever,labrador,flat-coated-retriever,toller": "Eerst de vacht: die van de labrador is kort en dicht met een otterstaart; die van de golden lang, golvend en goud; die van de flat lang, vlak en zwart of lever. De toller is veel kleiner, rood, met wit op gezicht, borst en voeten.",
+		"labrador,chesapeake,curly-coated-retriever": "De vacht van de labrador is kort en glad; die van de chesapeake golvend en vettig, met gele ogen; de curly is behalve op het gezicht bedekt met strakke krullen.",
+		"german-shepherd,malinois,dutch-shepherd,tervuren": "De Duitse herder is langer en dieper, met een aflopende rug en een zadel. De malinois is lichter en vierkant, fauve met een zwart masker. De Hollandse herder is gebouwd als de malinois maar altijd gestroomd. De tervuren is een langharige fauve Belg.",
+		"groenendael,tervuren,malinois,laekenois": "De vier Belgische herders delen één lijf: lang en zwart is de groenendael, lang en fauve de tervuren, kort en fauve de malinois, ruw en fauve de laekenois.",
+		"german-shepherd,white-swiss-shepherd,czechoslovakian-wolfdog,saarloos-wolfdog": "Een witte hond in de vorm van een Duitse herder is de witte Zwitserse herder. De wolfhonden zijn slanker en wolfsgrijs met lichte ogen: de Tsjechoslowaakse heeft een licht masker en korte oren, de saarloos is hoger en slungeliger.",
+		"rough-collie,shetland-sheepdog,smooth-collie": "De sheltie lijkt op een kleine langharige collie: zo’n 35 cm schofthoogte tegen 60 bij de collie. De kortharige collie is een langharige collie met een korte vacht.",
+		"border-collie,australian-shepherd,mini-american-shepherd,australian-kelpie": "De border collie heeft een lange staart en is meestal zwart-wit. De aussie is vaak merle met koperen aftekeningen en een stompe staart. De miniature American shepherd is een kleinere aussie. De kelpie is slank met een vossenkop en een korte vacht.",
+		"pembroke-corgi,cardigan-corgi,swedish-vallhund,lancashire-heeler": "De pembroke heeft geen staart en puntige oren; de cardigan heeft een lange vossenstaart en rondere oren. De vallhund is wolfsgrijs. De lancashire heeler is zwart met tan.",
+		"australian-cattle-dog,stumpy-tail-cattle-dog": "Beide zijn gespikkeld blauw of rood. De stumpy tail is hoogbeniger en wordt met een stompe staart geboren; de cattle dog heeft een volle staart.",
+		"bulldog,french-bulldog,boston-terrier,continental-bulldog": "De Engelse bulldog is groot, laag en breed met rozenoren. De Franse is klein met vleermuisoren. De boston is slanker, zwart-wit in een smokingpatroon. De continental bulldog heeft een langere snuit en langere poten.",
+		"american-bulldog,dogo-argentino,boxer": "De dogo is zuiver wit en glad. De Amerikaanse bulldog is overwegend wit met platen en heeft een breder hoofd. De boxer is fauve of gestroomd met een zwart masker en een onderbeet.",
+		"staffordshire-bull-terrier,american-staffordshire,pit-bull,american-bully": "Maat en vorm: de staffy is de kleinste en compactste; de amstaff groter en zwaarder; de pitbull slanker en hoogbeniger; de American bully de breedste en laagste, met een enorm hoofd.",
+		"bull-terrier,miniature-bull-terrier": "Hetzelfde eivormige hoofd: alleen de maat verschilt.",
+		"dobermann,german-pinscher,miniature-pinscher,manchester-terrier,english-toy-terrier,prague-ratter": "Allemaal glad en zwart met tan. De dobermann is groot; de Duitse pinscher middelgroot; de dwergpinscher piepklein en hoog stappend. De manchester heeft een langer wigvormig hoofd; de English toy terriër is een dwerg-manchester; de Praagse rattler is piepklein met een rond hoofd.",
+		"miniature-schnauzer,standard-schnauzer,giant-schnauzer": "De drie schnauzers verschillen in maat: klein, middel en groot.",
+		"akita,american-akita,shiba-inu": "De Japanse akita is vosachtig, in rood, sesam of wit, zonder zwart masker. De Amerikaanse akita is zwaarder met een berenkop en vaak een zwart masker. De shiba is klein.",
+		"shiba-inu,jindo,finnish-spitz,kishu,shikoku,kai-ken,hokkaido": "De Finse spits is overal vosrood met een lange pluimstaart. De shiba is klein met witte urajiro. De jindo en de kishu zijn groter, vaak wit. De shikoku is sesam; de kai altijd gestroomd; de hokkaido de stevigste.",
+		"samoyed,american-eskimo,japanese-spitz,german-spitz,volpino,kishu": "Witte spitsen: de samojeed is met zijn glimlach de grootste. De American eskimo heeft zwarte lippen en neus en een leeuwenkraag. De Japanse spits is klein en spits. De volpino is Italiaans en nog kleiner. De Duitse spits is pluizig en rond.",
+		"pomeranian,german-spitz,keeshond,volpino": "De dwergkeeshond is de piepkleine. De Duitse spits is groter, in wit, zwart of oranje. De keeshond is grijs met een donkere bril. De volpino is klein en meestal wit.",
+		"keeshond,norwegian-elkhound,eurasier,swedish-vallhund": "De keeshond heeft een bril en zware manen. De elandhond is grijs met een zwarte snuit en een strakke krulstaart. De eurasier heeft een rustiger gezicht en komt in veel kleuren. De vallhund is laag als een corgi.",
+		"jamthund,norwegian-elkhound,black-norwegian-elkhound,karelian-bear-dog": "De jämthund is hoger, met crèmekleurige wangen en keel. De grijze Noorse elandhond heeft een donkerder zadel; de zwarte is geheel zwart. De Karelische berenhond is zwart met witte aftekeningen.",
+		"east-siberian-laika,west-siberian-laika,russo-european-laika,yakutian-laika": "De West-Siberische lijkt op een wolf, vaak wit of grijs. De Oost-Siberische is groter en zwaarder. De Russisch-Europese is zwart-wit. De Jakoetische is een witte sledehond met platen, vaak met blauwe ogen.",
+		"maltese,bichon-frise,bolognese,coton-de-tulear,havanese": "De kleine witte hondjes verschillen in vacht: maltezer steil en zijdeachtig tot op de grond; bichon krullend en rond getrimd; bolognezer pluizig en open; coton zacht als katoen. De havanezer is zijdeachtig en golvend en komt in veel kleuren.",
+		"shih-tzu,lhasa-apso,tibetan-terrier,pekingese": "De shih tzu heeft een kort, vierkant gezicht; de lhasa een langere snuit en een hardere vacht. De Tibetaanse terriër is groter en ruiger. De pekinees is laag, met een plat gezicht en manen.",
+		"yorkshire-terrier,australian-silky,biewer,australian-terrier": "De vacht van de yorkie is lang, zijdeachtig en staalblauw met tan; die van de silky korter en niet tot op de grond; de biewer heeft er wit bij. De Australische terriër is steviger, met een kraag en een harde vacht.",
+		"cavalier,king-charles-spaniel,papillon,japanese-chin": "De cavalier heeft een vlakke schedel en een korte snuit; de king charles een gewelfd hoofd en een plat, opgewipt gezicht. De papillon heeft grote vlinderoren. De chin is platgezicht met wijd uiteenstaande ogen.",
+		"english-cocker,american-cocker,english-springer,welsh-springer,field-spaniel,sussex-spaniel": "De Amerikaanse cocker is de kleinste, met een gewelfd hoofd en een zware vacht. De Engelse cocker heeft een langere snuit. De Engelse springer is hoger, lever of zwart met wit; de Welsh springer rood-wit. De field is lang en laag; de sussex laag, zwaar en goudlever.",
+		"greyhound,whippet,italian-greyhound,galgo,magyar-agar": "Eerst de maat: greyhound groot, whippet middel, Italiaans windhondje dwerg. De galgo heeft een langer, fijner hoofd; de magyar agár is steviger.",
+		"irish-wolfhound,deerhound": "Beide zijn hoog en ruwharig. De wolfshond is zwaarder en krachtiger; de deerhound slanker en greyhoundachtiger, meestal blauwgrijs.",
+		"saluki,afghan-hound,borzoi,sloughi,azawakh,kazakh-tazy": "De Afghaan is bedekt met lange zijde en heeft een kuif. De barzoi heeft een lange ramsneus en een zijdeachtige vacht. De saluki is glad met bevederde oren en staart; de sloughi en de azawakh hebben geen bevedering, en de azawakh is heel hoog en dun. De tazy heeft bevederde oren en een ringstaart.",
+		"pharaoh-hound,ibizan-hound,cirneco,podenco-canario": "Grote staande oren bij alle vier. De Ibizaanse is de hoogste en rood-wit; de faraohond is effen tanrood met amberkleurige ogen; de cirneco is een kleine faraohond; de canario zit qua maat ertussenin.",
+		"beagle,harrier,english-foxhound,american-foxhound,estonian-hound,beagle-harrier": "Zelfde tekening, andere maat: de beagle is klein, de harrier middelgroot, de foxhounds groot (de Amerikaanse hoger en lichter dan de Engelse).",
+		"basset-hound,basset-artesien-normand,basset-bleu-de-gascogne,drever,westphalian-dachsbracke": "De basset hound is de zwaarste, met losse huid en hangende ogen. De artésien normand is lichter en driekleur of fauve. De basset bleu is blauw gemêleerd. De drever en de Westfaalse dasbrak zijn hoogbeniger, met een witte bles.",
+		"pbgv,gbgv,basset-fauve,griffon-fauve,briquet-griffon-vendeen,grand-griffon-vendeen": "De griffons uit de Vendée groeien met de naam: petit basset de kleinste, grand basset hoogbeniger, briquet middelgroot, grand griffon hoog. De Bretonse zijn fauve: basset fauve laag, griffon fauve hoogbenig.",
+		"bloodhound,black-and-tan-coonhound,hanover-hound": "De bloedhond heeft diepe rimpels en hangende ogen. De black and tan coonhound is gladder, met lange oren. De Hannoverse zweethond is rood gestroomd met een masker.",
+		"bluetick-coonhound,american-english-coonhound,treeing-walker,redbone-coonhound,plott-hound": "De bluetick is donkerblauw gemêleerd. De American English is gespikkeld met wit. De treeing walker is wit met zwart en tan. De redbone is effen rood; de plott gestroomd.",
+		"vizsla,wirehaired-vizsla,rhodesian-ridgeback,redbone-coonhound": "De vizsla is slank en goudroest met een rode neus. De draadharige vizsla heeft een baard. De ridgeback is groter, tarwekleurig, met de kam. De redbone heeft lange lopende-hondenoren.",
+		"weimaraner,german-shorthaired-pointer,pointer,braque-francais": "De weimaraner is helemaal zilvergrijs. De Duitse kortharige staande hond is lever of lever gespikkeld. De pointer heeft een holle neusrug en platen op wit. De braque français heeft leverkleurige spikkeling en langere oren.",
+		"irish-setter,irish-red-white-setter,english-setter,gordon-setter": "De kleur onderscheidt de setters: effen rood de Ierse, rood-wit de Ierse rood-witte, gespikkeld de Engelse, zwart met tan de Gordon.",
+		"german-wirehaired-pointer,wirehaired-pointing-griffon,spinone,cesky-fousek,slovak-roughhaired-pointer,german-roughhaired-pointer": "Ruwharige staande honden: de drahthaar is leverschimmel met een baard; de Korthals griffon ruiger en grijsbruin; de spinone groot met een vriendelijk gezicht, wit of schimmel; de fousek een Tsjechische bruinschimmel; de Slowaakse grijsschimmel met amberkleurige ogen.",
+		"large-munsterlander,small-munsterlander,german-longhaired-pointer": "De grote münsterländer is zwart-wit; de kleine bruin-wit en kleiner; de Duitse langharige staande hond lever.",
+		"smooth-fox-terrier,wire-fox-terrier,jack-russell,parson-russell,rat-terrier,toy-fox-terrier": "De foxterriërs zijn vierkant en hoger; glad- of draadharig. De Jack Russell is langer dan hoog; de parson is de hoogbenige russell. De rat terriër heeft grote oren en een gevlekte vacht; de toy fox terriër is piepklein.",
+		"rat-terrier,teddy-roosevelt-terrier,american-hairless-terrier": "De teddy roosevelt is een kortbenige rat terriër; de American hairless heeft geen vacht.",
+		"airedale,welsh-terrier,lakeland-terrier,irish-terrier": "De airedale is de grote; de welsh een kleinere airedale; de lakeland nog kleiner en in meer kleuren. De Ierse is helemaal rood.",
+		"norwich-terrier,norfolk-terrier,cairn-terrier,border-terrier": "De norwich heeft staande oren en de norfolk knikoren. De cairn is ruiger, met een vossenkop. De border heeft een otterkop.",
+		"west-highland,cairn-terrier,scottish-terrier,sealyham": "De westie is wit met een rond hoofd. Een witte cairn heeft een vosachtiger gezicht. De scottie heeft een lang hoofd en is meestal zwart. De sealyham is wit met knikoren en een lange baard.",
+		"bernese,greater-swiss,entlebucher,appenzeller": "De berner is de langharige. De grote Zwitserse is groot en kortharig; de appenzeller middelgroot met een krulstaart; de entlebucher de kleinste, vaak met een stompe staart.",
+		"mastiff,bullmastiff,dogue-de-bordeaux,cane-corso,neapolitan-mastiff,boerboel": "De mastiff is enorm, met een zwart masker. De bullmastiff is kleiner en compact. De bordeauxdog is rood met een enorm hoofd en geen zwart masker. De cane corso is atletisch, vaak zwart of grijs. De napolitaan is in plooien gehuld. De boerboel is vierkant en gespierd.",
+		"pyrenean-mountain-dog,maremma,kuvasz,slovak-cuvac,tatra-shepherd": "Witte berghonden: de Pyreneese berghond heeft dubbele wolfsklauwen en vaak grijze vlekken op het hoofd. De maremmano is ruwharig met een berenkop. De kuvasz is golvend. De cuvac en de tatra zijn lichter gebouwd, de tatra met dikke manen.",
+		"pyrenean-mastiff,spanish-mastiff": "De Pyrenese mastiff is wit met scherpe platen en een langere vacht; de Spaanse mastiff is meestal fauve of gestroomd, met zwaardere losse huid.",
+		"newfoundland,landseer": "De newfoundlander is meestal zwart; de landseer is wit met zwarte platen en hoger.",
+		"kangal,anatolian-shepherd,central-asian-shepherd,caucasian-shepherd": "De kangal is lichtfauve met een zwart masker. De Anatolische herder komt in meer kleuren. De Centraal-Aziatische is massief en kortharig; de Kaukasische heeft een dikke berenvacht.",
+		"mioritic-shepherd,carpathian-shepherd,bucovina-shepherd,romanian-raven-shepherd": "De mioritic is ruig wit of lichtgrijs; de Karpatische wolfskleurig; de Boekovina wit met platen; de corb zwart.",
+		"komondor,puli,bergamasco,spanish-water-dog": "Koordvachten: de komondor is enorm en wit; de puli middelgroot en meestal zwart; de bergamasco grijs met platte matten; de Spaanse waterhond wollig en kleiner.",
+		"poodle,portuguese-water-dog,lagotto,barbet,spanish-water-dog": "Krullende waterhonden: de poedel is geknipt en elegant; de Portugese steviger, vaak in leeuwenscheersel; de lagotto heeft een rond hoofd en dichte krullen; de barbet een lange baard en een wollige vacht.",
+		"old-english-sheepdog,bearded-collie,polish-lowland-sheepdog,briard,tibetan-terrier": "Ruige honden: de bobtail is fors en grijs-wit, zonder staart. De beardie is slank met een gescheiden vacht. De PON is compact en kleiner. De briard is groot met dubbele wolfsklauwen. De Tibetaanse terriër heeft sneeuwschoenvoeten.",
+		"chihuahua,russian-toy,prague-ratter,miniature-pinscher": "De chihuahua heeft een appelvormig gewelfd hoofd. De Russische toy is hoogbeniger, met grote (vaak gefranjerde) oren. De Praagse rattler is een piepkleine zwart met tan met een ronder hoofd. De dwergpinscher is hoog stappend en glad.",
+		"brussels-griffon,griffon-belge,petit-brabancon,affenpinscher": "De Belgische griffons delen een gezicht: rood en ruw is de Brusselse, zwart en ruw de Belgische, glad de petit brabançon. De affenpinscher is zwart, ruiger, met een apengezicht.",
+		"grand-bleu-de-gascogne,petit-bleu-de-gascogne,griffon-bleu-de-gascogne,basset-bleu-de-gascogne": "De blauwe honden uit Gascogne verschillen in maat en vacht: grand groot, petit kleiner, griffon ruwharig, basset laag.",
+		"anglo-francais-tricolore,anglo-francais-blanc-noir,anglo-francais-blanc-orange,french-tricolour-hound,french-white-black-hound,french-white-orange-hound": "De grote Franse meutehonden herken je aan de kleur: driekleur, wit-zwart of wit-oranje. De anglo-français zijn steviger, met Engels bloed.",
+		"swiss-hound,small-swiss-hound": "Dezelfde vier kleuren: de kleine Zwitserse lopende hond is de kortbenige.",
+		"hanover-hound,bavarian-mountain-hound": "Beide rood met een donker masker. De Hannoverse is zwaarder en gerimpeld; de Beierse lichter en wendbaarder.",
+		"istrian-shorthaired,istrian-coarsehaired": "Beide wit met oranje: gladde of ruwe vacht.",
+		"hamiltonstovare,finnish-hound,schillerstovare,smaland-hound": "De hamiltonstövare en de Finse brak zijn driekleur met een zwart zadel en een witte bles. De schillerstövare is zwart met tan zonder wit. De smålandsstövare is zwart met tan en compact.",
+		"czechoslovakian-wolfdog,saarloos-wolfdog,siberian-husky": "De wolfhonden zijn hoger en slanker dan een husky, met amberkleurige ogen; de husky heeft een masker en vaak blauwe ogen.",
+		"pointer,dalmatian": "Een gevlekte witte hond met een korte vacht: de dalmatiër is bezaaid met kleine ronde vlekken; de pointer heeft grotere platen en een holle neusrug."
+	}
+}

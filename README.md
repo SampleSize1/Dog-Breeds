@@ -16,6 +16,7 @@ Learn to recognise every dog breed from real photos.
 - **Designer crosses** (27) as their own set: the question is the two parent breeds ("What two breeds make a Cavapoo?")
 - Typed names are lenient where they should be: other names count (Alsatian, Westie, Frenchie...), accents and case don't matter, and a small slip in a long name still counts
 - About 1,800 photos, each checked by eye and credited to its photographer
+- In English, German, Spanish, French, Italian, Dutch, Portuguese, Polish, Russian, Ukrainian, Japanese, Korean, Chinese (simplified and traditional), Turkish, Vietnamese, Indonesian, Swedish, Greek, Hungarian, Hindi, Bengali, Arabic, Persian, Hebrew and Urdu (the last four right to left): the page, the breeds' names (the English names still count when typed), what to look for and how to tell look-alikes apart
 - Progress and best scores stay in your browser: no account, nothing is sent anywhere
 
 ## Run it yourself
@@ -32,12 +33,14 @@ Then open http://localhost:8000. The photos load from Wikimedia Commons and Flic
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The page: markup and styles |
+| `index.html` | The page's markup |
+| `style.css` | Its look (after `../shell/shell.css`, the look every tool on samplesize1.com shares) |
 | `js/app.js` | The page's behaviour: what is on screen, the buttons, the scores |
 | `js/core/quiz.js` | The questions: which breeds, the wrong choices, the order of practice, misses coming back |
 | `js/core/answers.js` | Checking a typed name: other names, spelling slips, family words such as "corgi" |
 | `js/core/photos.js` | Which photos a breed shows, and their credits |
 | `js/text.js` | Every word the page shows, in English |
+| `lang/<code>.json` | The other languages: the page's words, the breeds' and countries' names, the notes and the look-alike tells |
 | `data/breeds.js` | The breeds, groups, look-alikes and crosses: names, notes, facts, and each breed's checked photos with their credits |
 | `language.js` | Languages: picks one (a `?lang=` link, the one picked before, the browser's), the menu, and the text in it |
 | `progress.js` | Saves progress in the browser (localStorage) |

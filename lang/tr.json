@@ -1,0 +1,1324 @@
+{
+	"ui": {
+		"home_aria": "SampleSize_1 ana sayfası",
+		"sub": "Her ırkı tanımayı öğrenin",
+		"groups_aria": "Gruplar",
+		"groups_title": "Gruplar",
+		"tool_name": "Dog Breeds",
+		"settings": "Ayarlar",
+		"how": "Nasıl çalışır",
+		"clean_exit": "Sade görünümden çık",
+		"stat_acc": "İsabet",
+		"stat_streak": "Seri",
+		"stat_time": "Süre",
+		"done": "Bitti",
+		"mode": "Mod",
+		"set": "Irklar",
+		"answer": "Yanıt biçimi",
+		"answer_choose": "Seçerek",
+		"answer_type": "Yazarak",
+		"restart": "Yeniden başla",
+		"clean_view": "Sade görünüm",
+		"credit": "Fotoğraflar: Wikimedia Commons ve Flickr; her biri gözle kontrol edildi ve fotoğrafçısının adı fotoğrafın üzerinde yazılı (yalnızca özgür lisanslar), durdukları yerden doğrudan gösteriliyor; Flickr fotoğrafları Openverse ile bulundu. Irklar: FCI ırk listesi, AKC ırk listesi ve 2025 sıralaması, UKC. Adlar, gruplar ve notlar bu araç için yazıldı. Yapan: @samplesize_1.",
+		"intro_title": "Tüm köpek ırklarını öğrenin",
+		"intro_1": "<b>387 ırk</b>: FCI’nin tanıdığı her ırk, her AKC ırkı ve yalnızca United Kennel Club’ın listelediği birkaç yaygın ırk. <b>Popüler</b> (60) ile başlayın, sonra <b>AKC</b>’nin 206 ırkı, sonra <b>Tüm ırklar</b>.",
+		"intro_2": "Seçmek yazmaktan kolaydır: hazır olduğunuzda Ayarlar’da <b>Yanıt biçimi</b>ni değiştirin. <b>Melezler</b> (Labradoodle, Cavapoo…) ırk değildir: orada iki ebeveyni bilirsiniz.",
+		"intro_3": "Fotoğraflar Wikimedia Commons ve Flickr’dan gelir, her biri gözle kontrol edildi ve siz oynarken yüklenir. İlerlemeniz bu tarayıcıda kalır. Irk adları Türkçe; notlar İngilizce.",
+		"start": "Başla",
+		"key_space": "Boşluk",
+		"set.popular": "Popüler",
+		"set.akc": "AKC",
+		"set.every": "Tüm ırklar",
+		"set.crosses": "Melezler",
+		"set_hint.popular": "Karşılaşmanız en olası {n} ırk: AKC’nin 2025 ilk 50’si ve dünyada yaygın on ırk daha.",
+		"set_hint.akc": "American Kennel Club’ın tanıdığı {n} ırkın tümü (Collie’si iki tüy tipiyle, iki ırk olarak öğretilir).",
+		"set_hint.every": "Tümü ({n}): her FCI ırkı, her AKC ırkı ve Pit Bull gibi yaygın yedi UKC ırkı.",
+		"set_hint.crosses": "{n} tasarım melezi. Bunlar ırk değildir ve fotoğraftan adlandırılamayacak kadar farklı görünürler, bu yüzden iki ebeveyn ırkını bilirsiniz.",
+		"set_title.popular": "{n} popüler ırk",
+		"set_title.akc": "{n} AKC ırkı",
+		"set_title.every": "Tüm ırklar: {n}",
+		"group_title": "{group}: {n}",
+		"crosses_title": "{n} tasarım melezi",
+		"group.herding": "Çoban ve sığır köpekleri",
+		"group.pinscher": "Pinscher ve schnauzer’lar",
+		"group.mastiff": "Mastifler ve dağ köpekleri",
+		"group.terrier": "Terrier’ler",
+		"group.spitz": "Spitz ve ilkel tipler",
+		"group.scent": "Koku av köpekleri",
+		"group.pointer": "Pointer ve setter’lar",
+		"group.retriever": "Retriever ve spaniel’ler",
+		"group.companion": "Arkadaş ve süs köpekleri",
+		"group.sighthound": "Tazılar",
+		"kind.herding": "çoban köpeği",
+		"kind.pinscher": "pinscher ya da schnauzer",
+		"kind.mastiff": "mastif ya da dağ köpeği",
+		"kind.terrier": "terrier",
+		"kind.spitz": "spitz ya da ilkel tip köpek",
+		"kind.scent": "koku av köpeği",
+		"kind.pointer": "pointer ya da setter",
+		"kind.retriever": "retriever, spaniel ya da su köpeği",
+		"kind.companion": "arkadaş köpeği",
+		"kind.sighthound": "tazı",
+		"size.T": "Minik",
+		"size.S": "Küçük",
+		"size.M": "Orta",
+		"size.L": "Büyük",
+		"size.G": "Dev",
+		"all_groups": "Tüm gruplar",
+		"all_crosses": "Tüm melezler",
+		"rail_path": "Gruplar FCI’ninkileri izler: aynı iş için yetiştirilen köpekler birbirine benzer.",
+		"rail_crosses": "İki ırkın ilk kuşak melezleri, ebeveynlerine göre adlandırılır.",
+		"mode_hint.study": "Irklara göz atın. Fotoğrafları, nelere bakılacağı ve benzerleri için birine dokunun.",
+		"mode_hint.practice": "Her fotoğraftaki ırkı bilin. Henüz öğrenmediğiniz ırklar daha sık çıkar, bilemedikleriniz geri gelir.",
+		"mode_hint.test": "{n} ırkın her biri bir kez, süreli, yardımsız. En iyi skorunuz saklanır.",
+		"mode_hint_crosses.study": "Melezlere göz atın. İki ebeveyn ırkını görmek için birine dokunun.",
+		"mode_hint_crosses.practice": "Her melezin iki ebeveyn ırkını bilin. Bilemedikleriniz geri gelir.",
+		"mode_hint_crosses.test": "{n} melezin her biri bir kez, süreli. En iyi skorunuz saklanır.",
+		"answer_hint.choose": "Dört seçenekten birini seçin. Benzeri olan ırklarda yanlış seçenekler onun benzerleridir.",
+		"answer_hint.type": "Adı yazın. Diğer adlar da (İngilizceler de) sayılır, uzun bir addaki küçük bir hata da.",
+		"answer_hint_crosses": "Melezler her zaman seçilerek yanıtlanır: dört ebeveyn çifti.",
+		"keys_study": "<kbd>←</kbd> <kbd>→</kbd> önceki ve sonraki ırk · <kbd>Boşluk</kbd> sonraki fotoğraf · <kbd>B</kbd> hepsine dön · <kbd>P</kbd> alıştırma",
+		"keys_choose": "<kbd>1</kbd>–<kbd>4</kbd> seç · <kbd>Boşluk</kbd> sonraki",
+		"keys_type": "<kbd>Enter</kbd> kontrol et · <kbd>Boşluk</kbd> sonraki",
+		"best_test": "Buradaki en iyi test: <b>{score}/{total}</b>, {time}",
+		"no_test": "Burada henüz test yapılmadı.",
+		"which_breed": "Bu hangi ırk?",
+		"pick_meta": "Adını seçin",
+		"type_meta": "Adını yazın",
+		"type_ph": "Irk adı",
+		"type_aria": "Irkın adı",
+		"check": "Kontrol et",
+		"hint": "İpucu",
+		"hint_1": "{country} kökenli, {size} boy {kind}",
+		"show_answer": "Yanıtı göster",
+		"skip": "Atla",
+		"which_one": "Hangi {word}?",
+		"be_specific": "Bu adı birden çok ırk taşıyor: hangisi olduğunu söyleyin",
+		"could_be": "Şunlardan biri olabilir: {names}.",
+		"cross_ask": "{name} hangi iki ırktan olur?",
+		"cross_meta": "Ebeveynlerini seçin",
+		"cross_short": "Tasarım melezi",
+		"cross_note": "{name}, kendisi bir ırk değil, iki ırkın ilk kuşak melezidir: yavrular aynı batında bile farklı olur.",
+		"again": "tekrar",
+		"n_of": "{i} / {n}",
+		"correct": "Doğru",
+		"correct_spelled": "Doğru: yazılışı {name}",
+		"correct_hinted": "Doğru, ipucuyla",
+		"not_quite": "Tam değil",
+		"the_answer": "Yanıt",
+		"you_said": "Yanıtınız: {name}",
+		"you_said_short": "yanıtınız: {name}",
+		"not_a_breed": "“{text}” bildiğimiz bir ırk değil",
+		"that_was": "{name}: {note}",
+		"to_come_back": {
+			"one": "Geri gelecek: {n}",
+			"other": "Geri gelecek: {n}"
+		},
+		"also_called": "Diğer adları: {names}",
+		"next": "Sonraki",
+		"test_was": "Buydu",
+		"result": "sonuç",
+		"perfect": "Kusursuz!",
+		"score_line": "{total} sorudan {score} doğru",
+		"in_time": "{time} içinde",
+		"new_best": "yeni rekor",
+		"skipped_n": {
+			"one": "{n} fotoğraf yüklenmedi",
+			"other": "{n} fotoğraf yüklenmedi"
+		},
+		"missed_below": "Bilemedikleriniz aşağıda. Çalışmak için birine dokunun.",
+		"nothing_missed": "Hiç kaçırmadınız.",
+		"score": "Skor",
+		"time": "Süre",
+		"skipped": "atlandı",
+		"study_it": "Bu ırkı çalış",
+		"try_again": "Yeniden dene",
+		"study_tip": "Yakından görmek için bir ırka dokunun. İşaretli olanlar öğrenildi: alıştırmada art arda iki doğru ya da testte bir doğru.",
+		"crosses_tip": "Ebeveynlerini görmek için bir meleze dokunun.",
+		"learned_n": "{total} ırktan {n} tanesi öğrenildi",
+		"look_for": "Nelere bakmalı",
+		"mixed_up_with": "Kolayca karıştırılır",
+		"wikipedia": "Vikipedi’de daha fazlası (İngilizce)",
+		"all_breeds": "Tüm ırklar",
+		"prev_breed": "Önceki",
+		"next_breed": "Sonraki",
+		"practise_these": "Bunlarla alıştırma yap",
+		"fci_no": "FCI {n}",
+		"akc_rank": "AKC 2025’te {n}.",
+		"akc_new": "AKC, 2026’da yeni",
+		"ukc": "UKC",
+		"nothing_here": "Burada ırk yok",
+		"nothing_here_meta": "Bu takımda bu gruptan ırk yok. Başka bir grup ya da takım seçin.",
+		"photo_loading": "Fotoğraf yükleniyor",
+		"photo_alt": "{name}",
+		"photo_alt_quiz": "Adı bilinecek bir köpek",
+		"photo_prev": "Önceki fotoğraf",
+		"photo_next": "Sonraki fotoğraf",
+		"photo_credit": "Fotoğraf: {who}{licence} · {src}",
+		"photo_credit_src": "Fotoğraf{licence} · {src}",
+		"commons": "Wikimedia Commons",
+		"flickr": "Flickr",
+		"no_photo": "Hiçbir fotoğraf yüklenemedi",
+		"no_photo_title": "Fotoğraf yok"
+	},
+	"breeds": {
+		"groenendael": [
+			"Groenendael",
+			"Belçika Çoban Köpeği Groenendael"
+		],
+		"tervuren": [
+			"Tervuren",
+			"Belçika Çoban Köpeği Tervuren"
+		],
+		"malinois": [
+			"Belçika Malinois",
+			"Belçika Çoban Köpeği Malinois"
+		],
+		"laekenois": [
+			"Laekenois",
+			"Belçika Çoban Köpeği Laekenois"
+		],
+		"old-english-sheepdog": [
+			"Eski İngiliz Çoban Köpeği",
+			"Bobtail"
+		],
+		"catalan-sheepdog": [
+			"Katalan Çoban Köpeği"
+		],
+		"shetland-sheepdog": [
+			"Shetland Çoban Köpeği",
+			"Sheltie"
+		],
+		"portuguese-sheepdog": [
+			"Portekiz Çoban Köpeği"
+		],
+		"pyrenean-shepherd": [
+			"Pirene Çoban Köpeği"
+		],
+		"slovak-cuvac": [
+			"Slovak Çuvaç"
+		],
+		"rough-collie": [
+			"Uzun Tüylü Collie"
+		],
+		"german-shepherd": [
+			"Alman Çoban Köpeği",
+			"Alman Kurdu"
+		],
+		"dutch-shepherd": [
+			"Hollanda Çoban Köpeği"
+		],
+		"polish-lowland-sheepdog": [
+			"Polonya Ova Çoban Köpeği"
+		],
+		"tatra-shepherd": [
+			"Polonya Tatra Çoban Köpeği"
+		],
+		"croatian-sheepdog": [
+			"Hırvat Çoban Köpeği"
+		],
+		"australian-cattle-dog": [
+			"Avustralya Sığır Köpeği"
+		],
+		"smooth-collie": [
+			"Kısa Tüylü Collie"
+		],
+		"majorca-shepherd": [
+			"Mayorka Çoban Köpeği"
+		],
+		"south-russian-shepherd": [
+			"Güney Rus Çoban Köpeği"
+		],
+		"czechoslovakian-wolfdog": [
+			"Çekoslovak Kurt Köpeği"
+		],
+		"australian-shepherd": [
+			"Avustralya Çoban Köpeği",
+			"Aussie"
+		],
+		"white-swiss-shepherd": [
+			"Beyaz İsviçre Çoban Köpeği"
+		],
+		"mioritic-shepherd": [
+			"Romanya Mioritik Çoban Köpeği"
+		],
+		"carpathian-shepherd": [
+			"Romanya Karpat Çoban Köpeği"
+		],
+		"bohemian-shepherd": [
+			"Bohem Çoban Köpeği"
+		],
+		"mini-american-shepherd": [
+			"Minyatür Amerikan Çoban Köpeği"
+		],
+		"austrian-pinscher": [
+			"Avusturya Pinscher’ı"
+		],
+		"dobermann": [
+			"Doberman"
+		],
+		"giant-schnauzer": [
+			"Dev Schnauzer"
+		],
+		"standard-schnauzer": [
+			"Standart Schnauzer"
+		],
+		"miniature-schnauzer": [
+			"Minyatür Schnauzer"
+		],
+		"german-pinscher": [
+			"Alman Pinscher’ı"
+		],
+		"miniature-pinscher": [
+			"Minyatür Pinscher",
+			"Mini Pinscher"
+		],
+		"black-russian-terrier": [
+			"Siyah Rus Terrier’i"
+		],
+		"bernese": [
+			"Bern Dağ Köpeği",
+			"Berner"
+		],
+		"appenzeller": [
+			"Appenzell Dağ Köpeği"
+		],
+		"entlebucher": [
+			"Entlebuch Dağ Köpeği"
+		],
+		"greater-swiss": [
+			"Büyük İsviçre Dağ Köpeği"
+		],
+		"st-bernard": [
+			"Saint Bernard",
+			"Sen Bernar"
+		],
+		"spanish-mastiff": [
+			"İspanyol Mastifi"
+		],
+		"pyrenean-mastiff": [
+			"Pirene Mastifi"
+		],
+		"dogue-de-bordeaux": [
+			"Bordo Mastifi",
+			"Dogue de Bordeaux"
+		],
+		"pyrenean-mountain-dog": [
+			"Pirene Dağ Köpeği",
+			"Great Pyrenees"
+		],
+		"bulldog": [
+			"İngiliz Bulldog",
+			"Bulldog"
+		],
+		"estrela-mountain-dog": [
+			"Estrela Dağ Köpeği"
+		],
+		"neapolitan-mastiff": [
+			"Napoliten Mastifi"
+		],
+		"fila-brasileiro": [
+			"Brezilya Mastifi",
+			"Fila Brasileiro"
+		],
+		"tibetan-mastiff": [
+			"Tibet Mastifi"
+		],
+		"great-dane": [
+			"Danua",
+			"Great Dane"
+		],
+		"mastiff": [
+			"İngiliz Mastifi",
+			"Mastiff"
+		],
+		"karst-shepherd": [
+			"Karst Çoban Köpeği"
+		],
+		"dogo-argentino": [
+			"Arjantin Dogosu",
+			"Dogo Argentino"
+		],
+		"caucasian-shepherd": [
+			"Kafkas Çoban Köpeği"
+		],
+		"kangal": [
+			"Kangal Çoban Köpeği",
+			"Kangal"
+		],
+		"central-asian-shepherd": [
+			"Orta Asya Çoban Köpeği"
+		],
+		"danish-swedish-farmdog": [
+			"Danimarka-İsveç Çiftlik Köpeği"
+		],
+		"bucovina-shepherd": [
+			"Romanya Bukovina Çoban Köpeği"
+		],
+		"romanian-raven-shepherd": [
+			"Romanya Kuzgun Çoban Köpeği"
+		],
+		"australian-terrier": [
+			"Avustralya Terrier’i"
+		],
+		"english-toy-terrier": [
+			"İngiliz Toy Terrier’i"
+		],
+		"scottish-terrier": [
+			"İskoç Terrier’i"
+		],
+		"welsh-terrier": [
+			"Galler Terrier’i"
+		],
+		"german-hunting-terrier": [
+			"Alman Av Terrier’i"
+		],
+		"irish-terrier": [
+			"İrlanda Terrier’i"
+		],
+		"japanese-terrier": [
+			"Japon Terrier’i"
+		],
+		"american-staffordshire": [
+			"Amerikan Staffordshire Terrier’i"
+		],
+		"brazilian-terrier": [
+			"Brezilya Terrier’i"
+		],
+		"miniature-bull-terrier": [
+			"Minyatür Bull Terrier"
+		],
+		"valencian-terrier": [
+			"Valensiya Terrier’i"
+		],
+		"andalusian-terrier": [
+			"Endülüs Terrier’i"
+		],
+		"american-hairless-terrier": [
+			"Amerikan Tüysüz Terrier’i"
+		],
+		"pit-bull": [
+			"Amerikan Pit Bull Terrier",
+			"Pitbull"
+		],
+		"american-bully": [
+			"Amerikan Bully"
+		],
+		"dachshund": [
+			"Dachshund",
+			"Sosis köpek",
+			"Daksund"
+		],
+		"swedish-vallhund": [
+			"İsveç Vallhund’u"
+		],
+		"karelian-bear-dog": [
+			"Karelya Ayı Köpeği"
+		],
+		"finnish-spitz": [
+			"Fin Spitz’i"
+		],
+		"ibizan-hound": [
+			"İbiza Tazısı"
+		],
+		"portuguese-podengo": [
+			"Portekiz Podengo’su"
+		],
+		"german-spitz": [
+			"Alman Spitz’i"
+		],
+		"swedish-lapphund": [
+			"İsveç Lapphund’u"
+		],
+		"finnish-lapphund": [
+			"Fin Lapphund’u"
+		],
+		"volpino": [
+			"İtalyan Volpino’su"
+		],
+		"canadian-eskimo-dog": [
+			"Kanada Eskimo Köpeği"
+		],
+		"xoloitzcuintle": [
+			"Meksika Tüysüz Köpeği",
+			"Xoloitzcuintle"
+		],
+		"norwegian-buhund": [
+			"Norveç Buhund’u"
+		],
+		"norwegian-elkhound": [
+			"Norveç Geyik Köpeği"
+		],
+		"alaskan-malamute": [
+			"Alaska Malamutu"
+		],
+		"pharaoh-hound": [
+			"Firavun Tazısı"
+		],
+		"akita": [
+			"Akita",
+			"Akita İnu"
+		],
+		"japanese-spitz": [
+			"Japon Spitz’i"
+		],
+		"lundehund": [
+			"Norveç Lundehund’u"
+		],
+		"black-norwegian-elkhound": [
+			"Siyah Norveç Geyik Köpeği"
+		],
+		"siberian-husky": [
+			"Sibirya Kurdu",
+			"Sibirya Husky’si",
+			"Husky"
+		],
+		"canaan-dog": [
+			"Kenan Köpeği"
+		],
+		"greenland-dog": [
+			"Grönland Köpeği"
+		],
+		"icelandic-sheepdog": [
+			"İzlanda Çoban Köpeği"
+		],
+		"russo-european-laika": [
+			"Rus-Avrupa Laikası"
+		],
+		"east-siberian-laika": [
+			"Doğu Sibirya Laikası"
+		],
+		"west-siberian-laika": [
+			"Batı Sibirya Laikası"
+		],
+		"peruvian-hairless": [
+			"Peru Tüysüz Köpeği"
+		],
+		"jindo": [
+			"Kore Jindo’su"
+		],
+		"thai-ridgeback": [
+			"Tay Ridgeback’i"
+		],
+		"american-akita": [
+			"Amerikan Akitası"
+		],
+		"taiwan-dog": [
+			"Tayvan Köpeği"
+		],
+		"thai-bangkaew": [
+			"Tay Bangkaew Köpeği"
+		],
+		"yakutian-laika": [
+			"Yakut Laikası"
+		],
+		"american-eskimo": [
+			"Amerikan Eskimo Köpeği"
+		],
+		"carolina-dog": [
+			"Karolina Köpeği"
+		],
+		"finnish-hound": [
+			"Fin Av Köpeği"
+		],
+		"polish-hound": [
+			"Polonya Av Köpeği"
+		],
+		"swiss-hound": [
+			"İsviçre Av Köpeği"
+		],
+		"small-swiss-hound": [
+			"Küçük İsviçre Av Köpeği"
+		],
+		"styrian-hound": [
+			"Styria Sert Tüylü Av Köpeği"
+		],
+		"brandlbracke": [
+			"Avusturya Siyah-Kahve Av Köpeği"
+		],
+		"tyrolean-hound": [
+			"Tirol Av Köpeği"
+		],
+		"bloodhound": [
+			"Bloodhound",
+			"Kan Tazısı"
+		],
+		"rhodesian-ridgeback": [
+			"Rodezya Ridgeback’i"
+		],
+		"serbian-hound": [
+			"Sırp Av Köpeği"
+		],
+		"istrian-shorthaired": [
+			"İstria Kısa Tüylü Av Köpeği"
+		],
+		"istrian-coarsehaired": [
+			"İstria Sert Tüylü Av Köpeği"
+		],
+		"dalmatian": [
+			"Dalmaçyalı",
+			"Dalmaçya Köpeği"
+		],
+		"barak": [
+			"Bosna Sert Tüylü Av Köpeği"
+		],
+		"english-foxhound": [
+			"İngiliz Tilki Tazısı"
+		],
+		"segugio-italiano": [
+			"İtalyan Segugio’su"
+		],
+		"dunker": [
+			"Norveç Av Köpeği",
+			"Dunker"
+		],
+		"sabueso-espanol": [
+			"İspanyol Av Köpeği"
+		],
+		"hanover-hound": [
+			"Hannover Av Köpeği"
+		],
+		"hellenic-hound": [
+			"Yunan Av Köpeği"
+		],
+		"bavarian-mountain-hound": [
+			"Bavyera Dağ Av Köpeği"
+		],
+		"french-tricolour-hound": [
+			"Fransız Üç Renkli Av Köpeği"
+		],
+		"french-white-black-hound": [
+			"Fransız Beyaz-Siyah Av Köpeği"
+		],
+		"serbian-tricolour-hound": [
+			"Sırp Üç Renkli Av Köpeği"
+		],
+		"transylvanian-hound": [
+			"Transilvanya Av Köpeği"
+		],
+		"slovak-hound": [
+			"Slovak Av Köpeği"
+		],
+		"brazilian-tracker": [
+			"Brezilya İz Köpeği"
+		],
+		"montenegrin-hound": [
+			"Karadağ Dağ Av Köpeği"
+		],
+		"german-hound": [
+			"Alman Av Köpeği"
+		],
+		"american-foxhound": [
+			"Amerikan Tilki Tazısı"
+		],
+		"french-white-orange-hound": [
+			"Fransız Beyaz-Turuncu Av Köpeği"
+		],
+		"gonczy-polski": [
+			"Polonya Avcı Köpeği"
+		],
+		"estonian-hound": [
+			"Estonya Av Köpeği"
+		],
+		"sabueso-fino-colombiano": [
+			"Kolombiya Fino Av Köpeği"
+		],
+		"pointer": [
+			"İngiliz Pointer’ı",
+			"Pointer"
+		],
+		"english-setter": [
+			"İngiliz Setter’ı"
+		],
+		"vizsla": [
+			"Macar Vizsla’sı",
+			"Vizsla"
+		],
+		"german-wirehaired-pointer": [
+			"Alman Sert Tüylü Pointer’ı"
+		],
+		"german-longhaired-pointer": [
+			"Alman Uzun Tüylü Pointer’ı"
+		],
+		"german-shorthaired-pointer": [
+			"Alman Kısa Tüylü Pointer’ı"
+		],
+		"irish-setter": [
+			"İrlanda Setter’ı"
+		],
+		"spinone": [
+			"İtalyan Spinone’si"
+		],
+		"french-spaniel": [
+			"Fransız Spaniel’i"
+		],
+		"portuguese-pointer": [
+			"Portekiz Pointer’ı"
+		],
+		"bracco-italiano": [
+			"İtalyan Bracco’su"
+		],
+		"german-roughhaired-pointer": [
+			"Alman Kaba Tüylü Pointer’ı"
+		],
+		"wirehaired-vizsla": [
+			"Sert Tüylü Vizsla"
+		],
+		"old-danish-pointer": [
+			"Eski Danimarka Pointer’ı"
+		],
+		"slovak-roughhaired-pointer": [
+			"Slovak Kaba Tüylü Pointer’ı"
+		],
+		"irish-red-white-setter": [
+			"İrlanda Kırmızı-Beyaz Setter’ı"
+		],
+		"english-cocker": [
+			"İngiliz Cocker Spaniel’i"
+		],
+		"portuguese-water-dog": [
+			"Portekiz Su Köpeği"
+		],
+		"german-spaniel": [
+			"Alman Spaniel’i"
+		],
+		"curly-coated-retriever": [
+			"Kıvırcık Tüylü Retriever"
+		],
+		"flat-coated-retriever": [
+			"Düz Tüylü Retriever"
+		],
+		"irish-water-spaniel": [
+			"İrlanda Su Spaniel’i"
+		],
+		"english-springer": [
+			"İngiliz Springer Spaniel’i"
+		],
+		"welsh-springer": [
+			"Galler Springer Spaniel’i"
+		],
+		"american-cocker": [
+			"Amerikan Cocker Spaniel’i"
+		],
+		"american-water-spaniel": [
+			"Amerikan Su Spaniel’i"
+		],
+		"spanish-water-dog": [
+			"İspanyol Su Köpeği"
+		],
+		"maltese": [
+			"Maltız",
+			"Malta Köpeği"
+		],
+		"brussels-griffon": [
+			"Brüksel Griffonu"
+		],
+		"griffon-belge": [
+			"Belçika Griffonu"
+		],
+		"french-bulldog": [
+			"Fransız Bulldog"
+		],
+		"poodle": [
+			"Kaniş",
+			"Poodle"
+		],
+		"bolognese": [
+			"Bolonez"
+		],
+		"japanese-chin": [
+			"Japon Chin’i"
+		],
+		"pekingese": [
+			"Pekinez"
+		],
+		"tibetan-terrier": [
+			"Tibet Terrier’i"
+		],
+		"chinese-crested": [
+			"Çin Tepeli Köpeği"
+		],
+		"tibetan-spaniel": [
+			"Tibet Spaniel’i"
+		],
+		"havanese": [
+			"Havana Köpeği",
+			"Havanese"
+		],
+		"russian-toy": [
+			"Rus Toy"
+		],
+		"prague-ratter": [
+			"Prag Fare Köpeği"
+		],
+		"bolonka": [
+			"Rus Renkli Bolonka",
+			"Bolonka"
+		],
+		"greyhound": [
+			"İngiliz Tazısı",
+			"Greyhound"
+		],
+		"irish-wolfhound": [
+			"İrlanda Kurt Köpeği"
+		],
+		"deerhound": [
+			"İskoç Geyik Tazısı"
+		],
+		"borzoi": [
+			"Rus Tazısı",
+			"Borzoi"
+		],
+		"italian-greyhound": [
+			"İtalyan Tazısı"
+		],
+		"afghan-hound": [
+			"Afgan Tazısı"
+		],
+		"magyar-agar": [
+			"Macar Tazısı"
+		],
+		"galgo": [
+			"İspanyol Tazısı",
+			"Galgo"
+		],
+		"polish-greyhound": [
+			"Polonya Tazısı"
+		],
+		"kazakh-tazy": [
+			"Kazak Tazısı"
+		],
+		"anatolian-shepherd": [
+			"Anadolu Çoban Köpeği",
+			"Karabaş"
+		],
+		"american-bulldog": [
+			"Amerikan Bulldog"
+		],
+		"catahoula": [
+			"Catahoula Leopar Köpeği"
+		]
+	},
+	"countries": {
+		"Belgium": "Belçika",
+		"Great Britain": "Büyük Britanya",
+		"France": "Fransa",
+		"Hungary": "Macaristan",
+		"Spain": "İspanya",
+		"Portugal": "Portekiz",
+		"Slovakia": "Slovakya",
+		"Germany": "Almanya",
+		"Italy": "İtalya",
+		"Netherlands": "Hollanda",
+		"Poland": "Polonya",
+		"Croatia": "Hırvatistan",
+		"Australia": "Avustralya",
+		"Russia": "Rusya",
+		"Czechoslovakia": "Çekoslovakya",
+		"United States": "ABD",
+		"Switzerland": "İsviçre",
+		"Romania": "Romanya",
+		"England": "İngiltere",
+		"Czechia": "Çekya",
+		"Austria": "Avusturya",
+		"North Macedonia": "Kuzey Makedonya",
+		"Serbia": "Sırbistan",
+		"Canada": "Kanada",
+		"Brazil": "Brezilya",
+		"Tibet (China)": "Tibet (Çin)",
+		"Morocco": "Fas",
+		"Japan": "Japonya",
+		"Slovenia": "Slovenya",
+		"Argentina": "Arjantin",
+		"China": "Çin",
+		"Denmark": "Danimarka",
+		"Turkey": "Türkiye",
+		"Uruguay": "Uruguay",
+		"Bosnia and Herzegovina": "Bosna-Hersek",
+		"Sweden": "İsveç",
+		"Ireland": "İrlanda",
+		"Central Africa": "Orta Afrika",
+		"Finland": "Finlandiya",
+		"Mexico": "Meksika",
+		"Norway": "Norveç",
+		"Malta": "Malta",
+		"Israel": "İsrail",
+		"Greenland": "Grönland",
+		"Iceland": "İzlanda",
+		"Peru": "Peru",
+		"South Korea": "Güney Kore",
+		"Thailand": "Tayland",
+		"Taiwan": "Tayvan",
+		"Indonesia": "Endonezya",
+		"South Africa": "Güney Afrika",
+		"Greece": "Yunanistan",
+		"Montenegro": "Karadağ",
+		"Estonia": "Estonya",
+		"Colombia": "Kolombiya",
+		"Mediterranean": "Akdeniz",
+		"Cuba": "Küba",
+		"Madagascar": "Madagaskar",
+		"Afghanistan": "Afganistan",
+		"Middle East": "Orta Doğu",
+		"Mali": "Mali",
+		"Kazakhstan": "Kazakistan"
+	},
+	"notes": {
+		"groenendael": "Uzun tüylü siyah Belçika çoban köpeği: baştan sona simsiyah tüy, büyük bir yaka, dik kulaklar ve ince, zarif bir baş.",
+		"tervuren": "Uzun tüylü açık kahverengi Belçika çoban köpeği: uçları siyah maun rengi tüy, siyah maske ve gür yaka.",
+		"malinois": "Kısa tüylü açık kahverengi Belçika çoban köpeği: kuru, kare yapılı ve uzun bacaklı; siyah maske ve dik kulaklar. Alman Çoban Köpeği'nden hafif, sırtı düz.",
+		"laekenois": "Sert tüylü Belçika çoban köpeği: aynı ince gövdede karmakarışık, sert açık kahverengi tüy ve sakallı bir burun.",
+		"old-english-sheepdog": "Gözlerini tüy kapatan iri, pofuduk, gri-beyaz köpek. Armut biçimli gövdesinin sağrısı omzundan yüksektir.",
+		"cardigan-corgi": "Uzun tilki kuyruğu, iri ve yuvarlak kulakları olan uzun, alçak bir corgi; çoğu zaman mavi merle ya da tigrili.",
+		"pembroke-corgi": "Sivri dik kulaklı, kısa bacaklı kızıl-beyaz çoban köpeği; çoğunlukla kuyruksuz. Cardigan'ın kuyruğu uzundur.",
+		"beauceron": "Kahverengi \"kırmızı çoraplı\" ve arka bacaklarında çift mahmuzu olan iri, siyah-kahve Fransız çoban köpeği.",
+		"komondor": "Baştan kuyruğa uzun, keçeleşmiş kordonlarla kaplı dev, beyaz bekçi köpeği; yürüyen bir paspas gibi.",
+		"kuvasz": "Dalgalı tüylü, koyu gözlü kama biçimli başı olan, bembeyaz iri Macar bekçi köpeği.",
+		"puli": "Kordon tüylü orta boy Macar çoban köpeği, genellikle siyah. Beyaz komondordan çok daha küçük.",
+		"pumi": "Kıvırcık tüylü, uzun başlı ve uçları kıvrık dik kulaklı Macar çoban köpeği.",
+		"schipperke": "Tilki yüzlü, dik kulaklı küçük siyah Belçika köpeği; gür yakası önünü arkasından iri gösterir.",
+		"catalan-sheepdog": "Katalonya'nın pofuduk orta boy çoban köpeği; birkaç tonun karıştığı açık kahve-gri tüy, yüzünde de uzun tüyler.",
+		"shetland-sheepdog": "Küçük bir uzun tüylü collie'ye benzer: uzun çift kat tüy, yele, uçları kıvrık kulaklar ve narin kama biçimli baş.",
+		"portuguese-sheepdog": "Sakallı, maymun suratlı pofuduk orta boy çoban köpeği; açık kahverengi, gri ya da siyah.",
+		"briard": "Uzun, hafif dalgalı tüylü, gözlerine perçem düşen ve arkada çift mahmuzu olan iri Fransız çoban köpeği.",
+		"pyrenean-shepherd": "En küçük Fransız çoban köpeği: ince ve canlı, karışık tüylü, üçgen yüzlü (uzun tüylü ya da yüzü kısa tüylü).",
+		"slovak-cuvac": "Beyaz Slovak dağ köpeği; gür ve dalgalı tüylü, daha hafif bir kuvasz gibi.",
+		"rough-collie": "Uzun, akışkan tüylü, gür yeleli ve uzun, düzgün kama biçimli başı olan iri collie (Lassie). Sheltie'den büyük.",
+		"german-shepherd": "Dik kulaklı, sırtı geriye doğru eğimli iri çoban köpeği; genellikle eyerli siyah-kahve. Malinois'dan daha uzun ve derin gövdeli.",
+		"bouvier-des-ardennes": "Sert tüylü Belçika sığır köpeği; Bouvier des Flandres'tan daha dağınık ve küçük, çoğu zaman kuyruksuz.",
+		"berger-picard": "Sert açık kahverengi ya da tigrili tüylü, iri dik kulaklı ve J biçimli kuyruklu ince yapılı Fransız çoban köpeği.",
+		"bouvier-des-flandres": "Sert tüylü, gür sakallı ve bıyıklı, kesilmiş gibi duran köşeli başlı iri, tıknaz sığır köpeği.",
+		"bergamasco": "Gri tüyü yuvarlak kordonlar yerine yassı, keçeleşmiş katmanlar oluşturan iri İtalyan çoban köpeği.",
+		"maremma": "Sert tüylü, ayı başlı, boynunda yele bulunan iri beyaz İtalyan sürü bekçisi.",
+		"dutch-shepherd": "Malinois gibi yapılı ama her zaman tigrili (altın ya da gümüş); kısa, uzun ya da sert tüylü.",
+		"mudi": "Dalgalı tüylü, kısa burunlu, dik kulaklı Macar çoban köpeği; çoğu zaman merle, siyah ya da kahverengi.",
+		"polish-lowland-sheepdog": "Gözlerini tüy kapatan orta boy, toplu, pofuduk çoban köpeği; biraz küçük bir bearded collie gibi.",
+		"tatra-shepherd": "Gür tüylü, koyu gözlü ve yeleli iri beyaz Polonya dağ köpeği.",
+		"bearded-collie": "Sırtta ikiye ayrılan uzun tüylü, sakallı, neşeli ve uyanık ifadeli, ince ve uzun gövdeli pofuduk çoban köpeği.",
+		"croatian-sheepdog": "Gövdesi dalgalı ya da kıvırcık, yüzü kısa tüylü orta boy siyah çoban köpeği.",
+		"australian-cattle-dog": "Mavi ya da kızıl benekli tüylü, bir ya da iki gözünde maske olan, dik kulaklı kaslı ve toplu sığır köpeği.",
+		"australian-kelpie": "Dik kulaklı, tilkiye benzeyen ince Avustralya çoban köpeği; kısa tüylü, siyah, kızıl ya da kahverengi.",
+		"smooth-collie": "Uzun tüylü collie ile aynı yapı ve baş, yalnızca tüyü kısa ve sık.",
+		"border-collie": "Orta boy, atletik çoban köpeği; çoğunlukla siyah-beyaz, sinsi bir duruş ve dik bakış, yarı dik kulaklar.",
+		"saarloos-wolfdog": "Açık sarı gözlü, kurt grisi ya da kızılımsı tüylü, kurda benzeyen uzun boylu, sırık gibi köpek.",
+		"schapendoes": "Uzun, kuru, dağınık tüylü ve uzun püsküllü kuyruğunu yüksek taşıyan orta boy Hollanda çoban köpeği.",
+		"majorca-shepherd": "Uzun başlı, kısa ya da uzun tüylü, tamamen siyah, ince yapılı iri İspanyol çoban köpeği.",
+		"south-russian-shepherd": "Gözlerini kapatan uzun, beyaz, dağınık tüylerin altında dev bir Rus bekçi köpeği.",
+		"czechoslovakian-wolfdog": "Kurt ile Alman Çoban Köpeği melezi: açık maskeli kurt grisi, kehribar gözlü, kısa dik kulaklı.",
+		"australian-shepherd": "Orta boy çoban köpeği; çoğu zaman mavi ya da kızıl merle, bakır ve beyaz işaretli, gür tüylü, kuyruğu kısa ya da kesik.",
+		"white-swiss-shepherd": "Alman Çoban Köpeği gibi yapılı ama bembeyaz ve sırtı daha düz.",
+		"mioritic-shepherd": "Beyaz ya da açık gri, pofuduk iri Romen bekçi köpeği; kısa kuyruğu olmayan dev bir Eski İngiliz Çoban Köpeği gibi.",
+		"carpathian-shepherd": "Kurt renkli iri Romen sürü bekçisi; gür tüylü, gövdesi daha açık gri-kahve.",
+		"stumpy-tail-cattle-dog": "Doğuştan kısa kuyruklu, daha uzun bacaklı bir Avustralya Sığır Köpeği gibi; mavi ya da kızıl benekli.",
+		"lancashire-heeler": "Dik kulaklı küçük, uzun gövdeli siyah-kahve sığır köpeği; corgi bacaklı minik bir Manchester Terrier gibi.",
+		"bohemian-shepherd": "Uzun siyah-kahve tüylü, yakalı ve küçük dik kulaklı orta boy Çek çoban köpeği.",
+		"mini-american-shepherd": "Küçültülmüş bir Avustralya Çoban Köpeği: aynı merle tüyler, bakır işaretler ve kısa kuyruk, boyu üçte iki kadar.",
+		"austrian-pinscher": "Sarı ya da kızıl üzerine beyaz işaretli, geniş başlı ve gül kulaklı sağlam orta boy çiftlik köpeği.",
+		"dobermann": "Düz tüylü, kare yapılı ve kaslı; siyah (ya da kahverengi), gözlerin üstünde, burnunda ve göğsünde pas rengi işaretler.",
+		"giant-schnauzer": "En büyük schnauzer: siyah ya da biber-tuz, iri ve güçlü gövdede sakal ve kaşlar.",
+		"standard-schnauzer": "Asıl, orta boy schnauzer: biber-tuz ya da siyah sert tüy, gür kaşlar ve sakal.",
+		"miniature-schnauzer": "Sakallı, kaşlı ve sert tüylü küçük schnauzer; çoğu zaman biber-tuz, siyah-gümüş ya da beyaz.",
+		"german-pinscher": "Orta boy kısa tüylü köpek, siyah-kızıl ya da kızıl; küçük bir Doberman gibi.",
+		"miniature-pinscher": "Bacaklarını yüksek kaldırarak yürüyen, düz kızıl ya da siyah-kahve tüylü minik köpek. Benzese de küçük bir Doberman değildir.",
+		"affenpinscher": "Maymun suratlı minik siyah köpek: gür kaşlar, kısa burun ve sert tüy.",
+		"dutch-smoushond": "Sert, dağınık tüylü, sakallı ve bıyıklı küçük sarı köpek; saman rengi bir terrier gibi.",
+		"black-russian-terrier": "Kaba, dalgalı tüylü ve sakallı dev siyah köpek; Dev Schnauzer gibi yapılı.",
+		"sharplaninac": "Gür demir grisi tüylü, sırtı daha koyu iri Balkan sürü bekçisi.",
+		"bernese": "Uzun tüylü iri üç renkli köpek: siyah üzerine kahverengi, beyaz alın akıtması ve göğüs. Uzun tüylü tek İsviçre dağ köpeği.",
+		"appenzeller": "Kuyruğunu sırtına sıkıca kıvıran orta boy, kısa tüylü İsviçre üç rengi.",
+		"entlebucher": "En küçük İsviçre üç rengi; kısa tüylü ve toplu, çoğu zaman doğuştan kısa kuyruklu.",
+		"newfoundland": "Dev, ağır su köpeği; genellikle siyah (kahverengi ya da siyah-beyaz da olur), geniş başlı, gür ve yağlı tüylü.",
+		"greater-swiss": "En büyük İsviçre üç rengi, kısa tüylü: tüyü kısa ve daha kaslı bir Bern Dağ Köpeği gibi.",
+		"st-bernard": "Büyük başlı, koyu maskeli, iri yarı kızıl-beyaz dağ köpeği; kısa ya da uzun tüylü.",
+		"spanish-mastiff": "Gevşek derili, derin gerdan altı sarkıklığı olan dev İspanyol hayvan bekçisi; genellikle açık kahverengi, tigrili ya da kurt grisi.",
+		"pyrenean-mastiff": "Başında büyük, net lekeleri olan ve İspanyol Mastifi'nden uzun tüylü dev beyaz mastif.",
+		"rafeiro-alentejo": "Ayı başlı iri Portekiz mastifi; genellikle siyah, kurt grisi ya da açık kahverengi üzerine beyaz.",
+		"dogue-de-bordeaux": "Kocaman, kırışık başlı, alt çenesi önde kısa burunlu ve siyah maskesiz, iri yarı kızıl-açık kahverengi mastif.",
+		"pyrenean-mountain-dog": "Gür tüylü, dev ve heybetli beyaz köpek; başında çoğu zaman porsuk rengi ya da gri lekeler, arkada çift mahmuz.",
+		"boxer": "Kare yapılı ve kaslı; açık kahverengi ya da tigrili, siyah maskeli, kısa ve kalkık burunlu, alt çenesi önde.",
+		"leonberger": "Aslan yelesi ve siyah maskesi olan, altın sarısından kızıla dev köpek.",
+		"rottweiler": "Yanaklarında, burnunda, göğsünde ve bacaklarında net pas rengi işaretler bulunan, geniş başlı güçlü siyah köpek.",
+		"bulldog": "Alçak, geniş ve ağır; basık yüzlü, iri ve kırışık başlı, alt çenesi önde, gül kulaklı.",
+		"bullmastiff": "Siyah maskeli, köşeli ve kırışık başlı, açık kahverengi, kızıl ya da tigrili güçlü bekçi köpeği. Mastiften kısa bacaklı ve daha toplu.",
+		"castro-laboreiro": "Kurt renkli, ince yapılı Portekiz dağ köpeği; koyu tigrili, maskesi daha koyu.",
+		"estrela-mountain-dog": "İri Portekiz bekçi köpeği; açık kahverengi ya da kurt grisi, koyu maskeli, uzun ya da kısa tüylü, ucu kancalı kuyruklu.",
+		"hovawart": "Siyah, siyah-altın ya da sarışın uzun tüylü Alman bekçi köpeği. Başı daha uzun, daha ince bir Golden Retriever'a benzer; siyah-altın klasik rengidir.",
+		"neapolitan-mastiff": "Gevşek kıvrımlar ve kırışıklarla kaplı dev mastif; genellikle gri (mavi), siyah ya da maun rengi.",
+		"fila-brasileiro": "Gevşek derili, gerdan sarkıklığı ve sarkık kulakları olan, sağrısı omzundan yüksek iri Brezilya mastifi.",
+		"landseer": "Siyah lekeli dev beyaz köpek; Newfoundland gibi yapılı ama daha uzun boylu ve hafif.",
+		"tibetan-mastiff": "Aslan yelesi ve sırtına kıvrık kuyruğu olan iri yarı köpek; çoğu zaman siyah-kahve, altın ya da kızıl.",
+		"great-dane": "Uzun, dikdörtgen başlı dev ve zarif köpek; açık kahverengi, tigrili, mavi, siyah, arlequin ya da merle.",
+		"aidi": "Gür tüylü, gür kuyruklu, ayı başlı Fas dağ köpeği; genellikle beyaz ya da açık kahverengi.",
+		"ca-de-bou": "Geniş başlı, gül kulaklı, siyah maskeli orta-iri İspanyol molosu; açık kahverengi ya da tigrili.",
+		"tosa": "Geniş başlı, küçük sarkık kulaklı iri Japon dövüş mastifi; genellikle kızıl-açık kahverengi.",
+		"mastiff": "En ağır ırklardan biri: kayısı, açık kahverengi ya da tigrili, siyah maske ve kulaklar, geniş ve köşeli baş.",
+		"karst-shepherd": "Gür demir grisi tüylü, sırtı daha koyu ve koyu maskeli Sloven sürü bekçisi.",
+		"dogo-argentino": "Kısa tüylü, güçlü başlı, bembeyaz, iri ve kaslı av köpeği.",
+		"shar-pei": "Derin kırışıklarla kaplı orta boy köpek; \"su aygırı\" burnu, minik kulakları ve mavi-siyah dili var.",
+		"broholmer": "Siyah maskeli sarı (ya da siyah) iri Danimarka mastifi; İngiliz Mastifi'nden hafif.",
+		"caucasian-shepherd": "Ayı gibi gür tüylü dev, ağır bekçi köpeği; çoğu zaman gri, açık kahverengi ya da kızıl, koyu maskeli.",
+		"kangal": "Kısa, sık, açık kahverengi (boz) tüylü, siyah maskeli ve kulaklı, kıvrık kuyruklu iri Türk bekçi köpeği.",
+		"central-asian-shepherd": "Geniş başlı, kulakları çoğu zaman kesik, kısa ya da orta tüylü, pek çok renkte iri yarı sürü bekçisi.",
+		"saint-miguel-cattle-dog": "Azor Adaları'nın kaslı sığır köpeği; neredeyse her zaman tigrili, geniş başlı, kulakları çoğu zaman kesik.",
+		"cane-corso": "Atletik iri İtalyan mastifi; siyah, gri ya da açık kahverengi, geniş başlı, Napoliten Mastifi'nden daha az gevşek derili.",
+		"presa-canario": "Kanarya Adaları'nın güçlü molosu; açık kahverengi ya da tigrili, siyah maskeli, iri ve köşeli başlı.",
+		"cimarron-uruguayo": "Tigrili ya da açık kahverengi, siyah maskeli, kısa tüylü ve orta büyüklükte mastif başlı kaslı Uruguay köpeği.",
+		"bosnian-shepherd": "Uzun ve gür tüylü iri Balkan dağ köpeği; çoğunlukla beyaz üzerine renkli lekeler, tüylü kuyruk.",
+		"danish-swedish-farmdog": "Siyah, kahverengi ya da koyu kahve lekeli küçük, toplu beyaz köpek; sağlam bir Jack Russell gibi.",
+		"bucovina-shepherd": "Gür tüylü dev Romen bekçi köpeği; beyaz ya da açık renk üzerine siyah veya gri lekeler.",
+		"transmontano-mastiff": "Gür tüylü iri Portekiz hayvan bekçisi; çoğu zaman kurt renkli ya da alacalı, koyu maskeli.",
+		"continental-bulldog": "Daha rahat nefes alsın diye yetiştirilen İsviçre bulldogu: İngiliz Bulldog'dan daha uzun burun ve bacaklar, daha az kırışık.",
+		"romanian-raven-shepherd": "Gür tüylü, siyah ya da siyah-kahve iri Romen sürü köpeği.",
+		"campeiro-bulldog": "İri başlı, açık kahverengi ya da tigrili tüylü, İngiliz Bulldog'dan uzun burunlu Brezilya sığır bulldogu.",
+		"kerry-blue": "Yumuşak, dalgalı mavi-gri tüylü (yavruyken siyah) ve uzun sakallı orta boy terrier.",
+		"cairn-terrier": "Tilki yüzlü, küçük dik kulaklı, buğday, kızıl, gri ya da tigrili hava koşullarına dayanıklı tüylü, pofuduk küçük İskoç terrier'i (Oz Büyücüsü'ndeki Toto).",
+		"airedale": "En büyük terrier: siyah eyerli kahverengi, sert tüylü, uzun sakallı, küçük kıvrık kulaklı.",
+		"australian-terrier": "Mavi-kahve ya da kızıl, küçük ve uzun gövdeli terrier; yumuşak bir perçem ve boynunda daha uzun tüylerden yaka.",
+		"bedlington": "Kuzuya benzer: stopsuz armut biçimli baş, yumuşak kıvırcık tüy, tepede perçem ve kemerli sırt.",
+		"border-terrier": "Su samuru başlı, sert tüylü (kızıl, grizzle-kahve, mavi-kahve), küçük sarkık kulaklı sade bir küçük çalışma terrier'i.",
+		"bull-terrier": "Eşsiz yumurta biçimli başı, küçük üçgen gözleri olan ve alnıyla burnu arasında stop bulunmayan kaslı terrier.",
+		"smooth-fox-terrier": "Kahverengi ya da siyah lekeli, çoğunlukla beyaz, kare yapılı terrier; düz kafatası ve V biçiminde kıvrık kulaklar. Kısa, düz tüy.",
+		"english-toy-terrier": "Mum alevi biçiminde dik kulaklı minik, düz tüylü siyah-kahve terrier: minyatür bir Manchester Terrier.",
+		"wheaten-terrier": "Olgun buğday renginde, yumuşak, ipeksi, dalgalı tüyü gözlerine düşen orta boy İrlanda terrier'i.",
+		"lakeland-terrier": "Sakallı, küçük, kare yapılı sert tüylü terrier; çoğu zaman siyah-kahve ya da kızıl. Küçük bir Welsh ya da Airedale gibi.",
+		"manchester-terrier": "Net kahverengi işaretli, uzun kama biçimli başlı, düğme ya da dik kulaklı düz tüylü siyah-kahve terrier.",
+		"norwich-terrier": "En küçük çalışma terrier'lerinden biri: sert tüylü; kızıl, buğday, siyah-kahve ya da grizzle; dik kulaklı.",
+		"scottish-terrier": "Uzun başlı, iri sakallı, kaşlı ve dik kulaklı, kısa bacaklı siyah (ya da buğday, tigrili) terrier.",
+		"sealyham": "Uzun başlı, gür sakallı, kıvrık kulaklı, kısa bacaklı ve çoğunlukla beyaz terrier.",
+		"skye-terrier": "Yere ve yüzüne kadar sarkan uzun, düz tüylü, püsküllü kulaklı uzun ve alçak terrier.",
+		"staffordshire-bull-terrier": "Geniş başlı, belirgin yanaklı, kısa tüylü toplu ve kaslı terrier. Amerikan Staffordshire Terrier'ından küçük ve kısa bacaklı.",
+		"welsh-terrier": "Sakallı, kare yapılı, siyah-kahve sert tüylü terrier; küçük bir Airedale gibi.",
+		"west-highland": "Krizantem gibi yuvarlak başlı, dik kulaklı, sert tüylü küçük beyaz terrier.",
+		"yorkshire-terrier": "Uzun, ipeksi çelik mavisi ve kahverengi tüylü minik terrier; tepesindeki tüyler çoğu zaman tokayla toplanır.",
+		"german-hunting-terrier": "Güçlü çeneli, toplu siyah-kahve çalışma terrier'i; sert ya da düz tüylü.",
+		"irish-terrier": "Sakallı, kıvrık kulaklı, uzun bacaklı, baştan sona kızıl sert tüylü terrier; Airedale ya da Welsh'ten daha uzun gövdeli.",
+		"dandie-dinmont": "İpeksi bir perçemin altında iri yuvarlak başı, iri gözleri ve kavisli sırtı olan uzun, alçak terrier. Biber ya da hardal renkli.",
+		"wire-fox-terrier": "Kahverengi ya da siyah lekeli, çoğunlukla beyaz kare yapılı terrier; sık, sert, sakallı tüy.",
+		"australian-silky": "Sırtta ikiye ayrılan ipeksi tüylü mavi-kahve toy terrier; tüyü Yorkie'ninkinden kısa ve yere değmez.",
+		"cesky-terrier": "Yumuşak, dalgalı tüylü, kaşlı ve sakallı, schnauzer gibi tıraşlanan uzun, alçak gri terrier.",
+		"japanese-terrier": "Başı siyah, siyah ya da kahverengi benekli, çoğunlukla beyaz küçük düz tüylü terrier.",
+		"norfolk-terrier": "Norwich gibi ama kulakları kıvrık (sarkık): küçük, sert tüylü; kızıl, buğday, siyah-kahve ya da grizzle.",
+		"american-staffordshire": "Geniş başlı, güçlü çeneli, kaslı ve bodur terrier; Staffordshire Bull Terrier'dan uzun boylu ve ağır.",
+		"glen-of-imaal": "Ön bacakları eğri, uzun ve alçak İrlanda terrier'i; sert buğday ya da mavi tigrili tüy, gül ya da yarı dik kulaklar.",
+		"parson-russell": "Jack Russell'ın daha uzun bacaklı ve kare yapılı hali: çoğunlukla beyaz üzerine kahverengi ya da siyah, bacak boyu gövde boyuna eşit.",
+		"brazilian-terrier": "Küçük, düz tüylü üç renkli terrier (beyaz üzerine siyah ve kahverengi); Jack Russell'dan hafif ve uzun bacaklı.",
+		"jack-russell": "Beyaz üzerine kahverengi ya da siyah küçük terrier; boyundan uzun, düz, kırık ya da sert tüylü.",
+		"miniature-bull-terrier": "Küçük bir Bull Terrier: toplu gövdede aynı yumurta baş ve üçgen gözler.",
+		"valencian-terrier": "Valensiya'nın iri dik kulaklı, küçük, düz tüylü üç renkli fare avcısı; hafif bir Jack Russell gibi.",
+		"andalusian-terrier": "Başı üç renkli, iri dik kulaklı küçük, düz tüylü beyaz terrier; Jerez'in şeri mahzenlerinden.",
+		"american-hairless-terrier": "Rat terrier biçiminde küçük köpek; tüysüz (derisi çoğu zaman benekli) ya da çok kısa tüylü.",
+		"biewer": "Beyaz, siyah ve kahverengi bir Yorkie: minik, uzun, ipeksi, ortadan ayrık tüylü.",
+		"rat-terrier": "Düz tüylü, toplu, alacalı terrier (beyaz üzerine siyah, kahverengi ya da kızıl); dik ya da uçları kıvrık kulaklı.",
+		"teddy-roosevelt-terrier": "Rat terrier'ın kısa bacaklı akrabası: düz alacalı tüy, boyundan uzun.",
+		"toy-fox-terrier": "Beyaz gövdeli, siyah-kahve ya da kahverengi başlı, iri dik kulaklı minik düz tüylü terrier.",
+		"pit-bull": "Geniş başlı, kısa tüylü, kaslı ve atletik bull terrier. Amerikan Bully'den ince ve uzun bacaklı.",
+		"american-bully": "İri, kütlesel başlı, çok geniş ve iri kaslı bull ırkı; pit bull'dan alçak ve geniş.",
+		"patterdale": "Kuzey İngiltere tepelerinin toplu çalışma terrier'i; genellikle düz siyah ya da ciğer rengi, düz ya da kırık tüylü.",
+		"dachshund": "Çok kısa bacaklar üzerinde çok uzun gövde, uzun sarkık kulaklar; kısa, uzun ya da sert tüylü, standart ve minyatür boyda.",
+		"swedish-vallhund": "Gri bir corgi gibi alçak, sağlam spitz; kurt grisi tüy, koşum takımı gibi açık renk desen ve dik kulaklar.",
+		"jamthund": "Yanaklarında, boğazında ve bacaklarında krem rengi \"İsveç işaretleri\" olan gri, iri İsveç geyik avı spitz'i. Norveç Geyik Köpeği'nden uzun boylu.",
+		"basenji": "Alnı kırışık, dik kulaklı ve kuyruğunu sıkıca kıvıran kısa tüylü küçük Afrika av köpeği. Havlamak yerine bir tür yodel sesi çıkarır.",
+		"karelian-bear-dog": "Başında, göğsünde ve bacaklarında net beyaz işaretler olan siyah, orta boy Fin spitz'i.",
+		"finnish-spitz": "Gür kıvrık kuyruklu, sivri dik kulaklı tilki kızılı spitz; tilkiye çok benzer.",
+		"ibizan-hound": "Kocaman dik kulaklı uzun boylu, ince, geyiğe benzeyen köpek; kızıl-beyaz, düz ya da sert tüylü.",
+		"portuguese-podengo": "Üçgen dik kulaklı, kama biçimli başlı ilkel Portekiz av köpeği; üç boyda, düz ya da sert tüylü.",
+		"keeshond": "Gür yeleli, gözlerinin çevresinde koyu \"gözlük\" olan orta boy kurt grisi spitz.",
+		"pomeranian": "En küçük spitz: tilki yüzlü, minik kulaklı, kuyruğu sırtında pofuduk bir tüy yumağı (çoğu zaman turuncu).",
+		"german-spitz": "Pomeranian'dan büyük: yakalı ve kuyruğu sırtına kıvrık, beyaz, siyah ya da turuncu pofuduk spitz.",
+		"swedish-lapphund": "Laponya'nın orta boy spitz'i; genellikle düz siyah ya da kahverengi, gür tüylü ve kıvrık kuyruklu.",
+		"finnish-lapphund": "Çok gür tüylü, yumuşak ifadeli orta boy Lapon çoban köpeği; çoğu zaman gözlüklü ve iki renkli işaretli.",
+		"volpino": "Sivri tilki burunlu, gür tüylü küçük İtalyan spitz'i; genellikle beyaz (ya da kızıl).",
+		"cirneco": "İri dik kulaklı, kahverengi, küçük ve ince Sicilya av köpeği. Firavun Tazısı'nın küçük hali.",
+		"chow-chow": "Aslan yeleli, asık suratlı, küçük kulaklı, mavi-siyah dilli ve arka bacakları düz, tıknaz köpek.",
+		"canadian-eskimo-dog": "Her renkte gür tüylü, kama başlı, iri kıvrık kuyruklu güçlü Arktik kızak köpeği.",
+		"samoyed": "\"Samoyed gülüşü\" (yukarı kıvrık dudak kenarları), koyu gözleri ve kıvrık kuyruğu olan pofuduk beyaz kızak köpeği.",
+		"xoloitzcuintle": "Meksika'nın tüysüz köpeği: düz, koyu deri, iri yarasa kulaklar ve en fazla bir tutam tüy; tüylü çeşidi de var. Üç boyda.",
+		"norwegian-buhund": "Kuyruğu sıkıca kıvrık, dik kulaklı, buğday ya da siyah orta boy Norveç çiftlik spitz'i.",
+		"norwegian-elkhound": "Daha koyu eyerli, siyah burunlu ve kuyruğu sıkıca kıvrık kare yapılı gri spitz.",
+		"alaskan-malamute": "Sırtında taşıdığı gür kuyruğu, kahverengi gözleri ve yüzünde başlık ya da maske deseni olan iri, ağır kızak köpeği. Husky'den büyük.",
+		"pharaoh-hound": "İri dik kulaklı, kehribar gözlü zarif kızıl-kahve köpek; \"kızarır\" (burnu ve kulakları pembeleşir).",
+		"akita": "İri Japon spitz'i; genellikle kızıl, susam ya da beyaz, beyaz \"urajiro\" işaretli, küçük gözlü, kıvrık kuyruklu. Amerikan Akitası'ndan hafif ve daha tilkimsi.",
+		"shiba-inu": "Tilkiye benzeyen küçük Japon spitz'i; genellikle beyaz urajiro işaretli kızıl, kıvrık kuyruklu.",
+		"hokkaido": "Sağlam ve gür tüylü orta boy Japon spitz'i; çoğu zaman kızıl, beyaz, siyah-kahve ya da tigrili, küçük gözlü.",
+		"japanese-spitz": "Sivri yüzlü, kabarık gür tüylü, püsküllü kuyruklu küçük bembeyaz spitz.",
+		"lundehund": "Her ayağında altı parmak olan ve kulaklarını kapatabilen küçük kızıl-beyaz spitz; deniz papağanı avlamak için kayalıklara tırmanacak yapıda.",
+		"black-norwegian-elkhound": "Kuyruğu sıkıca kıvrık, daha küçük ve tamamen siyah bir Norveç Geyik Köpeği.",
+		"siberian-husky": "Orta boy kızak köpeği; çoğu zaman mavi ya da farklı renk gözlü, yüz maskeli ve fırça kuyruklu. Malamuttan hafif ve küçük.",
+		"canaan-dog": "Kama başlı, alçak yerleşimli dik kulaklı, fırça kuyruklu Orta Doğu'nun orta boy ilkel köpeği; çoğu zaman kum rengi ya da beyaz.",
+		"greenland-dog": "Her renkte gür tüylü, küçük üçgen kulaklı güçlü Arktik kızak köpeği.",
+		"norrbottenspets": "Sarı ya da kızıl lekeli beyaz, dik kulaklı ve kıvrık kuyruklu küçük İsveç av spitz'i.",
+		"lapponian-herder": "Fin ren geyiği çoban köpeği: Fin Lapphund'undan daha az pofuduk ve uzun bacaklı bir spitz, genellikle siyah-kahve.",
+		"icelandic-sheepdog": "Gür tüylü, çift mahmuzlu, kıvrık kuyruklu orta boy İskandinav spitz'i; çoğu zaman kahverengi ya da çikolata üzerine beyaz.",
+		"eurasier": "Chow chow, keeshond ve samoyed'den yetiştirilen orta boy Alman spitz'i: açık kahverengi, kurt grisi ya da kızıl, sakin ifadeli.",
+		"russo-european-laika": "Dik kulaklı, kıvrık kuyruklu orta boy Rus av spitz'i; genellikle siyah-beyaz.",
+		"east-siberian-laika": "Pek çok renkte iri Sibirya av spitz'i; Batı Sibirya Laikası'ndan daha kalın kemikli.",
+		"west-siberian-laika": "Kurda benzeyen Sibirya av spitz'i; çoğu zaman beyaz ya da beyaz-gri, keskin dik kulaklı ve kıvrık kuyruklu.",
+		"peruvian-hairless": "Başında bir tutam tüy olan ince, zarif tüysüz köpek; bazen koyu derili; üç boyda.",
+		"kai-ken": "Orta boy Japon spitz'i; her zaman tigrili (siyah, kızıl ya da sade), kuyruğu kıvrık ya da orak biçiminde.",
+		"kishu": "Küçük dik kulaklı, kıvrık kuyruklu orta boy Japon spitz'i; genellikle beyaz.",
+		"shikoku": "Kurt yüzlü orta boy Japon spitz'i; genellikle susam (uçları siyah kızıl).",
+		"podenco-canario": "İri dik kulaklı, Kanarya Adaları'nın ince kahverengi-beyaz köpeği; boyu İbiza Tazısı ile Firavun Tazısı arasında.",
+		"jindo": "Kuyruğu kıvrık ya da orak biçiminde, dik kulaklı orta boy Kore spitz'i; genellikle beyaz ya da açık kahverengi.",
+		"thai-ridgeback": "Omurgası boyunca ters yönde uzayan tüylerden bir sırt çizgisi olan orta boy kısa tüylü köpek; çoğu zaman mavi, kızıl ya da siyah.",
+		"american-akita": "Daha ağır, ayı başlı; siyah maske ve her renk kabul edilir. AKC'nin anladığı anlamda Akita ırkı.",
+		"taiwan-dog": "Dik kulaklı, orak kuyruklu, ince, kısa tüylü orta boy av köpeği; çoğu zaman siyah, tigrili ya da açık kahverengi.",
+		"thai-bangkaew": "Gür yakalı, püsküllü kuyruklu, lekeli beyaz orta boy Tay spitz'i.",
+		"kintamani": "Gür yakalı, kıvrık kuyruklu Bali'nin spitz tipi köpeği; genellikle beyaz.",
+		"yakutian-laika": "Yakutistan'ın spitz tipi kızak köpeği; genellikle beyaz üzerine siyah ya da kahverengi lekeli, çoğu zaman mavi gözlü.",
+		"american-eskimo": "Siyah pigmentli, aslan yakalı beyaz, pofuduk spitz; toy, minyatür ve standart boyda.",
+		"chinook": "Amerikan kızak köpeği; sarımsı kahve (baldan kızıl altına), burnu ve kulak kenarları koyu; spitz'lerin kıvrık kuyruğu yok.",
+		"alaskan-klee-kai": "Küçük bir Sibirya Kurdu'na benzer; aynı maske, çoğu zaman mavi gözler, boyu üçte bir.",
+		"carolina-dog": "İri dik kulaklı, olta iğnesi gibi kuyruklu, dingoya benzeyen zencefil renkli orta boy köpek.",
+		"griffon-nivernais": "Sert, dağınık kurt grisi ya da gri-açık kahverengi tüylü, uzun başlı, ince ve pofuduk Fransız iz köpeği.",
+		"briquet-griffon-vendeen": "Sert tüylü, uzun kulaklı, pofuduk orta boy Vendée iz köpeği; boyu büyük griffon ile basset'ler arasında.",
+		"ariegeois": "Siyah lekeli, kahverengi işaretli beyaz, zarif Fransız iz köpeği; Gascon-Saintongeois'dan ince ve hafif.",
+		"gascon-saintongeois": "Siyah lekeli ve siyah benekli beyaz, yanaklarında ve gözlerinin üstünde kahverengi olan uzun boylu Fransız sürü av köpeği.",
+		"grand-bleu-de-gascogne": "Mavi benekli tüylü (beyaz üzerinde siyah noktalar), siyah lekeli, kahverengi kaşlı ve çok uzun kulaklı iri, ağırbaşlı iz köpeği.",
+		"poitevin": "Uzun boylu, ince, hızlı Fransız iz köpeği; siyah eyerli üç renkli ya da turuncu-beyaz, uzun dar başlı.",
+		"billy": "Turuncu ya da limon lekeli, beyaz ya da sütlü kahve renkli iri, açık renkli Fransız iz köpeği; çok atletik.",
+		"artois-hound": "Açık kahverengi \"tavşan renkli\" başı ve siyah örtüsü olan sağlam, orta boy üç renkli Fransız iz köpeği.",
+		"porcelaine": "Porselen gibi parlak beyaz, özellikle kulaklarında yuvarlak turuncu benekler olan Fransız iz köpeği.",
+		"petit-bleu-de-gascogne": "Küçük bir Grand Bleu: siyah lekeli mavi benekli tüy, kahverengi kaşlar ve uzun kıvrık kulaklar.",
+		"griffon-bleu-de-gascogne": "Sert tüylü Gaskonya iz köpeği: siyah lekeli mavi benekli, sakallı ve gür kaşlı.",
+		"gbgv": "Daha büyük, daha uzun bacaklı bir PBGV gibi uzun, alçak, pofuduk iz köpeği; uzun kuyruğunu kılıç gibi taşır.",
+		"basset-artesien-normand": "Uzun, alçak, kısa tüylü Fransız basset'i; üç renkli ya da açık kahverengi-beyaz, Basset Hound'dan hafif ve daha az kırışık.",
+		"basset-bleu-de-gascogne": "Gaskonya köpeklerinin mavi benekli tüyü ve kahverengi kaşları olan uzun, alçak iz köpeği.",
+		"basset-fauve": "Brittany'nin sert tüylü, açık kahverengi ya da kızıl küçük basset'i; öteki basset'lerden çevik ve hafif.",
+		"finnish-hound": "Üç renkli Fin av köpeği: siyah eyer, kahverengi baş ve bacaklar, beyaz alın akıtması, göğüs ve ayaklar.",
+		"polish-hound": "Gevşek dudaklı, uzun kulaklı, derin göğüslü ağır, siyah-kahve Polonya av köpeği.",
+		"swiss-hound": "Çok uzun kıvrık kulaklı, uzun başlı İsviçre av köpeği; kantonuna göre üç renkli, siyah-kahve, mavi benekli ya da beyaz-turuncu.",
+		"small-swiss-hound": "Kısa bacaklı İsviçre av köpeği; aynı uzun kulaklar ve aynı dört renk.",
+		"styrian-hound": "Sert kızıl ya da açık kahverengi tüylü, diken diken sakallı Avusturya dağ av köpeği.",
+		"brandlbracke": "Gözlerinin üstünde kahverengi \"dört göz\" lekeleri ve kahverengi bacakları olan düz tüylü siyah Avusturya av köpeği.",
+		"griffon-fauve": "Sert tüylü, açık kahverengi ya da kızıl Brittany iz köpeği: Basset Fauve'un uzun bacaklı hali.",
+		"pbgv": "Limon, turuncu ya da üç renkli işaretli beyaz, sakallı ve uzun kaşlı, küçük, uzun, alçak, dağınık iz köpeği.",
+		"tyrolean-hound": "Kızıl ya da siyah-kahve Avusturya av köpeği; çoğu zaman beyaz tasma ya da alın akıtması, sık tüylü.",
+		"bloodhound": "Derin kırışıklı, uzun sarkık kulaklı, sarkık dudaklı ve gözkapaklı iri iz köpeği; siyah-kahve, ciğer-kahve ya da kızıl.",
+		"westphalian-dachsbracke": "Beyaz alın akıtması, tasma ve kuyruk ucu olan kısa bacaklı üç renkli Alman av köpeği; Dachshund'dan uzun bacaklı.",
+		"smaland-hound": "Bazen kısa kuyrukla doğan, toplu siyah-kahve İsveç av köpeği.",
+		"drever": "Yüzünde, boynunda, ayaklarında ve kuyruk ucunda beyaz olan, her renkte kısa bacaklı İsveç av köpeği.",
+		"schillerstovare": "Siyah eyerli siyah-kahve İsveç av köpeği: Hamiltonstövare'den hafif ve zarif.",
+		"hamiltonstovare": "İsveç üç rengi: siyah eyer, koyu kahverengi baş ve bacaklar, beyaz alın akıtması, göğüs, ayaklar ve kuyruk ucu.",
+		"rhodesian-ridgeback": "Omurgası boyunca ters yönde uzayan tüylerden bir sırt çizgisi olan buğday renkli iri köpek.",
+		"serbian-hound": "Siyah eyeri başına kadar uzanan kızıl ya da açık kahverengi Balkan av köpeği.",
+		"istrian-shorthaired": "İstria'nın turuncu lekeli, ince, düz tüylü beyaz av köpeği; lekeler çoğu zaman kulaklarında.",
+		"istrian-coarsehaired": "Turuncu lekeli, yüzü diken diken sert tüylü beyaz av köpeği.",
+		"dalmatian": "Yuvarlak siyah (ya da ciğer rengi) beneklerle kaplı, düz tüylü ve atletik beyaz köpek.",
+		"posavac": "Başında ve göğsünde beyaz işaretler olan buğday kızılı Hırvat av köpeği.",
+		"barak": "Beyaz işaretli, yüzü diken diken, buğday ya da kızılımsı gri sert tüylü Bosna av köpeği.",
+		"english-foxhound": "Düz bacaklı, yuvarlak ayaklı, sağlam ve kalın kemikli sürü av köpeği; genellikle üç renkli.",
+		"beagle": "Uzun yumuşak kulaklı, kuyruk ucu beyaz, üç renkli ya da limon-beyaz küçük, toplu iz köpeği.",
+		"basset-hound": "Çok uzun kulaklı, sarkık gözkapaklı ve gevşek derili ağır, alçak, uzun iz köpeği; öteki basset'lerin hepsinden ağır.",
+		"segugio-italiano": "Uzun, dar başlı, kocaman yassı kulaklı İtalyan av köpeği; açık kahverengi ya da siyah-kahve, sert ya da kısa tüylü.",
+		"dunker": "Kahverengi ve beyaz işaretli, siyah ya da mavi merle Norveç av köpeği; çoğu zaman mavi gözlü.",
+		"sabueso-espanol": "Gevşek derili, çok uzun kulaklı, uzun gövdeli İspanyol av köpeği; beyaz üzerine turuncu ya da siyah lekeler.",
+		"hanover-hound": "Koyu maskeli ve kırışık alınlı, kızıl tigrili ağır Alman kan izi köpeği.",
+		"hellenic-hound": "Kısa tüylü, uzun başlı siyah-kahve Yunan av köpeği.",
+		"bavarian-mountain-hound": "Koyu maskeli, kızıl ya da açık kahverengi hafif ve çevik kan izi köpeği: hafifletilmiş bir Hannover Av Köpeği.",
+		"french-tricolour-hound": "Siyah eyerli ve kahverengi başlı, üç renkli iri Fransız sürü av köpeği.",
+		"french-white-black-hound": "Siyah lekeli ve mavi benekli beyaz, gözlerinin üstünde kahverengi olan iri Fransız sürü av köpeği.",
+		"serbian-tricolour-hound": "Siyah eyerli, yüzünde, göğsünde ve ayaklarında beyaz olan kızıl-kahve Sırp av köpeği.",
+		"transylvanian-hound": "Kahverengi işaretli, göğsünde biraz beyaz olan uzun bacaklı siyah Macar av köpeği.",
+		"slovak-hound": "Kısa, sık tüylü, kahverengi kaşlı siyah-kahve Slovak av köpeği.",
+		"alpine-dachsbracke": "Geyik kızılı ya da siyah-kahve kısa bacaklı Avusturya av köpeği; Dachshund'dan sağlam.",
+		"hygen-hound": "Çoğu zaman beyaz işaretli, siyahlı kızıl-kahve toplu Norveç av köpeği.",
+		"halden-hound": "Kahverengiyle çevrili siyah lekeli beyaz Norveç av köpeği.",
+		"brazilian-tracker": "Mavi benekli ya da üç renkli tüylü, uzun kulaklı coonhound tipi Brezilya iz köpeği.",
+		"montenegrin-hound": "Sık tüylü siyah-kahve Karadağ av köpeği.",
+		"grand-griffon-vendeen": "En büyük Vendée griffon'u: uzun boylu, pofuduk, beyaz üzerine turuncu, gri ya da üç renkli işaretler.",
+		"beagle-harrier": "Boyu beagle ile harrier arasında olan orta boy üç renkli Fransız av köpeği.",
+		"otterhound": "Perdeli ayaklı, uzun ve çok tüylü kulaklı, sert tüylü pofuduk iri av köpeği.",
+		"harrier": "Orta boy bir İngiliz Tilki Tazısı: üç renkli ya da limon-beyaz, beagle'dan büyük.",
+		"german-hound": "Beyaz alın akıtması, tasması, göğsü ve bacakları olan üç renkli Alman av köpeği.",
+		"black-and-tan-coonhound": "Koyu kahverengi işaretli, çok uzun kulaklı ve uzun burunlu iri siyah av köpeği.",
+		"american-foxhound": "İngiliz Tilki Tazısı'ndan uzun boylu ve hafif, bacakları daha uzun, beli hafifçe kemerli.",
+		"french-white-orange-hound": "Turuncu ya da limon lekeli beyaz iri Fransız sürü av köpeği.",
+		"anglo-francais-tricolore": "İngiliz kanı taşıyan iri Fransız sürü av köpeği; siyah eyerli üç renkli.",
+		"anglo-francais-blanc-noir": "Siyah lekeli ve kahverengi işaretli beyaz iri sürü av köpeği.",
+		"anglo-francais-blanc-orange": "Turuncu lekeli beyaz iri sürü av köpeği.",
+		"anglo-francais-petite-venerie": "Küçük av için orta boy Fransız sürü av köpeği; üç renkli ya da beyaz-turuncu.",
+		"gonczy-polski": "Daha hafif, siyah-kahve Polonya av köpeği; Ogar Polski'den zarif.",
+		"segugio-maremmano": "Daha küçük İtalyan av köpeği; açık kahverengi ya da siyah-kahve, kısa ya da sert tüylü.",
+		"estonian-hound": "Beagle'a benzeyen üç renkli Estonya av köpeği; beagle'dan biraz daha uzun bacaklı.",
+		"segugio-appennino": "Apeninlerin en küçük İtalyan av köpeği; açık kahverengi ya da siyah-kahve.",
+		"sabueso-fino-colombiano": "Uzun kulaklı, ince yapılı Kolombiya av köpeği; siyah-kahve ya da kızıl.",
+		"american-english-coonhound": "Benekli (\"ticked\") tüylü coonhound; çoğu zaman beyaz üzerine kızıl ya da mavi benekli.",
+		"bluetick-coonhound": "Koyu mavi, yoğun benekli tüylü, kahverengi işaretli ve siyah lekeli coonhound.",
+		"redbone-coonhound": "Uzun kulaklı, düz koyu kızıl coonhound.",
+		"treeing-walker": "İri bir tilki tazısı gibi üç renkli coonhound; beyaz üzerine siyah ve kahverengi.",
+		"plott-hound": "Ayı ve yaban domuzu avı için yetiştirilmiş kaslı, tigrili av köpeği (çoğu zaman siyah tigrili).",
+		"pointer": "Burun sırtı içbükey, ince ve düz tüylü fermalı av köpeği; genellikle beyaz üzerine ciğer rengi, siyah, turuncu ya da limon lekeler.",
+		"english-setter": "Beyaz tüyü mavi, turuncu, limon ya da ciğer rengi beneklerle (\"belton\") süslü, uzun püsküllü zarif setter.",
+		"gordon-setter": "En ağır setter: maun rengi kahverengi işaretli parlak siyah, uzun püsküllü.",
+		"vizsla": "Rengine uyan kızılımsı burunlu ve açık gözlü, ince, düz tüylü altın pası Macar fermalı köpeği.",
+		"burgos-pointer": "Ciğer lekeli, gevşek dudaklı, uzun kulaklı, ciğer kırı ağır İspanyol fermalı köpeği.",
+		"brittany": "Turuncu-beyaz ya da ciğer-beyaz, toplu, uzun bacaklı kuş köpeği; çoğu zaman kısa kuyrukla doğar.",
+		"german-wirehaired-pointer": "Sert, kaba tüylü, sakallı ve kaşlı, ciğer-beyaz ya da ciğer kırı fermalı köpek.",
+		"weimaraner": "Açık kehribar ya da mavi-gri gözlü, uzun kulaklı, düz tüylü gümüş grisi fermalı köpek.",
+		"small-munsterlander": "Uzun, dalgalı kahverengi-beyaz ya da kahverengi kırı tüylü, püsküllü kulaklı orta boy Alman fermalı köpeği.",
+		"blue-picardy-spaniel": "Gri-siyah benekli (mavi kır) tüylü, siyah lekeli, setter tipi Fransız spaniel'i.",
+		"wirehaired-pointing-griffon": "Sert, dağınık gri-kahve tüylü, sakallı ve gür kaşlı yalın bir fermalı köpek.",
+		"picardy-spaniel": "Kahverengi lekeli gri benekli, başında ve bacaklarında kahverengi olan Fransız fermalı spaniel'i.",
+		"pont-audemer-spaniel": "Kıvırcık kahverengi ya da kahverengi kırı tüylü, yüzü kısa tüylü, tepesinde bukle perçemi olan Fransız spaniel'i.",
+		"braque-saint-germain": "Turuncu lekeli beyaz, pembe burunlu Fransız fermalı köpeği.",
+		"german-longhaired-pointer": "Uzun, dalgalı ciğer ya da ciğer kırı tüylü Alman fermalı köpeği; iri bir setter gibi.",
+		"large-munsterlander": "Başı siyah, beyaz-siyah ya da siyah kırı uzun tüylü Alman fermalı köpeği.",
+		"german-shorthaired-pointer": "Ciğer ya da ciğer-beyaz (çoğu zaman benekli), kuyruğu kesik, atletik kısa tüylü fermalı köpek.",
+		"irish-setter": "Uzun, ipeksi püsküllü, uzun boylu, parlak düz maun kızılı setter.",
+		"braque-francais": "Kahverengi (ciğer) lekeli ve benekli beyaz, uzun kulaklı ve gevşek dudaklı Fransız fermalı köpeği.",
+		"spinone": "Sakallı ve iyi huylu ifadeli, beyaz ya da turuncu/kahverengi kırı, iri sert tüylü İtalyan fermalı köpeği.",
+		"french-spaniel": "Ciğer lekeli beyaz, kulaklarında ve bacaklarında püsküller olan iri Fransız fermalı spaniel'i.",
+		"ariege-pointer": "Turuncu ya da ciğer rengi benekli ve lekeli beyaz, iri ve ağır Fransız fermalı köpeği.",
+		"braque-bourbonnais": "İnce ciğer ya da açık kahverengi beneklerle (şeftali çiçeği tüyü) kaplı Fransız fermalı köpeği; çoğu zaman kuyruksuz.",
+		"braque-auvergne": "Başı siyah, yoğun siyah benekli ve siyah lekeli beyaz Fransız fermalı köpeği.",
+		"portuguese-pointer": "Geniş başlı, üçgen kulaklı, sarı ya da kahverengi üzerine beyaz, kare yapılı Portekiz fermalı köpeği.",
+		"bracco-italiano": "Gevşek derili, uzun kulaklı ve uzun başlı iri İtalyan fermalı köpeği; beyaz üzerine turuncu ya da kahverengi.",
+		"pudelpointer": "Alman kaniş x pointer melezi: sakallı ve kaşlı, sert ciğer ya da kahverengi tüy.",
+		"stabyhoun": "Uzun, düz tüylü ve sırtı hafif dalgalı, siyah, kahverengi ya da turuncu üzerine beyaz Hollanda fermalı köpeği.",
+		"drentsche-patrijshond": "Kahverengi ya da turuncu lekeli beyaz, püsküllü kuyruklu Hollanda fermalı spaniel'i.",
+		"german-roughhaired-pointer": "Kıllı kahverengi kırı tüylü ve sakallı Alman fermalı köpeği; Drahthaar'dan daha az sert.",
+		"wirehaired-vizsla": "Sert altın pası tüylü, sakallı ve kaşlı bir Vizsla.",
+		"cesky-fousek": "Sakallı, kahverengi ya da kahverengi kırı Çek sert tüylü fermalı köpeği.",
+		"old-danish-pointer": "Ciğer lekeli ve benekli beyaz, gevşek derili ağır Danimarka fermalı köpeği.",
+		"slovak-roughhaired-pointer": "Kahverengi lekeli gri kır, sakallı ve kehribar gözlü sert tüylü fermalı köpek.",
+		"irish-red-white-setter": "Beyaz tüyünde net kızıl lekeler olan setter; İrlanda Setter'ından ağır.",
+		"english-cocker": "Amerikan Cocker'dan daha uzun burunlu ve bacaklı, daha az tüylü, neşeli, uzun kulaklı spaniel.",
+		"portuguese-water-dog": "Kıvırcık ya da dalgalı siyah, kahverengi ya da beyaz tüylü orta boy su köpeği; çoğu zaman aslan tıraşlı.",
+		"german-spaniel": "Uzun, dalgalı kahverengi ya da kahverengi kırı tüylü, püsküllü kulaklı Alman av köpeği.",
+		"barbet": "Gür, yünlü, kıvırcık tüy altında sakallı (barbe) ve uzun kulaklı Fransız su köpeği.",
+		"clumber-spaniel": "En ağır spaniel: uzun, alçak ve beyaz, başında limon ya da turuncu işaretler.",
+		"curly-coated-retriever": "Yüzü düz, gövdesi sıkı, küçük buklelerle (siyah ya da ciğer) kaplı uzun boylu retriever.",
+		"golden-retriever": "Sık, dalgalı tüylü, püsküllü, iyi huylu ifadeli altın sarısından kreme retriever.",
+		"flat-coated-retriever": "Uzun, düz, parlak tüylü, uzun başlı, golden'dan hafif yapılı siyah ya da ciğer rengi retriever.",
+		"labrador": "Kısa, sık tüylü, geniş başlı ve su samuru kuyruklu düz siyah, sarı ya da çikolata retriever.",
+		"field-spaniel": "Uzun, alçak spaniel; genellikle düz siyah ya da ciğer rengi, cocker'dan daha uzun gövdeli.",
+		"irish-water-spaniel": "Sıkı bukleli, kıvırcık perçemli ve fare gibi düz kuyruklu uzun boylu ciğer rengi spaniel.",
+		"english-springer": "Ciğer-beyaz ya da siyah-beyaz (çoğu zaman benekli) orta boy spaniel; cocker'dan uzun boylu.",
+		"welsh-springer": "Kızıl-beyaz bir springer gibi; kulakları daha küçük, kendisi biraz daha ufak.",
+		"sussex-spaniel": "Koyu altın-ciğer renginde, alçak ve ağır, kaşları çatık ifadeli spaniel.",
+		"american-cocker": "Kubbe başlı, kısa burunlu, bacaklarını örten bol tüylü küçük spaniel.",
+		"wetterhoun": "Kıvırcık tüylü, kıvrık kuyruklu, siyah ya da ciğer rengi sağlam Frizya su köpeği.",
+		"chesapeake": "Dalgalı, yağlı, kahverengi, saz ya da kuru ot renginde tüylü, sarı gözlü güçlü retriever.",
+		"lagotto": "Kırık beyaz, kahverengi ya da turuncu sık kıvırcık tüylü, yuvarlak başlı İtalyan trüf avcısı su köpeği.",
+		"american-water-spaniel": "Kıvırcık ya da dalgalı tüylü orta boy kahverengi spaniel; İrlanda su spaniel'inden küçük ve kuyruğu püsküllü.",
+		"toller": "En küçük retriever: kızıl ya da turuncu, yüzünde, göğsünde, ayaklarında ve kuyruk ucunda beyaz.",
+		"kooikerhondje": "Kulak uçları siyah (\"küpeler\"), turuncu-kızıl ve beyaz küçük Hollanda spaniel'i.",
+		"spanish-water-dog": "Uzadıkça kordonlaşan yünlü tüylü orta boy su köpeği; siyah, kahverengi, beyaz ya da bej.",
+		"boykin": "Dalgalı tüylü, düz ciğer-kahve orta boy spaniel; Güney Carolina'dan.",
+		"maltese": "Yere değen düz, ipeksi beyaz tüylü ve koyu gözlü toy köpek.",
+		"papillon": "Kelebek kanatları gibi iri, püsküllü kulaklı toy spaniel (sarkık kulaklı çeşidi phalène).",
+		"brussels-griffon": "Kısa, neredeyse insana benzeyen sakallı yüzü olan minik, kızıl, sert tüylü köpek.",
+		"griffon-belge": "Brüksel Griffonu'nun siyah ya da siyah-kahve hali; sert tüylü ve sakallı.",
+		"petit-brabancon": "Belçika griffon'larının kısa tüylü hali; aynı basık yüz ve iri gözler.",
+		"french-bulldog": "İri yarasa kulaklı, basık yüzlü, kısa tüylü küçük, toplu bulldog.",
+		"king-charles-spaniel": "Kubbe başlı, basık ve kalkık yüzlü toy spaniel; Cavalier'nin burnu daha uzun, kafatası düzdür.",
+		"cavalier": "Uzun püsküllü kulaklı, iri gözlü küçük spaniel; blenheim, üç renkli, yakut ya da siyah-kahve.",
+		"boston-terrier": "\"Smokin\" desenli, kısa yüzlü, dik kulaklı küçük, toplu siyah-beyaz köpek.",
+		"poodle": "Tek renk, sıkı kıvırcık tüy, çoğu zaman tıraşlı; toy, minyatür, orta ve büyük boyda.",
+		"kromfohrlander": "Başında kahverengi lekeler olan beyaz, düz ya da sert tüylü küçük Alman arkadaş köpeği.",
+		"bolognese": "Bichon Frisé'nin aksine kesilmeyen, açık ve kabarık tutamlar halinde tüylü küçük beyaz bichon.",
+		"japanese-chin": "Basık yüzlü, gözleri aralıklı, püsküllü kulaklı küçük, asil köpek; genellikle siyah-beyaz.",
+		"pekingese": "Gür yeleli, basık yüzlü, kısa ve eğri bacaklı, aslana benzeyen küçük, alçak köpek.",
+		"shih-tzu": "Uzun, akışkan tüylü, kısa ve köşeli burunlu, burnundaki tüyleri yukarı doğru uzayan küçük köpek.",
+		"tibetan-terrier": "Gözlerini uzun tüy kapatan, kar ayakkabısı gibi iri yassı ayaklı orta boy pofuduk köpek; gerçek bir terrier değildir.",
+		"bichon-frise": "Pudra ponponu gibi kabarık kıvırcık tüyü yuvarlak tıraşlanan, koyu gözlü küçük beyaz köpek.",
+		"chihuahua": "En küçük ırk: elma gibi kubbeli baş, kocaman dik kulaklar ve iri gözler; kısa ya da uzun tüylü.",
+		"lhasa-apso": "Bol, uzun, düz tüylü ve Shih Tzu'dan uzun burunlu küçük, sağlam Tibet köpeği.",
+		"tibetan-spaniel": "Başı hafif kubbeli, kısa burunlu, boynunda yeleli ve püsküllü kuyruklu küçük köpek.",
+		"lowchen": "Geleneksel olarak aslan gibi tıraşlanan küçük köpek: önde uzun yele, arkası kısa tıraşlı.",
+		"havanese": "Pek çok renkte uzun, ipeksi, dalgalı tüylü küçük, sağlam bichon.",
+		"pug": "Kırışık, basık siyah yüzlü, kıvrık kuyruklu, açık kahverengi ya da siyah tüylü küçük, kare yapılı köpek.",
+		"coton-de-tulear": "Küçük, sağlam gövdede pamuk dokulu beyaz uzun tüy; neşeli bir ifade.",
+		"chinese-crested": "Tüysüz; başında, ayaklarında ve kuyruğunda ipeksi tüyler (ya da baştan sona tüylü \"powderpuff\").",
+		"russian-toy": "İri kulaklı (uzun tüylü çeşidinde püsküllü), minik, uzun bacaklı köpek; Chihuahua'dan daha narin.",
+		"prague-ratter": "Genellikle siyah-kahve minik Çek fare avcısı; başı daha yuvarlak, küçültülmüş bir Minyatür Pinscher gibi.",
+		"bolonka": "Beyaz dışında her renkte yumuşak, dalgalı tüylü küçük Rus arkadaş köpeği.",
+		"greyhound": "Derin göğüslü, karnı içe çekik, pek çok renkte kısa tüylü uzun boylu, ince yarış tazısı.",
+		"irish-wolfhound": "En uzun boylu ırk: genellikle gri, dev, sert tüylü bir tazı.",
+		"whippet": "Orta boy bir greyhound: aynı ince, derin göğüslü yapı, boyu yarısı kadar.",
+		"deerhound": "Çok uzun boylu, sert tüylü, mavi-gri tazı; İrlanda Kurt Köpeği'nden ince ve daha greyhound'a benzer.",
+		"sloughi": "Kumdan kızıla, koyu maskeli, düz tüylü Kuzey Afrika tazısı; kulaklarında ve kuyruğunda püskül yok.",
+		"borzoi": "Uzun, dar, kemerli bir burnu ve kavisli sırtı olan, ipeksi tüylü uzun boylu Rus tazısı.",
+		"italian-greyhound": "En küçük tazı: toy boyda, ince ve narin yapılı bir greyhound.",
+		"afghan-hound": "Uzun, ipeksi tüylü, tepesinde perçem, yüzü kısa tüylü ve halka kuyruklu uzun boylu tazı.",
+		"magyar-agar": "İngiliz greyhound'undan daha sağlam ve kalın kemikli Macar tazısı.",
+		"saluki": "Kulaklarında ve kuyruğunda uzun püsküller olan (ya da düz tüylü) zarif Orta Doğu tazısı.",
+		"galgo": "Greyhound'dan daha uzun, ince başlı ve daha yassı kaslı İspanyol tazısı.",
+		"azawakh": "Uzun bacaklı, kısa tüylü, beyaz çoraplı, çok uzun boylu ve çok zayıf Batı Afrika tazısı.",
+		"polish-greyhound": "Güçlü burunlu, kısa tüylü iri ve güçlü Polonya tazısı.",
+		"kazakh-tazy": "Kulakları ve kuyruğu püsküllü Orta Asya tazısı; görünüşü saluki ile borzoi arasında.",
+		"anatolian-shepherd": "Pek çok renkte iri Türk sürü bekçisi; çoğu zaman siyah maskeli açık kahverengi. FCI'nin Kangal'ı bunun bir tipidir.",
+		"boerboel": "Açık kahverengi, kızıl ya da tigrili, siyah maskeli, köşeli başlı, kısa tüylü iri Güney Afrika mastifi.",
+		"american-bulldog": "Çoğunlukla beyaz üzerine lekeli, İngiliz Bulldog'dan uzun bacaklı ve uzun burunlu iri, atletik bulldog.",
+		"catahoula": "Göz alıcı merle \"leopar\" tüylü, çoğu zaman cam mavisi ya da farklı renk gözlü iri çalışma köpeği."
+	},
+	"tells": {
+		"alaskan-malamute,siberian-husky,alaskan-klee-kai": "Büyük olan malamut: daha ağır, kahverengi gözlü, gür kuyruğunu sırtında taşır. Husky orta boy ve daha hafif, çoğu zaman mavi gözlü, kuyruğu fırça gibi. Klee kai küçük bir husky'dir.",
+		"golden-retriever,labrador,flat-coated-retriever,toller": "Önce tüye bakın: labradorunki kısa ve sık, kuyruğu su samuru gibi; golden'ınki uzun, dalgalı, altın renkli; flat'inki uzun, düz, siyah ya da ciğer rengi. Toller çok daha küçük, kızıl; yüzünde, göğsünde ve ayaklarında beyaz var.",
+		"labrador,chesapeake,curly-coated-retriever": "Labradorun tüyü kısa ve düz; Chesapeake'inki dalgalı ve yağlı, gözleri sarı; curly ise yüzü dışında sıkı buklelerle kaplı.",
+		"german-shepherd,malinois,dutch-shepherd,tervuren": "Alman Çoban Köpeği daha uzun ve derin, sırtı eğimli ve eyerli. Malinois daha hafif ve kare, siyah maskeli açık kahverengi. Hollanda Çoban Köpeği Malinois gibi yapılı ama her zaman tigrili. Tervuren uzun tüylü açık kahverengi bir Belçikalı.",
+		"groenendael,tervuren,malinois,laekenois": "Dört Belçika çoban köpeğinin gövdesi aynı: uzun tüylü siyah olan Groenendael, uzun tüylü açık kahverengi Tervuren, kısa tüylü açık kahverengi Malinois, sert tüylü açık kahverengi Laekenois.",
+		"german-shepherd,white-swiss-shepherd,czechoslovakian-wolfdog,saarloos-wolfdog": "Alman Çoban Köpeği biçiminde beyaz köpek Beyaz İsviçre Çoban Köpeği'dir. Kurt köpekleri daha ince, kurt grisi ve açık gözlü: Çekoslovak'ın açık maskesi ve kısa kulakları var, Saarloos daha uzun boylu ve sırık gibi.",
+		"rough-collie,shetland-sheepdog,smooth-collie": "Sheltie küçük bir uzun tüylü collie'ye benzer: omuz yüksekliği collie'nin yaklaşık 60 cm'sine karşı 35 cm kadar. Kısa tüylü collie, tüyü kısa bir uzun tüylü collie'dir.",
+		"border-collie,australian-shepherd,mini-american-shepherd,australian-kelpie": "Border collie'nin kuyruğu uzun, genellikle siyah-beyazdır. Aussie çoğu zaman merle, bakır işaretli ve kısa kuyrukludur. Minyatür Amerikan Çoban Köpeği küçük bir aussie'dir. Kelpie ince, tilki yüzlü ve kısa tüylüdür.",
+		"pembroke-corgi,cardigan-corgi,swedish-vallhund,lancashire-heeler": "Pembroke kuyruksuz ve sivri kulaklı; Cardigan'ın uzun tilki kuyruğu ve daha yuvarlak kulakları var. Vallhund kurt grisi, Lancashire heeler siyah-kahve.",
+		"australian-cattle-dog,stumpy-tail-cattle-dog": "İkisi de mavi ya da kızıl benekli. Stumpy tail daha uzun bacaklı ve kısa kuyrukla doğar; sığır köpeğinin kuyruğu tamdır.",
+		"bulldog,french-bulldog,boston-terrier,continental-bulldog": "İngiliz Bulldog iri, alçak ve geniş, gül kulaklı. Fransız bulldogu küçük, yarasa kulaklı. Boston daha ince, siyah-beyaz smokinli. Kontinental bulldogun burnu ve bacakları daha uzun.",
+		"american-bulldog,dogo-argentino,boxer": "Arjantin Dogosu bembeyaz ve düz tüylü. Amerikan bulldogu çoğunlukla beyaz üzerine lekeli ve başı daha geniş. Boxer açık kahverengi ya da tigrili, siyah maskeli ve alt çenesi önde.",
+		"staffordshire-bull-terrier,american-staffordshire,pit-bull,american-bully": "Boy ve yapı: staffy en küçük ve toplu; amstaff daha uzun ve ağır; pit bull daha ince ve uzun bacaklı; Amerikan bully en geniş ve alçak, başı kocaman.",
+		"bull-terrier,miniature-bull-terrier": "Aynı yumurta baş: yalnızca boyları farklı.",
+		"dobermann,german-pinscher,miniature-pinscher,manchester-terrier,english-toy-terrier,prague-ratter": "Hepsi düz tüylü siyah-kahve. Doberman iri, Alman pinscher'ı orta boy, minyatür pinscher minik ve bacaklarını yüksek kaldırarak yürür. Manchester'ın kama başı daha uzun; İngiliz toy terrier minyatür bir manchester; Prag fare avcısı minik ve yuvarlak başlı.",
+		"miniature-schnauzer,standard-schnauzer,giant-schnauzer": "Üç schnauzer yalnızca boyca farklı: küçük, orta ve büyük.",
+		"akita,american-akita,shiba-inu": "Japon Akitası tilkiye benzer; kızıl, susam ya da beyaz, siyah maskesiz. Amerikan Akitası daha ağır, ayı başlı, çoğu zaman siyah maskeli. Shiba küçüktür.",
+		"shiba-inu,jindo,finnish-spitz,kishu,shikoku,kai-ken,hokkaido": "Fin spitz'i baştan sona tilki kızılı, uzun gür kuyruklu. Shiba küçük, beyaz urajirolu. Jindo ve kishu daha büyük, çoğu zaman beyaz. Shikoku susam, kai her zaman tigrili, hokkaido en sağlamı.",
+		"samoyed,american-eskimo,japanese-spitz,german-spitz,volpino,kishu": "Beyaz spitz'ler: samoyed gülümsemesiyle en büyüğü. Amerikan Eskimo Köpeği'nin dudakları ve burnu siyah, aslan yakalı. Japon spitz'i küçük ve sivri yüzlü. Volpino İtalyan ve daha da küçük. Alman spitz'i pofuduk ve yuvarlak.",
+		"pomeranian,german-spitz,keeshond,volpino": "Pomeranian minik olanı. Alman spitz'i daha büyük; beyaz, siyah ya da turuncu. Keeshond gri, koyu gözlüklü. Volpino küçük, genellikle beyaz.",
+		"keeshond,norwegian-elkhound,eurasier,swedish-vallhund": "Keeshond'un gözlükleri ve gür yelesi var. Geyik köpeği gri, siyah burunlu, kuyruğu sıkıca kıvrık. Eurasier'in ifadesi daha sakin, pek çok renkte. Vallhund corgi gibi alçak.",
+		"jamthund,norwegian-elkhound,black-norwegian-elkhound,karelian-bear-dog": "Jämthund daha uzun boylu, yanakları ve boğazı krem rengi. Gri Norveç Geyik Köpeği'nin eyeri daha koyu; siyah olanı baştan sona siyah. Karelya Ayı Köpeği beyaz işaretli siyah.",
+		"east-siberian-laika,west-siberian-laika,russo-european-laika,yakutian-laika": "Batı Sibirya Laikası kurda benzer, çoğu zaman beyaz ya da gri. Doğu Sibirya Laikası daha büyük ve ağır. Rus-Avrupa Laikası siyah-beyaz. Yakut Laikası lekeli beyaz bir kızak köpeği, çoğu zaman mavi gözlü.",
+		"maltese,bichon-frise,bolognese,coton-de-tulear,havanese": "Küçük beyaz köpekleri tüyleri ayırır: Maltese'ninki düz, ipeksi ve yere kadar; Bichon Frisé'ninki kıvırcık ve yuvarlak tıraşlı; Bolognese'ninki kabarık ve açık; Coton'unki pamuk gibi yumuşak. Havanese ipeksi ve dalgalı, pek çok renkte.",
+		"shih-tzu,lhasa-apso,tibetan-terrier,pekingese": "Shih tzu'nun burnu kısa ve köşeli; lhasa'nın burnu daha uzun, tüyü daha sert. Tibet terrier'i daha büyük ve pofuduk. Pekingese alçak, basık yüzlü ve yeleli.",
+		"yorkshire-terrier,australian-silky,biewer,australian-terrier": "Yorkie'nin tüyü uzun, ipeksi, çelik mavisi ve kahverengi; silky'ninki daha kısa ve yere değmez; biewer'e beyaz eklenir. Avustralya terrier'i daha sağlam, yakalı ve sert tüylü.",
+		"cavalier,king-charles-spaniel,papillon,japanese-chin": "Cavalier'nin kafatası düz, burnu kısa; King Charles'ın başı kubbeli, yüzü basık ve kalkık. Papillon'un iri kelebek kulakları var. Japon chin basık yüzlü, gözleri aralıklı.",
+		"english-cocker,american-cocker,english-springer,welsh-springer,field-spaniel,sussex-spaniel": "Amerikan cocker en küçüğü, kubbe başlı ve bol tüylü. İngiliz cocker'ın burnu daha uzun. İngiliz springer daha uzun boylu, ciğer ya da siyah üzerine beyaz; Galler springer'ı kızıl-beyaz. Field uzun ve alçak; sussex alçak, ağır, altın-ciğer.",
+		"greyhound,whippet,italian-greyhound,galgo,magyar-agar": "Önce boy: greyhound büyük, whippet orta, İtalyan tazısı toy. Galgo'nun başı daha uzun ve ince; Macar tazısı daha sağlam.",
+		"irish-wolfhound,deerhound": "İkisi de uzun boylu ve sert tüylü. İrlanda Kurt Köpeği daha ağır ve güçlü; deerhound daha ince, greyhound'a daha yakın, genellikle mavi-gri.",
+		"saluki,afghan-hound,borzoi,sloughi,azawakh,kazakh-tazy": "Afgan tazısı uzun ipekle kaplı, perçemli. Borzoi'nin uzun kemerli burnu ve ipeksi tüyü var. Saluki düz tüylü, kulakları ve kuyruğu püsküllü; sloughi ve azawakh'ta püskül yok, azawakh çok uzun ve zayıf. Tazy'nin kulakları püsküllü, kuyruğu halka.",
+		"pharaoh-hound,ibizan-hound,cirneco,podenco-canario": "Dördünün de iri dik kulakları var. İbiza tazısı en uzun boylu, kızıl-beyaz; Firavun Tazısı düz kızıl-kahve, kehribar gözlü; cirneco küçük bir firavun; canario boyca ortada.",
+		"beagle,harrier,english-foxhound,american-foxhound,estonian-hound,beagle-harrier": "Aynı desen, farklı boy: beagle küçük, harrier orta, tilki tazıları büyük (Amerikan olanı İngiliz olanından uzun boylu ve hafif).",
+		"basset-hound,basset-artesien-normand,basset-bleu-de-gascogne,drever,westphalian-dachsbracke": "Basset hound en ağırı, gevşek derili ve sarkık gözkapaklı. Artésien normand daha hafif, üç renkli ya da açık kahverengi. Basset bleu mavi benekli. Drever ve Vestfalya dachsbracke'si daha uzun bacaklı, beyaz alın akıtmalı.",
+		"pbgv,gbgv,basset-fauve,griffon-fauve,briquet-griffon-vendeen,grand-griffon-vendeen": "Vendée griffon'ları adlarıyla birlikte büyür: petit basset en küçük, grand basset daha uzun bacaklı, briquet orta boy, grand griffon uzun boylu. Brittany'nin ikisi açık kahverengi: basset fauve alçak, griffon fauve uzun bacaklı.",
+		"bloodhound,black-and-tan-coonhound,hanover-hound": "Bloodhound'un derin kırışıkları ve sarkık gözkapakları var. Siyah-kahve coonhound daha düz tüylü, uzun kulaklı. Hannover av köpeği maskeli kızıl tigrili.",
+		"bluetick-coonhound,american-english-coonhound,treeing-walker,redbone-coonhound,plott-hound": "Bluetick koyu mavi benekli. Amerikan İngiliz coonhound beyaz üzerine benekli. Treeing walker beyaz üzerine siyah ve kahverengi. Redbone düz kızıl; plott tigrili.",
+		"vizsla,wirehaired-vizsla,rhodesian-ridgeback,redbone-coonhound": "Vizsla ince, altın pası, kızıl burunlu. Sert tüylü vizsla sakallı. Ridgeback daha büyük, buğday renkli, sırt çizgili. Redbone'un iz köpeği kulakları uzun.",
+		"weimaraner,german-shorthaired-pointer,pointer,braque-francais": "Weimaraner baştan sona gümüş grisi. Alman kısa tüylü pointer'ı ciğer ya da ciğer benekli. Pointer'ın burun sırtı içbükey, beyaz üzerinde lekeleri var. Braque français ciğer benekli, kulakları daha uzun.",
+		"irish-setter,irish-red-white-setter,english-setter,gordon-setter": "Setter'ları renk ayırır: düz kızıl İrlanda, kızıl-beyaz İrlanda kızıl-beyaz, benekli İngiliz, siyah-kahve Gordon.",
+		"german-wirehaired-pointer,wirehaired-pointing-griffon,spinone,cesky-fousek,slovak-roughhaired-pointer,german-roughhaired-pointer": "Sert tüylü fermalı köpekler: Drahthaar sakallı ciğer kırı; Korthals griffon'u daha dağınık, gri-kahve; spinone iri ve iyi huylu ifadeli, beyaz ya da kır; fousek Çek kahverengi kırı; Slovak olanı kehribar gözlü gri kır.",
+		"large-munsterlander,small-munsterlander,german-longhaired-pointer": "Büyük münsterländer beyaz-siyah; küçüğü kahverengi-beyaz ve daha ufak; Alman uzun tüylü pointer'ı ciğer rengi.",
+		"smooth-fox-terrier,wire-fox-terrier,jack-russell,parson-russell,rat-terrier,toy-fox-terrier": "Fox terrier'ler kare yapılı ve daha uzun bacaklı; düz ya da sert tüylü. Jack Russell boyundan uzun; parson uzun bacaklı russell. Rat terrier iri kulaklı ve alacalı; toy fox terrier minik.",
+		"rat-terrier,teddy-roosevelt-terrier,american-hairless-terrier": "Teddy Roosevelt terrier'i kısa bacaklı bir rat terrier; Amerikan tüysüz terrier'inin tüyü yok.",
+		"airedale,welsh-terrier,lakeland-terrier,irish-terrier": "Büyük olan Airedale; Welsh küçük bir Airedale; Lakeland daha da küçük ve daha çok renkte. İrlanda terrier'i baştan sona kızıl.",
+		"norwich-terrier,norfolk-terrier,cairn-terrier,border-terrier": "Norwich'in kulakları dik, Norfolk'unki kıvrık. Cairn daha pofuduk, tilki yüzlü. Border'ın başı su samuruna benzer.",
+		"west-highland,cairn-terrier,scottish-terrier,sealyham": "Westie beyaz ve yuvarlak başlı. Beyaz bir cairn'in yüzü daha tilkimsi. Scottie uzun başlı, genellikle siyah. Sealyham beyaz, kıvrık kulaklı ve uzun sakallı.",
+		"bernese,greater-swiss,entlebucher,appenzeller": "Uzun tüylü olan Bern. Büyük İsviçre iri ve kısa tüylü; Appenzell orta boy ve kıvrık kuyruklu; Entlebuch en küçüğü, çoğu zaman kısa kuyruklu.",
+		"mastiff,bullmastiff,dogue-de-bordeaux,cane-corso,neapolitan-mastiff,boerboel": "Mastif dev ve siyah maskeli. Bullmastiff daha küçük ve toplu. Bordo Mastifi kızıl, kocaman başlı ve siyah maskesiz. Cane corso atletik, çoğu zaman siyah ya da gri. Napoliten kıvrımlara sarılı. Boerboel kare yapılı ve kaslı.",
+		"pyrenean-mountain-dog,maremma,kuvasz,slovak-cuvac,tatra-shepherd": "Beyaz dağ köpekleri: Pirene Dağ Köpeği çift mahmuzlu, başında çoğu zaman gri lekeler. Maremma sert tüylü, ayı başlı. Kuvasz dalgalı. Çuvaç ve Tatra daha hafif, Tatra gür yeleli.",
+		"pyrenean-mastiff,spanish-mastiff": "Pirene Mastifi net lekeli beyaz ve daha uzun tüylü; İspanyol Mastifi genellikle açık kahverengi ya da tigrili, gevşek derisi daha ağır.",
+		"newfoundland,landseer": "Newfoundland genellikle siyah; Landseer siyah lekeli beyaz ve daha uzun boylu.",
+		"kangal,anatolian-shepherd,central-asian-shepherd,caucasian-shepherd": "Kangal siyah maskeli açık kahverengi (boz). Anadolu Çoban Köpeği daha çok renkte. Orta Asya Çoban Köpeği iri yarı ve kısa tüylü; Kafkas'ın ayı gibi gür tüyü var.",
+		"mioritic-shepherd,carpathian-shepherd,bucovina-shepherd,romanian-raven-shepherd": "Mioritik pofuduk, beyaz ya da açık gri; Karpat kurt renkli; Bukovina lekeli beyaz; Kuzgun siyah.",
+		"komondor,puli,bergamasco,spanish-water-dog": "Kordon tüylüler: komondor dev ve beyaz; puli orta boy ve genellikle siyah; bergamasco gri ve yassı katmanlı; İspanyol su köpeği yünlü ve daha küçük.",
+		"poodle,portuguese-water-dog,lagotto,barbet,spanish-water-dog": "Kıvırcık su köpekleri: kaniş tıraşlı ve zarif; Portekiz su köpeği daha sağlam, çoğu zaman aslan tıraşlı; lagotto yuvarlak başlı ve sık bukleli; barbet uzun sakallı ve yünlü tüylü.",
+		"old-english-sheepdog,bearded-collie,polish-lowland-sheepdog,briard,tibetan-terrier": "Pofuduk köpekler: Eski İngiliz Çoban Köpeği iri yarı, gri-beyaz ve kuyruksuz. Bearded collie ince, tüyü ortadan ayrık. Polonya Ova Çoban Köpeği toplu ve daha küçük. Briard iri ve çift mahmuzlu. Tibet terrier'inin ayakları kar ayakkabısı gibi.",
+		"chihuahua,russian-toy,prague-ratter,miniature-pinscher": "Chihuahua'nın başı elma gibi kubbeli. Rus toy daha uzun bacaklı, iri (çoğu zaman püsküllü) kulaklı. Prag fare avcısı başı daha yuvarlak minik bir siyah-kahve. Minyatür pinscher düz tüylü ve yüksek adımlı.",
+		"brussels-griffon,griffon-belge,petit-brabancon,affenpinscher": "Belçika griffon'larının yüzü aynı: kızıl sert tüylü olan Brüksel, siyah sert tüylü Belge, kısa tüylü Petit Brabançon. Affenpinscher siyah, daha dağınık ve maymun suratlı.",
+		"grand-bleu-de-gascogne,petit-bleu-de-gascogne,griffon-bleu-de-gascogne,basset-bleu-de-gascogne": "Gaskonya'nın mavi iz köpekleri boy ve tüyle ayrılır: grand büyük, petit daha küçük, griffon sert tüylü, basset alçak.",
+		"anglo-francais-tricolore,anglo-francais-blanc-noir,anglo-francais-blanc-orange,french-tricolour-hound,french-white-black-hound,french-white-orange-hound": "İri Fransız sürü av köpekleri rengiyle tanınır: üç renkli, beyaz-siyah ya da beyaz-turuncu. Anglo-Fransız olanlar İngiliz kanıyla daha sağlam.",
+		"swiss-hound,small-swiss-hound": "Aynı dört renk: kısa bacaklı olan Küçük İsviçre Av Köpeği.",
+		"hanover-hound,bavarian-mountain-hound": "İkisi de koyu maskeli kızıl. Hannover olanı daha ağır ve kırışık; Bavyera olanı daha hafif ve çevik.",
+		"istrian-shorthaired,istrian-coarsehaired": "İkisi de turuncu lekeli beyaz: kısa ya da sert tüy.",
+		"hamiltonstovare,finnish-hound,schillerstovare,smaland-hound": "Hamiltonstövare ve Fin av köpeği siyah eyerli, beyaz alın akıtmalı üç renkli. Schillerstövare beyazsız siyah-kahve. Småland av köpeği siyah-kahve ve toplu.",
+		"czechoslovakian-wolfdog,saarloos-wolfdog,siberian-husky": "Kurt köpekleri husky'den uzun boylu ve ince, kehribar gözlü; husky'nin maskesi var ve gözleri çoğu zaman mavi.",
+		"pointer,dalmatian": "Lekeli, kısa tüylü beyaz köpek: Dalmaçyalı küçük yuvarlak beneklerle kaplı; pointer'ın lekeleri daha büyük, burun sırtı içbükey."
+	}
+}

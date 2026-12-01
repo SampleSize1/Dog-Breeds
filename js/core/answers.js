@@ -1,3 +1,4 @@
+// @ts-check
 /* Checking a typed breed name. No page code: the unit tests import this directly.
  *
  * check(text, answerId, index) says what a typed answer means:
@@ -9,7 +10,9 @@
  *   { verdict: 'wrong' }                          nothing we know
  */
 
-/** Lower case, no accents, letters and digits only, single spaces; "the" in front and "dog" at the end dropped. */
+/** Lower case, no accents, letters and digits only (of any alphabet: Polish, Cyrillic, Arabic…), single spaces; "the" in
+ *  front and "dog" at the end dropped. Accent marks go with the accents, so й reads as и and ё as е, as people often type
+ *  them, and Arabic's vowel marks and Hebrew's points go too. */
 export function norm(s) {
 	return String(s || '')
 		.normalize('NFKD')
@@ -19,8 +22,15 @@ export function norm(s) {
 		.replace(/æ/g, 'ae')
 		.replace(/[ł]/g, 'l')
 		.toLowerCase()
+		// Arabic, Persian and Urdu letters people type either way: a Persian name typed on an Arabic keyboard (ي ك), an
+		// alef with or without its hamza, ة for ه, and Urdu's own heh and yeh (ہ ھ ۃ, ے) typed on another keyboard
+		.replace(/[يىے]/g, 'ی')
+		.replace(/[ہھۃ]/g, 'ه')
+		.replace(/ك/g, 'ک')
+		.replace(/[أإآٱ]/g, 'ا')
+		.replace(/ة/g, 'ه')
 		.replace(/\((dog|dog breed)\)/g, ' ')
-		.replace(/[^a-z0-9]+/g, ' ')
+		.replace(/[^\p{L}\p{N}]+/gu, ' ')
 		.trim()
 		.replace(/^the /, '')
 		.replace(/ dogs?$/, '')

@@ -1,0 +1,1905 @@
+{
+	"ui": {
+		"home_aria": "SampleSize_1 홈페이지",
+		"sub": "모든 견종을 알아보는 법을 익혀요",
+		"groups_aria": "그룹",
+		"groups_title": "그룹",
+		"tool_name": "Dog Breeds",
+		"settings": "설정",
+		"how": "사용 방법",
+		"clean_exit": "깔끔한 보기 끝내기",
+		"stat_acc": "정확도",
+		"stat_streak": "연속",
+		"stat_time": "시간",
+		"done": "완료",
+		"mode": "모드",
+		"set": "견종",
+		"answer": "답하는 방법",
+		"answer_choose": "고르기",
+		"answer_type": "입력",
+		"restart": "다시 시작",
+		"clean_view": "깔끔한 보기",
+		"credit": "사진: Wikimedia Commons와 Flickr. 한 장씩 눈으로 확인했고, 사진 위에 사진가 이름을 표시했으며(자유 라이선스만), 원래 있는 곳에서 바로 보여 줘요. Flickr 사진은 Openverse로 찾았어요. 견종: FCI 견종 목록, AKC 견종 목록과 2025년 순위, UKC. 이름, 그룹, 메모는 이 도구를 위해 썼어요. 제작 @samplesize_1.",
+		"intro_title": "모든 견종을 익혀요",
+		"intro_1": "<b>387개 견종</b>: FCI가 공인한 모든 견종, AKC의 모든 견종, 그리고 United Kennel Club에만 있는 흔한 견종 몇 개. <b>인기</b>(60)부터 시작해서 <b>AKC</b>의 206개, 그다음 <b>모든 견종</b>으로 가세요.",
+		"intro_2": "입력보다 고르기가 쉬워요. 준비되면 설정에서 <b>답하는 방법</b>을 바꾸세요. <b>믹스</b>(래브라두들, 카바푸…)는 견종이 아니라서 부모 견종 둘을 맞혀요.",
+		"intro_3": "사진은 Wikimedia Commons와 Flickr에서 한 장씩 눈으로 확인한 것이고, 하는 동안 불러와요. 진행 상황은 이 브라우저에 남아요. 견종 이름은 한국어, 메모는 영어예요.",
+		"start": "시작",
+		"key_space": "스페이스",
+		"set.popular": "인기",
+		"set.akc": "AKC",
+		"set.every": "모든 견종",
+		"set.crosses": "믹스",
+		"set_hint.popular": "가장 만나기 쉬운 견종 {n}개: AKC 2025년 상위 50개와 세계 곳곳에서 흔한 10개.",
+		"set_hint.akc": "American Kennel Club이 공인한 견종 {n}개 전부(콜리는 두 가지 털을 두 견종으로 다뤄요).",
+		"set_hint.every": "전체 {n}개: FCI의 모든 견종, AKC의 모든 견종, 그리고 핏불 같은 흔한 UKC 견종 7개.",
+		"set_hint.crosses": "디자이너 믹스 {n}종. 견종이 아니고 생김새가 너무 달라 사진으로 이름을 맞힐 수 없어서, 부모 견종 둘을 맞혀요.",
+		"set_title.popular": "인기 견종 {n}개",
+		"set_title.akc": "AKC 견종 {n}개",
+		"set_title.every": "모든 견종 {n}개",
+		"group_title": "{group}: {n}",
+		"crosses_title": "디자이너 믹스 {n}종",
+		"group.herding": "목양견과 목축견",
+		"group.pinscher": "핀셔와 슈나우저",
+		"group.mastiff": "마스티프와 산악견",
+		"group.terrier": "테리어",
+		"group.spitz": "스피츠와 원시형 견종",
+		"group.scent": "후각 하운드",
+		"group.pointer": "포인터와 세터",
+		"group.retriever": "리트리버와 스패니얼",
+		"group.companion": "반려견과 토이견",
+		"group.sighthound": "시각 하운드",
+		"kind.herding": "목양견",
+		"kind.pinscher": "핀셔나 슈나우저",
+		"kind.mastiff": "마스티프나 산악견",
+		"kind.terrier": "테리어",
+		"kind.spitz": "스피츠나 원시형 개",
+		"kind.scent": "후각 하운드",
+		"kind.pointer": "포인터나 세터",
+		"kind.retriever": "리트리버, 스패니얼이나 워터 도그",
+		"kind.companion": "반려견",
+		"kind.sighthound": "시각 하운드",
+		"size.T": "초소형",
+		"size.S": "소형",
+		"size.M": "중형",
+		"size.L": "대형",
+		"size.G": "초대형",
+		"all_groups": "모든 그룹",
+		"all_crosses": "모든 믹스",
+		"rail_path": "그룹은 FCI를 따라요. 같은 일을 하도록 개량된 개는 서로 닮는 경우가 많아요.",
+		"rail_crosses": "두 견종의 1세대 믹스로, 부모 이름을 따서 불러요.",
+		"mode_hint.study": "견종을 둘러보세요. 하나를 누르면 사진, 눈여겨볼 점, 닮은 견종이 나와요.",
+		"mode_hint.practice": "사진마다 견종을 맞히세요. 아직 익히지 못한 견종이 가장 많이 나오고, 틀린 견종은 다시 나와요.",
+		"mode_hint.test": "{n}개 전부 한 번씩, 시간을 재며, 도움 없이. 최고 점수가 남아요.",
+		"mode_hint_crosses.study": "믹스를 둘러보세요. 하나를 누르면 부모 견종 둘이 나와요.",
+		"mode_hint_crosses.practice": "믹스마다 부모 견종 둘을 맞히세요. 틀린 것은 다시 나와요.",
+		"mode_hint_crosses.test": "믹스 {n}종 전부 한 번씩, 시간을 재며. 최고 점수가 남아요.",
+		"answer_hint.choose": "넷 중에서 골라요. 오답 보기는 닮은 견종이 있으면 그 견종이에요.",
+		"answer_hint.type": "이름을 입력해요. 다른 이름(영어 이름도)도 정답이고, 긴 이름의 작은 오타도 정답이에요.",
+		"answer_hint_crosses": "믹스는 항상 골라서 답해요: 부모 조합 네 개 중에서.",
+		"keys_study": "<kbd>←</kbd> <kbd>→</kbd> 이전, 다음 견종 · <kbd>스페이스</kbd> 다음 사진 · <kbd>B</kbd> 전체로 돌아가기 · <kbd>P</kbd> 연습",
+		"keys_choose": "<kbd>1</kbd>–<kbd>4</kbd> 고르기 · <kbd>스페이스</kbd> 다음",
+		"keys_type": "<kbd>Enter</kbd> 확인 · <kbd>스페이스</kbd> 다음",
+		"best_test": "이곳 최고 시험 기록: <b>{score}/{total}</b>, {time}",
+		"no_test": "아직 이곳에서 시험을 본 적이 없어요.",
+		"which_breed": "어떤 견종일까요?",
+		"pick_meta": "이름을 고르세요",
+		"type_meta": "이름을 입력하세요",
+		"type_ph": "견종 이름",
+		"type_aria": "견종 이름",
+		"check": "확인",
+		"hint": "힌트",
+		"hint_1": "{country} 출신 · {size} · {kind}",
+		"show_answer": "정답 보기",
+		"skip": "건너뛰기",
+		"which_one": "어떤 {word}인가요?",
+		"be_specific": "그 이름으로 불리는 견종이 여럿이에요. 어느 것인지 말해 주세요",
+		"could_be": "이것일 수 있어요: {names}.",
+		"cross_ask": "{name}: 어떤 두 견종의 믹스일까요?",
+		"cross_meta": "부모를 고르세요",
+		"cross_short": "디자이너 믹스",
+		"cross_note": "{name}: 견종이 아니라 두 견종의 1세대 믹스예요. 같은 배에서 난 강아지끼리도 생김새가 달라요.",
+		"again": "다시",
+		"n_of": "{i}/{n}",
+		"correct": "정답",
+		"correct_spelled": "정답: 표기는 {name}",
+		"correct_hinted": "정답, 힌트 사용",
+		"not_quite": "아까워요",
+		"the_answer": "정답",
+		"you_said": "내 답: {name}",
+		"you_said_short": "내 답: {name}",
+		"not_a_breed": "“{text}”: 아는 견종이 아니에요",
+		"that_was": "{name}: {note}",
+		"to_come_back": {
+			"other": "다시 나올 문제 {n}개"
+		},
+		"also_called": "다른 이름: {names}",
+		"next": "다음",
+		"test_was": "정답은 이것",
+		"result": "결과",
+		"perfect": "만점!",
+		"score_line": "{total}개 중 {score}개 정답",
+		"in_time": "{time}",
+		"new_best": "새 최고 기록",
+		"skipped_n": {
+			"other": "사진 {n}장을 불러오지 못했어요"
+		},
+		"missed_below": "틀린 견종은 아래에 있어요. 누르면 공부할 수 있어요.",
+		"nothing_missed": "틀린 게 없어요.",
+		"score": "점수",
+		"time": "시간",
+		"skipped": "건너뜀",
+		"study_it": "이 견종 공부하기",
+		"try_again": "다시 하기",
+		"study_tip": "견종을 누르면 자세히 볼 수 있어요. 체크된 견종은 익힌 거예요: 연습에서 두 번 연속 맞혔거나 시험에서 맞힌 견종이에요.",
+		"crosses_tip": "믹스를 누르면 부모가 나와요.",
+		"learned_n": "{total}개 중 {n}개 익힘",
+		"look_for": "눈여겨볼 점",
+		"mixed_up_with": "헷갈리기 쉬운 견종",
+		"wikipedia": "위키백과에서 더 보기(영어)",
+		"all_breeds": "모든 견종",
+		"prev_breed": "이전",
+		"next_breed": "다음",
+		"practise_these": "이것들 연습하기",
+		"fci_no": "FCI {n}",
+		"akc_rank": "AKC 2025년 {n}위",
+		"akc_new": "AKC, 2026년 신규",
+		"ukc": "UKC",
+		"nothing_here": "여기에는 견종이 없어요",
+		"nothing_here_meta": "이 세트에는 이 그룹의 견종이 없어요. 다른 그룹이나 세트를 고르세요.",
+		"photo_loading": "사진 불러오는 중",
+		"photo_alt": "{name}",
+		"photo_alt_quiz": "이름을 맞힐 개",
+		"photo_prev": "이전 사진",
+		"photo_next": "다음 사진",
+		"photo_credit": "사진: {who}{licence} · {src}",
+		"photo_credit_src": "사진{licence} · {src}",
+		"commons": "Wikimedia Commons",
+		"flickr": "Flickr",
+		"no_photo": "사진을 불러올 수 없어요",
+		"no_photo_title": "사진 없음"
+	},
+	"breeds": {
+		"groenendael": [
+			"그루넨달",
+			"벨지안 셰퍼드 그루넨달"
+		],
+		"tervuren": [
+			"테뷰런",
+			"벨지안 셰퍼드 테뷰런"
+		],
+		"malinois": [
+			"말리노이즈",
+			"벨지안 말리노이즈"
+		],
+		"laekenois": [
+			"라켄와",
+			"벨지안 셰퍼드 라켄와"
+		],
+		"old-english-sheepdog": [
+			"올드 잉글리시 시프도그",
+			"밥테일"
+		],
+		"cardigan-corgi": [
+			"웰시 코기 카디건",
+			"카디건 웰시 코기"
+		],
+		"pembroke-corgi": [
+			"웰시 코기 펨브로크",
+			"펨브로크 웰시 코기",
+			"코기"
+		],
+		"beauceron": [
+			"보스롱"
+		],
+		"komondor": [
+			"코몬도르"
+		],
+		"kuvasz": [
+			"쿠바스"
+		],
+		"puli": [
+			"풀리"
+		],
+		"pumi": [
+			"푸미"
+		],
+		"schipperke": [
+			"스키퍼키"
+		],
+		"catalan-sheepdog": [
+			"카탈란 시프도그"
+		],
+		"shetland-sheepdog": [
+			"셰틀랜드 시프도그",
+			"셸티"
+		],
+		"portuguese-sheepdog": [
+			"포르투갈 시프도그"
+		],
+		"briard": [
+			"브리아드"
+		],
+		"pyrenean-shepherd": [
+			"피레니언 셰퍼드"
+		],
+		"slovak-cuvac": [
+			"슬로바키안 추바치"
+		],
+		"rough-collie": [
+			"러프 콜리",
+			"콜리"
+		],
+		"german-shepherd": [
+			"저먼 셰퍼드",
+			"셰퍼드"
+		],
+		"bouvier-des-ardennes": [
+			"부비에 데 아르덴"
+		],
+		"berger-picard": [
+			"베르제 피카르"
+		],
+		"bouvier-des-flandres": [
+			"부비에 데 플랑드르"
+		],
+		"bergamasco": [
+			"베르가마스코 시프도그",
+			"베르가마스코"
+		],
+		"maremma": [
+			"마렘마 시프도그",
+			"마렘마"
+		],
+		"dutch-shepherd": [
+			"더치 셰퍼드"
+		],
+		"mudi": [
+			"무디"
+		],
+		"polish-lowland-sheepdog": [
+			"폴리시 롤런드 시프도그"
+		],
+		"tatra-shepherd": [
+			"폴리시 타트라 시프도그"
+		],
+		"bearded-collie": [
+			"비어디드 콜리"
+		],
+		"croatian-sheepdog": [
+			"크로아티안 시프도그"
+		],
+		"australian-cattle-dog": [
+			"오스트레일리안 캐틀 도그",
+			"힐러"
+		],
+		"australian-kelpie": [
+			"오스트레일리안 켈피",
+			"켈피"
+		],
+		"smooth-collie": [
+			"스무스 콜리"
+		],
+		"border-collie": [
+			"보더 콜리"
+		],
+		"saarloos-wolfdog": [
+			"사를루스 울프하운드"
+		],
+		"schapendoes": [
+			"스하펜두스"
+		],
+		"majorca-shepherd": [
+			"마요르카 셰퍼드 도그"
+		],
+		"south-russian-shepherd": [
+			"남러시아 셰퍼드 도그",
+			"사우스 러시안 셰퍼드"
+		],
+		"czechoslovakian-wolfdog": [
+			"체코슬로바키안 울프도그"
+		],
+		"australian-shepherd": [
+			"오스트레일리안 셰퍼드",
+			"오지"
+		],
+		"white-swiss-shepherd": [
+			"화이트 스위스 셰퍼드"
+		],
+		"mioritic-shepherd": [
+			"루마니안 미오리틱 셰퍼드"
+		],
+		"carpathian-shepherd": [
+			"루마니안 카르파티안 셰퍼드"
+		],
+		"stumpy-tail-cattle-dog": [
+			"오스트레일리안 스텀피 테일 캐틀 도그"
+		],
+		"lancashire-heeler": [
+			"랭커셔 힐러"
+		],
+		"bohemian-shepherd": [
+			"보헤미안 셰퍼드"
+		],
+		"mini-american-shepherd": [
+			"미니어처 아메리칸 셰퍼드"
+		],
+		"austrian-pinscher": [
+			"오스트리안 핀셔"
+		],
+		"dobermann": [
+			"도베르만"
+		],
+		"giant-schnauzer": [
+			"자이언트 슈나우저"
+		],
+		"standard-schnauzer": [
+			"스탠더드 슈나우저"
+		],
+		"miniature-schnauzer": [
+			"미니어처 슈나우저"
+		],
+		"german-pinscher": [
+			"저먼 핀셔"
+		],
+		"miniature-pinscher": [
+			"미니어처 핀셔",
+			"미니핀"
+		],
+		"affenpinscher": [
+			"아펜핀셔"
+		],
+		"dutch-smoushond": [
+			"더치 스뮈스혼트"
+		],
+		"black-russian-terrier": [
+			"블랙 러시안 테리어"
+		],
+		"sharplaninac": [
+			"샤르플라니나츠"
+		],
+		"bernese": [
+			"버니즈 마운틴 도그",
+			"버니즈"
+		],
+		"appenzeller": [
+			"아펜첼러 제넨훈트"
+		],
+		"entlebucher": [
+			"엔틀레부허 마운틴 도그"
+		],
+		"newfoundland": [
+			"뉴펀들랜드"
+		],
+		"greater-swiss": [
+			"그레이터 스위스 마운틴 도그"
+		],
+		"st-bernard": [
+			"세인트 버나드"
+		],
+		"spanish-mastiff": [
+			"스패니시 마스티프"
+		],
+		"pyrenean-mastiff": [
+			"피레니언 마스티프"
+		],
+		"rafeiro-alentejo": [
+			"하페이루 두 알렌테주"
+		],
+		"dogue-de-bordeaux": [
+			"도그 드 보르도"
+		],
+		"pyrenean-mountain-dog": [
+			"그레이트 피레니즈"
+		],
+		"boxer": [
+			"복서"
+		],
+		"leonberger": [
+			"레온베르거"
+		],
+		"rottweiler": [
+			"로트와일러"
+		],
+		"bulldog": [
+			"불도그"
+		],
+		"bullmastiff": [
+			"불마스티프"
+		],
+		"castro-laboreiro": [
+			"카스트루 라보레이루 도그"
+		],
+		"estrela-mountain-dog": [
+			"이스트렐라 마운틴 도그"
+		],
+		"hovawart": [
+			"호바와트"
+		],
+		"neapolitan-mastiff": [
+			"나폴리탄 마스티프"
+		],
+		"fila-brasileiro": [
+			"필라 브라질레이루"
+		],
+		"landseer": [
+			"랜드시어"
+		],
+		"tibetan-mastiff": [
+			"티베탄 마스티프"
+		],
+		"great-dane": [
+			"그레이트 데인"
+		],
+		"aidi": [
+			"아이디"
+		],
+		"ca-de-bou": [
+			"카 데 보우",
+			"마요르카 마스티프"
+		],
+		"tosa": [
+			"도사견",
+			"토사",
+			"도사"
+		],
+		"mastiff": [
+			"마스티프"
+		],
+		"karst-shepherd": [
+			"카르스트 셰퍼드"
+		],
+		"dogo-argentino": [
+			"도고 아르헨티노"
+		],
+		"shar-pei": [
+			"샤페이"
+		],
+		"broholmer": [
+			"브로홀머"
+		],
+		"caucasian-shepherd": [
+			"코카시안 셰퍼드 도그"
+		],
+		"kangal": [
+			"캉갈"
+		],
+		"central-asian-shepherd": [
+			"중앙아시아 셰퍼드 도그",
+			"센트럴 아시안 셰퍼드"
+		],
+		"saint-miguel-cattle-dog": [
+			"상미겔 캐틀 도그"
+		],
+		"cane-corso": [
+			"카네 코르소"
+		],
+		"presa-canario": [
+			"프레사 카나리오"
+		],
+		"cimarron-uruguayo": [
+			"시마론 우루과요"
+		],
+		"bosnian-shepherd": [
+			"토르냐크"
+		],
+		"danish-swedish-farmdog": [
+			"데니시 스웨디시 팜도그"
+		],
+		"bucovina-shepherd": [
+			"루마니안 부코비나 셰퍼드"
+		],
+		"transmontano-mastiff": [
+			"트란스몬타누 마스티프"
+		],
+		"continental-bulldog": [
+			"콘티넨털 불도그"
+		],
+		"romanian-raven-shepherd": [
+			"루마니안 레이븐 셰퍼드"
+		],
+		"campeiro-bulldog": [
+			"캄페이루 불도그"
+		],
+		"kerry-blue": [
+			"케리 블루 테리어"
+		],
+		"cairn-terrier": [
+			"케언 테리어"
+		],
+		"airedale": [
+			"에어데일 테리어"
+		],
+		"australian-terrier": [
+			"오스트레일리안 테리어"
+		],
+		"bedlington": [
+			"베들링턴 테리어"
+		],
+		"border-terrier": [
+			"보더 테리어"
+		],
+		"bull-terrier": [
+			"불 테리어"
+		],
+		"smooth-fox-terrier": [
+			"스무스 폭스 테리어"
+		],
+		"english-toy-terrier": [
+			"잉글리시 토이 테리어"
+		],
+		"wheaten-terrier": [
+			"소프트 코티드 휘튼 테리어",
+			"휘튼 테리어"
+		],
+		"lakeland-terrier": [
+			"레이클랜드 테리어"
+		],
+		"manchester-terrier": [
+			"맨체스터 테리어"
+		],
+		"norwich-terrier": [
+			"노리치 테리어"
+		],
+		"scottish-terrier": [
+			"스코티시 테리어",
+			"스코티"
+		],
+		"sealyham": [
+			"실리엄 테리어"
+		],
+		"skye-terrier": [
+			"스카이 테리어"
+		],
+		"staffordshire-bull-terrier": [
+			"스태퍼드셔 불 테리어"
+		],
+		"welsh-terrier": [
+			"웰시 테리어"
+		],
+		"west-highland": [
+			"웨스트 하일랜드 화이트 테리어",
+			"웨스티"
+		],
+		"yorkshire-terrier": [
+			"요크셔 테리어",
+			"요키"
+		],
+		"german-hunting-terrier": [
+			"저먼 헌팅 테리어"
+		],
+		"irish-terrier": [
+			"아이리시 테리어"
+		],
+		"dandie-dinmont": [
+			"댄디 딘몬트 테리어"
+		],
+		"wire-fox-terrier": [
+			"와이어 폭스 테리어"
+		],
+		"australian-silky": [
+			"실키 테리어"
+		],
+		"cesky-terrier": [
+			"체스키 테리어"
+		],
+		"japanese-terrier": [
+			"저패니즈 테리어",
+			"일본 테리어"
+		],
+		"norfolk-terrier": [
+			"노퍽 테리어"
+		],
+		"american-staffordshire": [
+			"아메리칸 스태퍼드셔 테리어"
+		],
+		"glen-of-imaal": [
+			"글렌 오브 이말 테리어"
+		],
+		"parson-russell": [
+			"파슨 러셀 테리어"
+		],
+		"brazilian-terrier": [
+			"브라질리언 테리어"
+		],
+		"jack-russell": [
+			"잭 러셀 테리어"
+		],
+		"miniature-bull-terrier": [
+			"미니어처 불 테리어"
+		],
+		"valencian-terrier": [
+			"발렌시안 테리어"
+		],
+		"andalusian-terrier": [
+			"안달루시안 테리어"
+		],
+		"american-hairless-terrier": [
+			"아메리칸 헤어리스 테리어"
+		],
+		"biewer": [
+			"비버 테리어"
+		],
+		"rat-terrier": [
+			"랫 테리어"
+		],
+		"teddy-roosevelt-terrier": [
+			"테디 루스벨트 테리어"
+		],
+		"toy-fox-terrier": [
+			"토이 폭스 테리어"
+		],
+		"pit-bull": [
+			"아메리칸 핏불 테리어",
+			"핏불"
+		],
+		"american-bully": [
+			"아메리칸 불리"
+		],
+		"patterdale": [
+			"패터데일 테리어"
+		],
+		"dachshund": [
+			"닥스훈트"
+		],
+		"swedish-vallhund": [
+			"스웨디시 발훈트"
+		],
+		"jamthund": [
+			"옘트훈트"
+		],
+		"basenji": [
+			"바센지"
+		],
+		"karelian-bear-dog": [
+			"카렐리안 베어 도그"
+		],
+		"finnish-spitz": [
+			"피니시 스피츠"
+		],
+		"ibizan-hound": [
+			"이비전 하운드"
+		],
+		"portuguese-podengo": [
+			"포르투갈 포덴구"
+		],
+		"keeshond": [
+			"키스혼드"
+		],
+		"pomeranian": [
+			"포메라니안"
+		],
+		"german-spitz": [
+			"저먼 스피츠"
+		],
+		"swedish-lapphund": [
+			"스웨디시 라프훈트"
+		],
+		"finnish-lapphund": [
+			"피니시 라프훈트"
+		],
+		"volpino": [
+			"볼피노 이탈리아노"
+		],
+		"cirneco": [
+			"치르네코 델레트나"
+		],
+		"chow-chow": [
+			"차우차우"
+		],
+		"canadian-eskimo-dog": [
+			"캐나디안 에스키모 도그"
+		],
+		"samoyed": [
+			"사모예드"
+		],
+		"xoloitzcuintle": [
+			"숄로이츠퀸틀레",
+			"멕시칸 헤어리스 도그"
+		],
+		"norwegian-buhund": [
+			"노르웨지안 부훈트"
+		],
+		"norwegian-elkhound": [
+			"노르웨지안 엘크하운드"
+		],
+		"alaskan-malamute": [
+			"알래스칸 맬러뮤트",
+			"맬러뮤트"
+		],
+		"pharaoh-hound": [
+			"파라오 하운드"
+		],
+		"akita": [
+			"아키타",
+			"아키타견"
+		],
+		"shiba-inu": [
+			"시바견",
+			"시바 이누",
+			"시바"
+		],
+		"hokkaido": [
+			"홋카이도견",
+			"홋카이도"
+		],
+		"japanese-spitz": [
+			"재패니즈 스피츠",
+			"일본 스피츠"
+		],
+		"lundehund": [
+			"노르웨지안 룬데훈트"
+		],
+		"black-norwegian-elkhound": [
+			"블랙 노르웨지안 엘크하운드"
+		],
+		"siberian-husky": [
+			"시베리안 허스키",
+			"허스키"
+		],
+		"canaan-dog": [
+			"가나안 도그"
+		],
+		"greenland-dog": [
+			"그린란드 도그"
+		],
+		"norrbottenspets": [
+			"노르보텐스페츠"
+		],
+		"lapponian-herder": [
+			"라포니안 허더"
+		],
+		"icelandic-sheepdog": [
+			"아이슬란딕 시프도그"
+		],
+		"eurasier": [
+			"유라시아"
+		],
+		"russo-european-laika": [
+			"러시안 유러피언 라이카"
+		],
+		"east-siberian-laika": [
+			"이스트 시베리안 라이카"
+		],
+		"west-siberian-laika": [
+			"웨스트 시베리안 라이카"
+		],
+		"peruvian-hairless": [
+			"페루비안 헤어리스 도그"
+		],
+		"kai-ken": [
+			"가이견",
+			"카이켄"
+		],
+		"kishu": [
+			"기슈견",
+			"키슈"
+		],
+		"shikoku": [
+			"시코쿠견",
+			"시코쿠"
+		],
+		"podenco-canario": [
+			"포덴코 카나리오"
+		],
+		"jindo": [
+			"진돗개",
+			"진도견"
+		],
+		"thai-ridgeback": [
+			"타이 리지백"
+		],
+		"american-akita": [
+			"아메리칸 아키타"
+		],
+		"taiwan-dog": [
+			"대만견",
+			"타이완 도그"
+		],
+		"thai-bangkaew": [
+			"타이 방깨우 도그"
+		],
+		"kintamani": [
+			"킨타마니 발리 도그"
+		],
+		"yakutian-laika": [
+			"야쿠티안 라이카"
+		],
+		"american-eskimo": [
+			"아메리칸 에스키모 도그"
+		],
+		"chinook": [
+			"치누크"
+		],
+		"alaskan-klee-kai": [
+			"알래스칸 클리 카이"
+		],
+		"carolina-dog": [
+			"캐롤라이나 도그"
+		],
+		"griffon-nivernais": [
+			"그리퐁 니베르네"
+		],
+		"briquet-griffon-vendeen": [
+			"브리케 그리퐁 방데앵"
+		],
+		"ariegeois": [
+			"아리에주아"
+		],
+		"gascon-saintongeois": [
+			"가스콩 생통주아"
+		],
+		"grand-bleu-de-gascogne": [
+			"그랑 블뢰 드 가스코뉴"
+		],
+		"poitevin": [
+			"푸아트뱅"
+		],
+		"billy": [
+			"비이"
+		],
+		"artois-hound": [
+			"아르투아 하운드"
+		],
+		"porcelaine": [
+			"포르슬렌"
+		],
+		"petit-bleu-de-gascogne": [
+			"프티 블뢰 드 가스코뉴"
+		],
+		"griffon-bleu-de-gascogne": [
+			"그리퐁 블뢰 드 가스코뉴"
+		],
+		"gbgv": [
+			"그랑 바세 그리퐁 방데앵"
+		],
+		"basset-artesien-normand": [
+			"바세 아르테지앵 노르망"
+		],
+		"basset-bleu-de-gascogne": [
+			"바세 블뢰 드 가스코뉴"
+		],
+		"basset-fauve": [
+			"바세 포브 드 브르타뉴"
+		],
+		"finnish-hound": [
+			"피니시 하운드"
+		],
+		"polish-hound": [
+			"폴리시 하운드"
+		],
+		"swiss-hound": [
+			"스위스 하운드"
+		],
+		"small-swiss-hound": [
+			"스몰 스위스 하운드"
+		],
+		"styrian-hound": [
+			"스티리안 코스헤어드 하운드"
+		],
+		"brandlbracke": [
+			"오스트리안 블랙 앤드 탄 하운드"
+		],
+		"griffon-fauve": [
+			"그리퐁 포브 드 브르타뉴"
+		],
+		"pbgv": [
+			"프티 바세 그리퐁 방데앵"
+		],
+		"tyrolean-hound": [
+			"티롤리안 하운드"
+		],
+		"bloodhound": [
+			"블러드하운드"
+		],
+		"westphalian-dachsbracke": [
+			"베스트팔렌 닥스브라케"
+		],
+		"smaland-hound": [
+			"스몰란드 하운드"
+		],
+		"drever": [
+			"드레버"
+		],
+		"schillerstovare": [
+			"실레르스퇴바레"
+		],
+		"hamiltonstovare": [
+			"해밀턴스퇴바레"
+		],
+		"rhodesian-ridgeback": [
+			"로디지안 리지백"
+		],
+		"serbian-hound": [
+			"세르비안 하운드"
+		],
+		"istrian-shorthaired": [
+			"이스트리안 쇼트헤어드 하운드"
+		],
+		"istrian-coarsehaired": [
+			"이스트리안 코스헤어드 하운드"
+		],
+		"dalmatian": [
+			"달마티안"
+		],
+		"posavac": [
+			"포사바츠 하운드"
+		],
+		"barak": [
+			"보스니안 코스헤어드 하운드"
+		],
+		"english-foxhound": [
+			"잉글리시 폭스하운드"
+		],
+		"beagle": [
+			"비글"
+		],
+		"basset-hound": [
+			"바셋 하운드"
+		],
+		"segugio-italiano": [
+			"세구조 이탈리아노"
+		],
+		"dunker": [
+			"노르웨지안 하운드",
+			"둔케르"
+		],
+		"sabueso-espanol": [
+			"스패니시 하운드"
+		],
+		"hanover-hound": [
+			"하노버 하운드"
+		],
+		"hellenic-hound": [
+			"헬레닉 하운드"
+		],
+		"bavarian-mountain-hound": [
+			"바바리안 마운틴 하운드"
+		],
+		"french-tricolour-hound": [
+			"프렌치 트라이컬러 하운드"
+		],
+		"french-white-black-hound": [
+			"프렌치 화이트 앤드 블랙 하운드"
+		],
+		"serbian-tricolour-hound": [
+			"세르비안 트라이컬러 하운드"
+		],
+		"transylvanian-hound": [
+			"트란실바니안 하운드"
+		],
+		"slovak-hound": [
+			"슬로바키안 하운드"
+		],
+		"alpine-dachsbracke": [
+			"알파인 닥스브라케"
+		],
+		"hygen-hound": [
+			"휘겐 하운드"
+		],
+		"halden-hound": [
+			"할덴 하운드"
+		],
+		"brazilian-tracker": [
+			"브라질리언 트래커"
+		],
+		"montenegrin-hound": [
+			"몬테네그린 마운틴 하운드"
+		],
+		"grand-griffon-vendeen": [
+			"그랑 그리퐁 방데앵"
+		],
+		"beagle-harrier": [
+			"비글 해리어"
+		],
+		"otterhound": [
+			"오터하운드"
+		],
+		"harrier": [
+			"해리어"
+		],
+		"german-hound": [
+			"저먼 하운드"
+		],
+		"black-and-tan-coonhound": [
+			"블랙 앤드 탄 쿤하운드"
+		],
+		"american-foxhound": [
+			"아메리칸 폭스하운드"
+		],
+		"french-white-orange-hound": [
+			"프렌치 화이트 앤드 오렌지 하운드"
+		],
+		"anglo-francais-tricolore": [
+			"그레이트 앵글로 프렌치 트라이컬러 하운드"
+		],
+		"anglo-francais-blanc-noir": [
+			"그레이트 앵글로 프렌치 화이트 앤드 블랙 하운드"
+		],
+		"anglo-francais-blanc-orange": [
+			"그레이트 앵글로 프렌치 화이트 앤드 오렌지 하운드"
+		],
+		"anglo-francais-petite-venerie": [
+			"앵글로 프랑세 드 프티트 브느리"
+		],
+		"gonczy-polski": [
+			"폴리시 헌팅 도그"
+		],
+		"segugio-maremmano": [
+			"세구조 마렘마노"
+		],
+		"estonian-hound": [
+			"에스토니안 하운드"
+		],
+		"segugio-appennino": [
+			"세구조 델라페니노"
+		],
+		"sabueso-fino-colombiano": [
+			"콜롬비안 피노 하운드"
+		],
+		"american-english-coonhound": [
+			"아메리칸 잉글리시 쿤하운드"
+		],
+		"bluetick-coonhound": [
+			"블루틱 쿤하운드"
+		],
+		"redbone-coonhound": [
+			"레드본 쿤하운드"
+		],
+		"treeing-walker": [
+			"트리잉 워커 쿤하운드"
+		],
+		"plott-hound": [
+			"플롯 하운드"
+		],
+		"pointer": [
+			"잉글리시 포인터",
+			"포인터"
+		],
+		"english-setter": [
+			"잉글리시 세터"
+		],
+		"gordon-setter": [
+			"고든 세터"
+		],
+		"vizsla": [
+			"비즐라",
+			"헝가리안 비즐라"
+		],
+		"burgos-pointer": [
+			"부르고스 포인터"
+		],
+		"brittany": [
+			"브리트니",
+			"브리트니 스패니얼"
+		],
+		"german-wirehaired-pointer": [
+			"저먼 와이어헤어드 포인터"
+		],
+		"weimaraner": [
+			"바이마라너"
+		],
+		"small-munsterlander": [
+			"스몰 뮌스터랜더"
+		],
+		"blue-picardy-spaniel": [
+			"블루 피카르디 스패니얼"
+		],
+		"wirehaired-pointing-griffon": [
+			"와이어헤어드 포인팅 그리펀"
+		],
+		"picardy-spaniel": [
+			"피카르디 스패니얼"
+		],
+		"pont-audemer-spaniel": [
+			"퐁오드메르 스패니얼"
+		],
+		"braque-saint-germain": [
+			"브라크 생제르맹"
+		],
+		"german-longhaired-pointer": [
+			"저먼 롱헤어드 포인터"
+		],
+		"large-munsterlander": [
+			"라지 뮌스터랜더"
+		],
+		"german-shorthaired-pointer": [
+			"저먼 쇼트헤어드 포인터"
+		],
+		"irish-setter": [
+			"아이리시 세터"
+		],
+		"braque-francais": [
+			"브라크 프랑세"
+		],
+		"spinone": [
+			"스피노네 이탈리아노"
+		],
+		"french-spaniel": [
+			"프렌치 스패니얼"
+		],
+		"ariege-pointer": [
+			"아리에주 포인터"
+		],
+		"braque-bourbonnais": [
+			"브라크 뒤 부르보네"
+		],
+		"braque-auvergne": [
+			"브라크 도베르뉴"
+		],
+		"portuguese-pointer": [
+			"포르투갈 포인터"
+		],
+		"bracco-italiano": [
+			"브라코 이탈리아노"
+		],
+		"pudelpointer": [
+			"푸델포인터"
+		],
+		"stabyhoun": [
+			"스타베이혼"
+		],
+		"drentsche-patrijshond": [
+			"드렌츠 파트레이스혼트"
+		],
+		"german-roughhaired-pointer": [
+			"저먼 러프헤어드 포인터"
+		],
+		"wirehaired-vizsla": [
+			"와이어헤어드 비즐라"
+		],
+		"cesky-fousek": [
+			"체스키 포우세크"
+		],
+		"old-danish-pointer": [
+			"올드 데니시 포인터"
+		],
+		"slovak-roughhaired-pointer": [
+			"슬로바키안 러프헤어드 포인터"
+		],
+		"irish-red-white-setter": [
+			"아이리시 레드 앤드 화이트 세터"
+		],
+		"english-cocker": [
+			"잉글리시 코커 스패니얼"
+		],
+		"portuguese-water-dog": [
+			"포르투갈 워터 도그"
+		],
+		"german-spaniel": [
+			"저먼 스패니얼"
+		],
+		"barbet": [
+			"바르베"
+		],
+		"clumber-spaniel": [
+			"클럼버 스패니얼"
+		],
+		"curly-coated-retriever": [
+			"컬리 코티드 리트리버"
+		],
+		"golden-retriever": [
+			"골든 리트리버",
+			"골든"
+		],
+		"flat-coated-retriever": [
+			"플랫 코티드 리트리버"
+		],
+		"labrador": [
+			"래브라도 리트리버",
+			"래브라도"
+		],
+		"field-spaniel": [
+			"필드 스패니얼"
+		],
+		"irish-water-spaniel": [
+			"아이리시 워터 스패니얼"
+		],
+		"english-springer": [
+			"잉글리시 스프링어 스패니얼"
+		],
+		"welsh-springer": [
+			"웰시 스프링어 스패니얼"
+		],
+		"sussex-spaniel": [
+			"서식스 스패니얼"
+		],
+		"american-cocker": [
+			"아메리칸 코커 스패니얼"
+		],
+		"wetterhoun": [
+			"베테르훈"
+		],
+		"chesapeake": [
+			"체서피크 베이 리트리버"
+		],
+		"lagotto": [
+			"라고토 로마뇰로"
+		],
+		"american-water-spaniel": [
+			"아메리칸 워터 스패니얼"
+		],
+		"toller": [
+			"노바 스코셔 덕 톨링 리트리버",
+			"톨러"
+		],
+		"kooikerhondje": [
+			"코이커혼제"
+		],
+		"spanish-water-dog": [
+			"스패니시 워터 도그"
+		],
+		"boykin": [
+			"보이킨 스패니얼"
+		],
+		"maltese": [
+			"몰티즈",
+			"말티즈"
+		],
+		"papillon": [
+			"파피용"
+		],
+		"brussels-griffon": [
+			"브뤼셀 그리펀"
+		],
+		"griffon-belge": [
+			"벨지안 그리펀"
+		],
+		"petit-brabancon": [
+			"프티 브라바손"
+		],
+		"french-bulldog": [
+			"프렌치 불도그",
+			"프렌치 불독"
+		],
+		"king-charles-spaniel": [
+			"킹 찰스 스패니얼"
+		],
+		"cavalier": [
+			"캐벌리어 킹 찰스 스패니얼",
+			"캐벌리어"
+		],
+		"boston-terrier": [
+			"보스턴 테리어"
+		],
+		"poodle": [
+			"푸들"
+		],
+		"kromfohrlander": [
+			"크롬폴랜더"
+		],
+		"bolognese": [
+			"볼로네제"
+		],
+		"japanese-chin": [
+			"재패니즈 친",
+			"친"
+		],
+		"pekingese": [
+			"페키니즈"
+		],
+		"shih-tzu": [
+			"시추"
+		],
+		"tibetan-terrier": [
+			"티베탄 테리어"
+		],
+		"bichon-frise": [
+			"비숑 프리제",
+			"비숑"
+		],
+		"chihuahua": [
+			"치와와"
+		],
+		"lhasa-apso": [
+			"라사 압소"
+		],
+		"tibetan-spaniel": [
+			"티베탄 스패니얼"
+		],
+		"lowchen": [
+			"뢰헨"
+		],
+		"havanese": [
+			"하바니즈"
+		],
+		"pug": [
+			"퍼그"
+		],
+		"coton-de-tulear": [
+			"코통 드 툴레아르"
+		],
+		"chinese-crested": [
+			"차이니즈 크레스티드 도그"
+		],
+		"russian-toy": [
+			"러시안 토이"
+		],
+		"prague-ratter": [
+			"프라하 래터"
+		],
+		"bolonka": [
+			"러시안 츠베트나야 볼론카",
+			"볼론카"
+		],
+		"greyhound": [
+			"그레이하운드"
+		],
+		"irish-wolfhound": [
+			"아이리시 울프하운드"
+		],
+		"whippet": [
+			"휘핏"
+		],
+		"deerhound": [
+			"디어하운드",
+			"스코티시 디어하운드"
+		],
+		"sloughi": [
+			"슬루기"
+		],
+		"borzoi": [
+			"보르조이"
+		],
+		"italian-greyhound": [
+			"이탈리안 그레이하운드",
+			"이탈리안 그레이"
+		],
+		"afghan-hound": [
+			"아프간 하운드"
+		],
+		"magyar-agar": [
+			"헝가리안 그레이하운드"
+		],
+		"saluki": [
+			"살루키"
+		],
+		"galgo": [
+			"스패니시 그레이하운드",
+			"갈고"
+		],
+		"azawakh": [
+			"아자와크"
+		],
+		"polish-greyhound": [
+			"폴리시 그레이하운드"
+		],
+		"kazakh-tazy": [
+			"카자흐 타지"
+		],
+		"anatolian-shepherd": [
+			"아나톨리안 셰퍼드 도그"
+		],
+		"boerboel": [
+			"보어보얼"
+		],
+		"american-bulldog": [
+			"아메리칸 불도그"
+		],
+		"catahoula": [
+			"카타훌라 레오퍼드 도그"
+		]
+	},
+	"countries": {
+		"Belgium": "벨기에",
+		"Great Britain": "영국",
+		"France": "프랑스",
+		"Hungary": "헝가리",
+		"Spain": "스페인",
+		"Portugal": "포르투갈",
+		"Slovakia": "슬로바키아",
+		"Germany": "독일",
+		"Italy": "이탈리아",
+		"Netherlands": "네덜란드",
+		"Poland": "폴란드",
+		"Croatia": "크로아티아",
+		"Australia": "오스트레일리아",
+		"Russia": "러시아",
+		"Czechoslovakia": "체코슬로바키아",
+		"United States": "미국",
+		"Switzerland": "스위스",
+		"Romania": "루마니아",
+		"England": "잉글랜드",
+		"Czechia": "체코",
+		"Austria": "오스트리아",
+		"North Macedonia": "북마케도니아",
+		"Serbia": "세르비아",
+		"Canada": "캐나다",
+		"Brazil": "브라질",
+		"Tibet (China)": "티베트(중국)",
+		"Morocco": "모로코",
+		"Japan": "일본",
+		"Slovenia": "슬로베니아",
+		"Argentina": "아르헨티나",
+		"China": "중국",
+		"Denmark": "덴마크",
+		"Turkey": "튀르키예",
+		"Uruguay": "우루과이",
+		"Bosnia and Herzegovina": "보스니아 헤르체고비나",
+		"Sweden": "스웨덴",
+		"Ireland": "아일랜드",
+		"Central Africa": "중앙아프리카",
+		"Finland": "핀란드",
+		"Mexico": "멕시코",
+		"Norway": "노르웨이",
+		"Malta": "몰타",
+		"Israel": "이스라엘",
+		"Greenland": "그린란드",
+		"Iceland": "아이슬란드",
+		"Peru": "페루",
+		"South Korea": "대한민국",
+		"Thailand": "태국",
+		"Taiwan": "대만",
+		"Indonesia": "인도네시아",
+		"South Africa": "남아프리카 공화국",
+		"Greece": "그리스",
+		"Montenegro": "몬테네그로",
+		"Estonia": "에스토니아",
+		"Colombia": "콜롬비아",
+		"Mediterranean": "지중해",
+		"Cuba": "쿠바",
+		"Madagascar": "마다가스카르",
+		"Afghanistan": "아프가니스탄",
+		"Middle East": "중동",
+		"Mali": "말리",
+		"Kazakhstan": "카자흐스탄"
+	},
+	"notes": {
+		"groenendael": "장모의 검은 벨지안 셰퍼드. 온통 검은 털에 커다란 목도리털, 선 귀, 가늘고 우아한 머리.",
+		"tervuren": "장모의 황갈색 벨지안 셰퍼드. 털끝이 검은 마호가니색 털, 검은 마스크, 풍성한 목도리털.",
+		"malinois": "단모의 황갈색 벨지안 셰퍼드. 탄탄하고 정사각형에 다리가 길며, 검은 마스크와 선 귀. 저먼 셰퍼드보다 가볍고 등이 곧습니다.",
+		"laekenois": "강모의 벨지안 셰퍼드. 같은 날씬한 몸에 헝클어진 거친 황갈색 털과 수염 난 주둥이.",
+		"old-english-sheepdog": "털이 눈을 덮은 크고 덥수룩한 회색과 흰색의 개. 서양배 모양의 몸으로 어깨보다 엉덩이가 높습니다.",
+		"cardigan-corgi": "여우처럼 긴 꼬리와 크고 둥근 귀를 가진 길고 낮은 코기. 블루 멀이나 호피 무늬가 많습니다.",
+		"pembroke-corgi": "뾰족한 선 귀의 다리 짧은 적백색 목양견. 대개 꼬리가 없습니다. 카디건은 꼬리가 깁니다.",
+		"beauceron": "탄색 '빨간 양말'과 뒷다리의 이중 늑대발톱이 있는 블랙 탄의 대형 프랑스 목양견.",
+		"komondor": "머리부터 꼬리까지 펠트처럼 엉긴 긴 코드 털로 덮인 거대한 흰 경비견. 걸어 다니는 대걸레 같습니다.",
+		"kuvasz": "물결치는 털과 어두운 눈의 쐐기형 머리를 가진, 온통 흰 대형 헝가리 경비견.",
+		"puli": "코드 털을 가진 중형 헝가리 목양견. 대개 검은색이며, 흰 코몬도르보다 훨씬 작습니다.",
+		"pumi": "곱슬털과 긴 머리, 끝이 접힌 선 귀를 가진 헝가리 목양견.",
+		"schipperke": "여우 같은 얼굴, 선 귀, 풍성한 목도리털 때문에 앞쪽이 뒤쪽보다 커 보이는 작고 검은 벨기에 개.",
+		"catalan-sheepdog": "여러 색이 섞인 황갈색과 회색 털에 얼굴에도 긴 털이 난, 카탈루냐의 덥수룩한 중형 목양견.",
+		"shetland-sheepdog": "작은 러프 콜리처럼 생겼습니다. 긴 이중모, 갈기, 끝이 접힌 귀, 섬세한 쐐기형 머리.",
+		"portuguese-sheepdog": "수염 난 원숭이 같은 얼굴의 덥수룩한 중형 목양견. 황갈색, 회색, 검은색.",
+		"briard": "길고 살짝 물결치는 털, 눈을 덮는 앞머리, 뒷다리의 이중 늑대발톱을 가진 대형 프랑스 목양견.",
+		"pyrenean-shepherd": "가장 작은 프랑스 목양견. 날씬하고 활발하며, 헝클어진 털과 삼각형 얼굴(장모형과 얼굴이 매끈한 형).",
+		"slovak-cuvac": "흰 슬로바키아 산악견. 짙고 물결치는 털을 가진 더 가벼운 쿠바스 같습니다.",
+		"rough-collie": "길게 흘러내리는 털, 풍성한 갈기, 길고 매끈한 쐐기형 머리의 대형 콜리(래시). 셸티보다 큽니다.",
+		"german-shepherd": "선 귀에 등이 뒤로 기운 대형 목양견. 대개 블랙 탄에 안장 무늬. 말리노이즈보다 몸이 길고 깊습니다.",
+		"bouvier-des-ardennes": "강모의 벨기에 목축견. 부비에 데 플랑드르보다 덥수룩하고 작으며, 꼬리가 없는 경우가 많습니다.",
+		"berger-picard": "거친 황갈색이나 호피 무늬 털, 큰 선 귀, J자 꼬리를 가진 날씬한 프랑스 목양견.",
+		"bouvier-des-flandres": "거친 털, 짙은 턱수염과 콧수염, 다듬은 듯한 각진 머리의 크고 다부진 목축견.",
+		"bergamasco": "회색 털이 둥근 코드가 아니라 납작하게 엉긴 판을 이루는 대형 이탈리아 목양견.",
+		"maremma": "거친 털, 곰 같은 머리, 목둘레 갈기를 가진 흰 대형 이탈리아 가축 경비견.",
+		"dutch-shepherd": "말리노이즈와 같은 체형이지만 늘 호피 무늬(금색이나 은색). 단모, 장모, 강모가 있습니다.",
+		"mudi": "물결치는 털, 짧은 주둥이, 선 귀의 헝가리 목양견. 멀, 검은색, 갈색이 많습니다.",
+		"polish-lowland-sheepdog": "털이 눈을 덮은 중형의 다부진 덥수룩한 목양견. 작은 비어디드 콜리 같습니다.",
+		"tatra-shepherd": "짙은 털, 어두운 눈, 갈기를 가진 흰 대형 폴란드 산악견.",
+		"bearded-collie": "등에서 가르마가 갈리는 긴 털, 턱수염, 밝고 기민한 표정의 날씬하고 몸이 긴 덥수룩한 목양견.",
+		"croatian-sheepdog": "몸통은 물결치거나 곱슬한 털, 얼굴은 짧은 털인 중형의 검은 목양견.",
+		"australian-cattle-dog": "청색이나 적색 얼룩 털, 한쪽 또는 양쪽 눈의 마스크, 선 귀의 근육질에 다부진 목축견.",
+		"australian-kelpie": "선 귀에 여우를 닮은 날씬한 호주 목양견. 검은색, 적색, 탄색의 짧은 털.",
+		"smooth-collie": "러프 콜리와 같은 체형과 머리에 털만 짧고 촘촘합니다.",
+		"border-collie": "중형의 운동 능력이 뛰어난 목양견. 대개 흑백이며, 몸을 낮추고 노려보는 눈빛과 반쯤 선 귀.",
+		"saarloos-wolfdog": "옅은 노란 눈과 늑대 같은 회색이나 붉은 털을 가진, 늑대를 닮은 키 크고 호리호리한 개.",
+		"schapendoes": "길고 마른 덥수룩한 털과 높이 든 장식털 꼬리를 가진 중형 네덜란드 목양견.",
+		"majorca-shepherd": "긴 머리에 단모나 장모인, 온통 검고 날씬한 대형 스페인 목양견.",
+		"south-russian-shepherd": "눈을 가리는 길고 흰 덥수룩한 털에 덮인 거대한 러시아 경비견.",
+		"czechoslovakian-wolfdog": "늑대와 저먼 셰퍼드의 교배. 늑대 같은 회색에 옅은 마스크, 호박색 눈, 짧은 선 귀.",
+		"australian-shepherd": "중형 목양견. 블루 멀이나 레드 멀이 많고, 구릿빛과 흰 반점, 풍성한 털, 짧거나 단미한 꼬리.",
+		"white-swiss-shepherd": "저먼 셰퍼드와 같은 체형이지만 순백이고 등이 더 곧습니다.",
+		"mioritic-shepherd": "흰색이나 옅은 회색의 덥수룩한 대형 루마니아 경비견. 짧은 꼬리가 없는 거대한 올드 잉글리시 시프도그 같습니다.",
+		"carpathian-shepherd": "짙은 털에 몸통은 더 밝은 황갈 회색인, 늑대색의 대형 루마니아 가축 경비견.",
+		"stumpy-tail-cattle-dog": "타고난 짧은 꼬리를 가진, 다리가 더 긴 오스트레일리안 캐틀 도그 같은 개. 청색이나 적색 얼룩.",
+		"lancashire-heeler": "선 귀의 작고 몸이 긴 블랙 탄 목축견. 코기 다리를 단 아주 작은 맨체스터 테리어 같습니다.",
+		"bohemian-shepherd": "긴 블랙 탄 털, 목도리털, 작은 선 귀를 가진 중형 체코 목양견.",
+		"mini-american-shepherd": "작게 만든 오스트레일리안 셰퍼드. 같은 멀 털, 구릿빛 반점, 짧은 꼬리에 크기는 약 3분의 2.",
+		"austrian-pinscher": "노란색이나 적색에 흰 반점, 넓은 머리, 로즈 이어를 가진 튼튼한 중형 농장견.",
+		"dobermann": "매끈하고 정사각형에 근육질. 검은색(또는 갈색)에 눈 위, 주둥이, 가슴에 녹슨 빛 반점.",
+		"giant-schnauzer": "가장 큰 슈나우저. 검은색이나 페퍼 앤드 솔트로, 크고 힘센 몸에 턱수염과 눈썹.",
+		"standard-schnauzer": "원조인 중형 슈나우저. 페퍼 앤드 솔트나 검은색의 뻣뻣한 털, 덥수룩한 눈썹과 턱수염.",
+		"miniature-schnauzer": "턱수염, 눈썹, 뻣뻣한 털의 작은 슈나우저. 페퍼 앤드 솔트, 블랙 앤드 실버, 흰색이 많습니다.",
+		"german-pinscher": "블랙 앤드 레드나 레드인 중형 단모견. 작은 도베르만 같습니다.",
+		"miniature-pinscher": "발을 높이 들어 걷는, 매끈한 적색이나 블랙 탄 털의 아주 작은 개. 닮았지만 작은 도베르만은 아닙니다.",
+		"affenpinscher": "원숭이 같은 얼굴의 아주 작은 검은 개. 덥수룩한 눈썹, 짧은 주둥이, 거친 털.",
+		"dutch-smoushond": "거칠고 헝클어진 털, 턱수염, 콧수염을 가진 작은 노란 개. 밀짚색 테리어 같습니다.",
+		"black-russian-terrier": "굵고 물결치는 털과 턱수염을 가진 거대한 검은 개. 자이언트 슈나우저 같은 체형.",
+		"sharplaninac": "짙은 철회색 털에 등이 더 어두운 발칸의 대형 가축 경비견.",
+		"bernese": "장모의 대형 삼색견. 검은색에 탄색, 흰 블레이즈와 가슴. 스위스 마운틴 도그 중 유일한 장모종.",
+		"appenzeller": "꼬리를 등 위로 단단히 만 중형 단모 스위스 삼색견.",
+		"entlebucher": "가장 작은 스위스 삼색견. 단모에 다부지며, 타고난 짧은 꼬리가 많습니다.",
+		"newfoundland": "거대하고 무거운 수난 구조견. 대개 검은색(갈색이나 흑백도 있음)이며, 넓은 머리와 짙고 기름진 털.",
+		"greater-swiss": "가장 큰 스위스 삼색견이며 단모. 털이 짧고 더 근육질인 버니즈 같습니다.",
+		"st-bernard": "큰 머리와 어두운 마스크를 가진 육중한 적백색 산악견. 단모와 장모가 있습니다.",
+		"spanish-mastiff": "늘어진 피부와 깊은 목살을 가진 거대한 스페인 가축 경비견. 대개 황갈색, 호피 무늬, 늑대 회색.",
+		"pyrenean-mastiff": "머리에 크고 선명한 반점이 있고 스패니시 마스티프보다 털이 긴 거대한 흰 마스티프.",
+		"rafeiro-alentejo": "곰 같은 머리의 대형 포르투갈 마스티프. 대개 검은색, 늑대 회색, 황갈색에 흰색.",
+		"dogue-de-bordeaux": "거대하고 주름진 머리, 아래턱이 나온 짧은 주둥이, 검은 마스크가 없는 육중한 붉은 황갈색 마스티프.",
+		"pyrenean-mountain-dog": "짙은 털의 거대하고 위엄 있는 흰 개. 머리에 오소리색이나 회색 반점이 많고, 뒷다리에 이중 늑대발톱.",
+		"boxer": "정사각형에 근육질. 황갈색이나 호피 무늬에 검은 마스크, 짧고 들린 주둥이에 아래턱이 나와 있습니다.",
+		"leonberger": "사자 같은 갈기와 검은 마스크를 가진 금색에서 적색의 거대한 개.",
+		"rottweiler": "뺨, 주둥이, 가슴, 다리에 선명한 녹슨 빛 반점이 있는 힘센 검은 개. 머리가 넓습니다.",
+		"bulldog": "낮고 넓고 무거우며, 납작한 얼굴, 크고 주름진 머리, 아래턱이 나온 입, 로즈 이어.",
+		"bullmastiff": "검은 마스크와 각지고 주름진 머리를 가진 황갈색, 적색, 호피 무늬의 힘센 경비견. 마스티프보다 다리가 짧고 다부집니다.",
+		"castro-laboreiro": "늑대색의 날씬한 포르투갈 산악견. 어두운 호피 무늬에 더 어두운 마스크.",
+		"estrela-mountain-dog": "황갈색이나 늑대 회색에 어두운 마스크, 장모나 단모, 끝이 갈고리처럼 굽은 꼬리의 대형 포르투갈 경비견.",
+		"hovawart": "검은색, 블랙 앤드 골드, 금발의 장모 독일 경비견. 머리가 긴 더 날씬한 골든 리트리버 같습니다. 블랙 앤드 골드가 대표적인 털색입니다.",
+		"neapolitan-mastiff": "늘어진 주름과 접힌 살로 덮인 거대한 마스티프. 대개 회색(블루), 검은색, 마호가니색.",
+		"fila-brasileiro": "늘어진 피부, 목살, 늘어진 귀, 어깨보다 엉덩이가 높은 등을 가진 대형 브라질 마스티프.",
+		"landseer": "검은 반점이 있는 거대한 흰 개. 뉴펀들랜드와 같은 체형이지만 더 크고 가볍습니다.",
+		"tibetan-mastiff": "사자 같은 갈기와 등 위로 만 꼬리를 가진 육중한 개. 블랙 탄, 금색, 적색이 많습니다.",
+		"great-dane": "길고 직사각형인 머리의 거대하고 우아한 개. 황갈색, 호피 무늬, 블루, 검은색, 할리퀸, 멀.",
+		"aidi": "짙은 털, 풍성한 꼬리, 곰 같은 머리의 모로코 산악견. 대개 흰색이나 황갈색.",
+		"ca-de-bou": "넓은 머리, 로즈 이어, 검은 마스크의 중대형 스페인 몰로서. 황갈색이나 호피 무늬.",
+		"tosa": "넓은 머리와 작게 늘어진 귀의 대형 일본 투견. 대개 붉은 황갈색.",
+		"mastiff": "가장 무거운 견종 중 하나. 살구색, 황갈색, 호피 무늬에 검은 마스크와 귀, 넓고 각진 머리.",
+		"karst-shepherd": "짙은 철회색 털에 등이 더 어둡고 어두운 마스크를 가진 슬로베니아 가축 경비견.",
+		"dogo-argentino": "단모에 머리가 힘센, 온통 흰 대형 근육질 사냥개.",
+		"shar-pei": "깊은 주름으로 덮인 중형견. '하마' 같은 주둥이, 아주 작은 귀, 청흑색 혀.",
+		"broholmer": "검은 마스크의 노란색(또는 검은색) 대형 덴마크 마스티프. 잉글리시 마스티프보다 가볍습니다.",
+		"caucasian-shepherd": "곰처럼 짙은 털의 거대하고 무거운 경비견. 회색, 황갈색, 적색에 어두운 마스크가 많습니다.",
+		"kangal": "짧고 촘촘한 옅은 황갈색 털, 검은 마스크와 귀, 말린 꼬리의 대형 튀르키예 경비견.",
+		"central-asian-shepherd": "넓은 머리, 단이한 경우가 많은 귀, 다양한 색의 단모나 중모를 가진 육중한 가축 경비견.",
+		"saint-miguel-cattle-dog": "아조레스 제도의 근육질 목축견. 거의 늘 호피 무늬이며 머리가 넓고 단이한 경우가 많습니다.",
+		"cane-corso": "운동 능력이 뛰어난 대형 이탈리아 마스티프. 검은색, 회색, 황갈색이며 머리가 넓고 나폴리탄보다 늘어진 피부가 적습니다.",
+		"presa-canario": "카나리아 제도의 힘센 몰로서. 황갈색이나 호피 무늬에 검은 마스크, 크고 각진 머리.",
+		"cimarron-uruguayo": "호피 무늬나 황갈색에 검은 마스크, 짧은 털, 중간 크기의 마스티프형 머리를 가진 근육질 우루과이 개.",
+		"bosnian-shepherd": "길고 짙은 털의 대형 발칸 산악견. 대부분 흰색에 색 반점이 있고, 깃털 같은 꼬리.",
+		"danish-swedish-farmdog": "검은색, 탄색, 갈색 반점이 있는 작고 다부진 흰 개. 튼튼한 잭 러셀 같습니다.",
+		"bucovina-shepherd": "짙은 털의 거대한 루마니아 경비견. 흰색이나 옅은 색에 검은색이나 회색 반점.",
+		"transmontano-mastiff": "짙은 털의 대형 포르투갈 가축 경비견. 늑대색이나 얼룩이 많고 어두운 마스크.",
+		"continental-bulldog": "숨쉬기 편하게 개량한 스위스 불도그. 잉글리시 불도그보다 주둥이와 다리가 길고 주름이 적습니다.",
+		"romanian-raven-shepherd": "짙은 털의 대형 루마니아 목양견. 검은색이나 블랙 탄.",
+		"campeiro-bulldog": "큰 머리, 황갈색이나 호피 무늬 털, 잉글리시 불도그보다 긴 주둥이의 브라질 목축용 불도그.",
+		"kerry-blue": "부드럽고 물결치는 청회색 털(강아지 때는 검은색)과 긴 턱수염의 중형 테리어.",
+		"cairn-terrier": "여우 같은 얼굴과 작은 선 귀, 밀색, 적색, 회색, 호피 무늬의 비바람에 강한 털을 가진 덥수룩한 작은 스코틀랜드 테리어(『오즈의 마법사』의 토토).",
+		"airedale": "가장 큰 테리어. 검은 안장 무늬의 탄색, 뻣뻣한 털, 긴 턱수염, 작은 접힌 귀.",
+		"australian-terrier": "부드러운 앞머리와 목둘레의 긴 털 목도리를 가진, 블루 탄이나 적색의 작고 몸이 긴 테리어.",
+		"bedlington": "어린양처럼 생겼습니다. 스톱이 없는 서양배 모양 머리, 부드러운 곱슬털, 앞머리 장식털, 아치형 등.",
+		"border-terrier": "수달 같은 머리, 뻣뻣한 털(적색, 그리즐 앤드 탄, 블루 앤드 탄), 작게 늘어진 귀의 소박한 작은 작업용 테리어.",
+		"bull-terrier": "독특한 달걀형 머리, 작은 삼각형 눈, 이마에서 코까지 스톱이 없는 근육질 테리어.",
+		"smooth-fox-terrier": "탄색이나 검은 반점이 있는 대부분 흰 정사각형 테리어. 평평한 두개골과 V자로 접힌 귀. 짧고 매끈한 털.",
+		"english-toy-terrier": "촛불 모양의 선 귀를 가진 아주 작은 매끈한 블랙 탄 테리어. 맨체스터 테리어의 축소판.",
+		"wheaten-terrier": "익은 밀 색의 부드럽고 비단 같은 물결치는 털이 눈까지 덮는 중형 아일랜드 테리어.",
+		"lakeland-terrier": "턱수염이 있는 작고 정사각형인 강모 테리어. 블랙 탄이나 적색이 많습니다. 작은 웰시나 에어데일 같습니다.",
+		"manchester-terrier": "선명한 탄색, 긴 쐐기형 머리, 단추 귀나 선 귀를 가진 매끈한 블랙 탄 테리어.",
+		"norwich-terrier": "가장 작은 작업용 테리어 중 하나. 강모에 적색, 밀색, 블랙 탄, 그리즐이며 선 귀.",
+		"scottish-terrier": "긴 머리, 큰 턱수염, 눈썹, 선 귀를 가진 다리 짧은 검은(또는 밀색, 호피 무늬) 테리어.",
+		"sealyham": "긴 머리, 짙은 턱수염, 접힌 귀를 가진 다리 짧고 대부분 흰 테리어.",
+		"skye-terrier": "땅까지, 그리고 얼굴 위로 늘어지는 길고 곧은 털과 장식털 귀를 가진 길고 낮은 테리어.",
+		"staffordshire-bull-terrier": "넓은 머리, 두드러진 볼, 짧은 털의 다부지고 근육질인 테리어. 아메리칸 스태퍼드셔 테리어보다 작고 다리가 짧습니다.",
+		"welsh-terrier": "턱수염이 있는 정사각형의 블랙 탄 강모 테리어. 작은 에어데일 같습니다.",
+		"west-highland": "국화처럼 둥근 머리, 선 귀, 뻣뻣한 털의 작은 흰 테리어.",
+		"yorkshire-terrier": "길고 비단 같은 스틸 블루와 탄색 털을 가진 아주 작은 테리어. 머리털을 묶는 경우가 많습니다.",
+		"german-hunting-terrier": "턱 힘이 센 다부진 블랙 탄 작업용 테리어. 강모나 단모.",
+		"irish-terrier": "턱수염과 접힌 귀를 가진, 다리가 길고 온통 붉은 강모 테리어. 에어데일이나 웰시보다 몸이 깁니다.",
+		"dandie-dinmont": "비단 같은 앞머리 아래 크고 둥근 머리, 큰 눈, 굽은 등을 가진 길고 낮은 테리어. 페퍼나 머스터드.",
+		"wire-fox-terrier": "탄색이나 검은 반점이 있는 대부분 흰 정사각형 테리어. 촘촘하고 뻣뻣한 털과 턱수염.",
+		"australian-silky": "등에서 가르마가 갈리는 비단 같은 털의 블루 탄 토이 테리어. 요키보다 짧고 땅에 닿지 않습니다.",
+		"cesky-terrier": "부드럽고 물결치는 털, 눈썹, 턱수염의 길고 낮은 회색 테리어. 슈나우저처럼 다듬습니다.",
+		"japanese-terrier": "검은 머리와 검은색이나 탄색 반점이 있는 대부분 흰 작은 단모 테리어.",
+		"norfolk-terrier": "노리치와 같지만 귀가 접혀(늘어져) 있습니다. 작은 강모에 적색, 밀색, 블랙 탄, 그리즐.",
+		"american-staffordshire": "넓은 머리와 강한 턱의 근육질에 땅딸막한 테리어. 스태퍼드셔 불 테리어보다 크고 무겁습니다.",
+		"glen-of-imaal": "앞다리가 휜 길고 낮은 아일랜드 테리어. 거친 밀색이나 블루 브린들 털, 로즈 이어나 반쯤 선 귀.",
+		"parson-russell": "잭 러셀의 다리가 길고 정사각형인 형. 대부분 흰색에 탄색이나 검은색이며, 다리 길이가 몸통 길이와 같습니다.",
+		"brazilian-terrier": "작고 매끈한 삼색 테리어(흰색에 검은색과 탄색). 잭 러셀보다 가볍고 다리가 깁니다.",
+		"jack-russell": "흰색에 탄색이나 검은색인 작은 테리어. 키보다 몸이 길고, 스무스, 브로큰, 러프 털.",
+		"miniature-bull-terrier": "작은 불 테리어. 다부진 몸에 같은 달걀형 머리와 삼각형 눈.",
+		"valencian-terrier": "큰 선 귀를 가진 발렌시아의 작고 매끈한 삼색 쥐잡이 개. 가벼운 잭 러셀 같습니다.",
+		"andalusian-terrier": "삼색 머리와 큰 선 귀를 가진 작고 매끈한 흰 테리어. 헤레스의 셰리 와인 저장고 출신.",
+		"american-hairless-terrier": "랫 테리어 체형의 작은 개. 털이 없거나(피부에 반점이 많음) 아주 짧은 털.",
+		"biewer": "흰색, 검은색, 탄색의 요키. 아주 작고 길게 가르마 탄 비단 같은 털.",
+		"rat-terrier": "매끈하고 다부진 파티 컬러 테리어(흰색에 검은색, 탄색, 적색). 선 귀나 끝이 접힌 귀.",
+		"teddy-roosevelt-terrier": "랫 테리어의 다리 짧은 사촌. 매끈한 파티 컬러 털에 키보다 몸이 깁니다.",
+		"toy-fox-terrier": "흰 몸통과 블랙 탄이나 탄색 머리, 큰 선 귀를 가진 아주 작은 매끈한 테리어.",
+		"pit-bull": "넓은 머리와 짧은 털의 근육질에 운동 능력이 뛰어난 불 테리어. 아메리칸 불리보다 날씬하고 다리가 깁니다.",
+		"american-bully": "크고 육중한 머리를 가진 아주 넓고 근육이 두꺼운 불 계열 견종. 핏불보다 낮고 넓습니다.",
+		"patterdale": "잉글랜드 북부 구릉지의 다부진 작업용 테리어. 대개 단색의 검은색이나 간색이며, 스무스나 브로큰 털.",
+		"dachshund": "아주 긴 몸통에 아주 짧은 다리, 길게 늘어진 귀. 단모, 장모, 강모가 있고 스탠더드와 미니어처가 있습니다.",
+		"swedish-vallhund": "회색 코기 같은 낮고 튼튼한 스피츠. 늑대 회색 털, 하네스 같은 밝은 무늬, 선 귀.",
+		"jamthund": "뺨, 목, 다리에 크림색 '스웨덴 반점'이 있는 회색의 대형 스웨덴 엘크 사냥 스피츠. 노르웨지안 엘크하운드보다 큽니다.",
+		"basenji": "주름진 이마, 선 귀, 단단히 만 꼬리의 작은 단모 아프리카 사냥개. 짖는 대신 요들 같은 소리를 냅니다.",
+		"karelian-bear-dog": "머리, 가슴, 다리에 선명한 흰 반점이 있는 검은 중형 핀란드 스피츠.",
+		"finnish-spitz": "풍성하게 말린 꼬리와 뾰족한 선 귀를 가진 여우색 붉은 스피츠. 여우와 아주 닮았습니다.",
+		"ibizan-hound": "거대한 선 귀를 가진, 키 크고 날씬한 사슴 같은 개. 적백색이며 단모나 강모.",
+		"portuguese-podengo": "삼각형 선 귀와 쐐기형 머리를 가진 포르투갈의 원시 사냥개. 세 가지 크기에 단모나 강모.",
+		"keeshond": "풍성한 갈기와 눈 주위의 어두운 '안경'을 가진 중형 늑대 회색 스피츠.",
+		"pomeranian": "가장 작은 스피츠. 여우 같은 얼굴, 아주 작은 귀, 등 위의 꼬리를 가진 폭신한 털 뭉치(주황색이 많음).",
+		"german-spitz": "포메라니안보다 큰, 흰색, 검은색, 주황색의 폭신한 스피츠. 목도리털과 등 위로 만 꼬리.",
+		"swedish-lapphund": "라플란드의 중형 스피츠. 대개 단색의 검은색이나 갈색이며, 짙은 털과 말린 꼬리.",
+		"finnish-lapphund": "아주 짙은 털과 부드러운 표정의 중형 라플란드 목양견. 안경 무늬와 두 가지 색 반점이 많습니다.",
+		"volpino": "뾰족한 여우 같은 주둥이와 풍성한 털의 작은 이탈리아 스피츠. 대개 흰색(또는 적색).",
+		"cirneco": "큰 선 귀를 가진 탄색의 작고 날씬한 시칠리아 사냥개. 파라오 하운드의 소형판.",
+		"chow-chow": "사자 같은 갈기, 찌푸린 표정, 작은 귀, 청흑색 혀, 곧은 뒷다리의 다부진 개.",
+		"canadian-eskimo-dog": "어떤 색이든 있는 짙은 털, 쐐기형 머리, 크게 말린 꼬리의 힘센 북극 썰매견.",
+		"samoyed": "'사모예드 미소'(올라간 입꼬리), 어두운 눈, 말린 꼬리의 폭신한 흰 썰매견.",
+		"xoloitzcuintle": "멕시코의 털 없는 개. 매끈하고 어두운 피부, 큰 박쥐 귀, 털은 많아야 한 줌. 털 있는 종류도 있습니다. 세 가지 크기.",
+		"norwegian-buhund": "단단히 만 꼬리와 선 귀의, 밀색이나 검은색 중형 노르웨이 농장 스피츠.",
+		"norwegian-elkhound": "더 어두운 안장 무늬, 검은 주둥이, 단단히 만 꼬리의 정사각형 회색 스피츠.",
+		"alaskan-malamute": "등 위에 얹은 풍성한 꼬리, 갈색 눈, 얼굴의 모자나 마스크 무늬를 가진 크고 무거운 썰매견. 허스키보다 큽니다.",
+		"pharaoh-hound": "큰 선 귀와 호박색 눈의 우아한 탄 레드 개. '얼굴을 붉힙니다'(코와 귀가 분홍색이 됨).",
+		"akita": "대형 일본 스피츠. 대개 적색, 참깨색, 흰색에 흰 '우라지로' 무늬, 작은 눈, 말린 꼬리. 아메리칸 아키타보다 가볍고 여우를 닮았습니다.",
+		"shiba-inu": "여우를 닮은 작은 일본 스피츠. 대개 적색에 흰 우라지로 무늬이며 말린 꼬리.",
+		"hokkaido": "튼튼하고 털이 짙은 중형 일본 스피츠. 적색, 흰색, 블랙 탄, 호피 무늬가 많고 눈이 작습니다.",
+		"japanese-spitz": "뾰족한 얼굴, 몸에서 뜬 짙은 털, 풍성한 꼬리의 작은 순백 스피츠.",
+		"lundehund": "발마다 발가락이 여섯 개이고 귀를 닫을 수 있는 작은 적백색 스피츠. 퍼핀을 잡으러 절벽을 오르도록 생겼습니다.",
+		"black-norwegian-elkhound": "단단히 만 꼬리의, 더 작고 온통 검은 노르웨지안 엘크하운드.",
+		"siberian-husky": "중형 썰매견. 파란 눈이나 짝짝이 눈이 많고, 얼굴 마스크와 솔 같은 꼬리. 맬러뮤트보다 가볍고 작습니다.",
+		"canaan-dog": "쐐기형 머리, 낮게 붙은 선 귀, 솔 같은 꼬리를 가진 중동의 중형 원시견. 모래색이나 흰색이 많습니다.",
+		"greenland-dog": "어떤 색이든 있는 짙은 털과 작은 삼각형 귀의 힘센 북극 썰매견.",
+		"norrbottenspets": "노란색이나 적색 반점이 있는 흰 작은 스웨덴 사냥 스피츠. 선 귀와 말린 꼬리.",
+		"lapponian-herder": "핀란드의 순록 목축견. 피니시 라프훈트보다 덜 폭신하고 다리가 긴 스피츠로, 대개 블랙 탄.",
+		"icelandic-sheepdog": "짙은 털, 이중 늑대발톱, 말린 꼬리의 중형 북유럽 스피츠. 탄색이나 초콜릿색에 흰색이 많습니다.",
+		"eurasier": "차우차우, 키스혼드, 사모예드로 만든 중형 독일 스피츠. 황갈색, 늑대 회색, 적색이며 차분한 표정.",
+		"russo-european-laika": "선 귀와 말린 꼬리의 중형 러시아 사냥 스피츠. 대개 흑백.",
+		"east-siberian-laika": "다양한 털색의 대형 시베리아 사냥 스피츠. 웨스트 시베리안 라이카보다 뼈대가 굵습니다.",
+		"west-siberian-laika": "늑대를 닮은 시베리아 사냥 스피츠. 흰색이나 흰 회색이 많고, 날카로운 선 귀와 말린 꼬리.",
+		"peruvian-hairless": "머리에 털 한 줌이 있는 날씬하고 우아한 털 없는 개. 피부가 어두운 경우도 있습니다. 세 가지 크기.",
+		"kai-ken": "중형 일본 스피츠. 늘 호피 무늬(흑호, 적호, 중호)이며 말린 꼬리나 낫 모양 꼬리.",
+		"kishu": "작은 선 귀와 말린 꼬리의 중형 일본 스피츠. 대개 흰색.",
+		"shikoku": "늑대 같은 얼굴의 중형 일본 스피츠. 대개 참깨색(털끝이 검은 적색).",
+		"podenco-canario": "큰 선 귀를 가진 카나리아 제도의 날씬한 탄백색 개. 크기는 이비전 하운드와 파라오 하운드 사이.",
+		"jindo": "말린 꼬리나 낫 모양 꼬리와 선 귀의 중형 한국 스피츠. 대개 흰색이나 황색.",
+		"thai-ridgeback": "등뼈를 따라 털이 거꾸로 자란 능선이 있는 중형 단모견. 블루, 적색, 검은색이 많습니다.",
+		"american-akita": "더 무겁고 곰 같은 머리. 검은 마스크와 모든 털색이 허용됩니다. AKC가 말하는 아키타.",
+		"taiwan-dog": "선 귀와 낫 모양 꼬리의 날씬한 단모 중형 사냥개. 검은색, 호피 무늬, 황갈색이 많습니다.",
+		"thai-bangkaew": "풍성한 목도리털과 깃털 같은 꼬리를 가진, 흰색에 반점이 있는 중형 태국 스피츠.",
+		"kintamani": "풍성한 목도리털과 말린 꼬리의 발리섬 스피츠형 개. 대개 흰색.",
+		"yakutian-laika": "야쿠티아의 스피츠형 썰매견. 대개 흰색에 검은색이나 갈색 반점이며, 파란 눈이 많습니다.",
+		"american-eskimo": "검은 색소와 사자 같은 목도리털의 희고 폭신한 스피츠. 토이, 미니어처, 스탠더드가 있습니다.",
+		"chinook": "미국 썰매견. 황갈색(꿀색에서 붉은 금색)에 주둥이와 귀 가장자리가 어둡습니다. 스피츠처럼 말린 꼬리는 없습니다.",
+		"alaskan-klee-kai": "작은 시베리안 허스키처럼 생겼습니다. 같은 마스크에 파란 눈이 많고, 크기는 3분의 1.",
+		"carolina-dog": "큰 선 귀와 낚싯바늘 같은 꼬리를 가진, 딩고를 닮은 중형 생강색 개.",
+		"griffon-nivernais": "거칠고 헝클어진 늑대 회색이나 회황갈색 털과 긴 머리의, 날씬하고 덥수룩한 프랑스 후각 하운드.",
+		"briquet-griffon-vendeen": "거친 털과 긴 귀의 덥수룩한 중형 방데 하운드. 크기는 그랑 그리퐁과 바세 사이.",
+		"ariegeois": "흰색에 검은 반점과 탄색의 우아한 프랑스 하운드. 가스콩 생통주아보다 섬세하고 가볍습니다.",
+		"gascon-saintongeois": "흰색에 검은 반점과 검은 점박이, 뺨과 눈 위에 탄색이 있는 키 큰 프랑스 무리 사냥 하운드.",
+		"grand-bleu-de-gascogne": "청색 점박이 털(흰 바탕에 검은 점), 검은 반점, 탄색 눈썹, 아주 긴 귀를 가진 크고 장엄한 하운드.",
+		"poitevin": "키 크고 날씬하고 빠른 프랑스 하운드. 검은 안장의 삼색이나 오렌지와 흰색이며, 길고 좁은 머리.",
+		"billy": "오렌지나 레몬색 반점이 있는 흰색이나 카페오레색의 크고 밝은 프랑스 하운드. 운동 능력이 매우 뛰어납니다.",
+		"artois-hound": "황갈색 '산토끼색' 머리와 검은 망토 무늬의 다부진 중형 삼색 프랑스 하운드.",
+		"porcelaine": "도자기처럼 빛나는 흰색에 둥근 오렌지색 점, 특히 귀에 점이 있는 프랑스 하운드.",
+		"petit-bleu-de-gascogne": "작은 그랑 블뢰. 검은 반점이 있는 청색 점박이 털, 탄색 눈썹, 길게 접힌 귀.",
+		"griffon-bleu-de-gascogne": "강모의 가스코뉴 하운드. 청색 점박이에 검은 반점, 턱수염과 덥수룩한 눈썹.",
+		"gbgv": "더 크고 다리가 긴 PBGV 같은, 길고 낮고 덥수룩한 하운드. 긴 꼬리를 칼처럼 세웁니다.",
+		"basset-artesien-normand": "길고 낮은 단모의 프랑스 바세. 삼색이나 황갈색과 흰색이며, 바셋 하운드보다 가볍고 주름이 적습니다.",
+		"basset-bleu-de-gascogne": "가스코뉴 하운드의 청색 점박이 털과 탄색 눈썹을 가진 길고 낮은 하운드.",
+		"basset-fauve": "강모에 황갈색이나 적색인 브르타뉴의 작은 바세. 다른 바세보다 날렵하고 가볍습니다.",
+		"finnish-hound": "삼색 핀란드 하운드. 검은 안장, 탄색 머리와 다리, 흰 블레이즈, 가슴, 발.",
+		"polish-hound": "늘어진 입술, 긴 귀, 깊은 가슴의 무거운 블랙 탄 폴란드 하운드.",
+		"swiss-hound": "아주 긴 접힌 귀를 가진 머리가 긴 스위스 하운드. 주(칸톤)에 따라 삼색, 블랙 탄, 청색 점박이, 흰색과 오렌지.",
+		"small-swiss-hound": "다리 짧은 스위스 하운드. 같은 긴 귀와 같은 네 가지 털색.",
+		"styrian-hound": "거친 적색이나 황갈색 털과 뻣뻣한 턱수염의 오스트리아 산악 하운드.",
+		"brandlbracke": "눈 위에 탄색 '네눈박이' 반점과 탄색 다리가 있는 매끈한 검은 오스트리아 하운드.",
+		"griffon-fauve": "강모에 황갈색이나 적색인 브르타뉴 하운드. 바세 포브의 다리가 긴 형.",
+		"pbgv": "흰색에 레몬, 오렌지, 삼색 반점, 턱수염과 긴 눈썹을 가진, 작고 길고 낮은 헝클어진 하운드.",
+		"tyrolean-hound": "적색이나 블랙 탄의 오스트리아 하운드. 흰 목걸이나 블레이즈가 많고 털이 촘촘합니다.",
+		"bloodhound": "깊은 주름, 길게 늘어진 귀, 처진 입술과 눈꺼풀의 대형 하운드. 블랙 탄, 간색 탄, 적색.",
+		"westphalian-dachsbracke": "흰 블레이즈, 목걸이, 꼬리 끝이 있는 다리 짧은 독일 삼색 하운드. 닥스훈트보다 다리가 깁니다.",
+		"smaland-hound": "가끔 짧은 꼬리로 태어나는 다부진 블랙 탄 스웨덴 하운드.",
+		"drever": "얼굴, 목, 발, 꼬리 끝에 흰색이 있는, 어떤 털색이든 있는 다리 짧은 스웨덴 하운드.",
+		"schillerstovare": "검은 안장의 블랙 탄 스웨덴 하운드. 해밀턴스퇴바레보다 가볍고 우아합니다.",
+		"hamiltonstovare": "스웨덴 삼색견. 검은 안장, 짙은 갈색 머리와 다리, 흰 블레이즈, 가슴, 발, 꼬리 끝.",
+		"rhodesian-ridgeback": "등뼈를 따라 털이 거꾸로 자란 능선이 있는 대형 밀색 개.",
+		"serbian-hound": "머리까지 닿는 검은 안장이 있는 적색이나 황갈색 발칸 하운드.",
+		"istrian-shorthaired": "이스트리아의 날씬하고 매끈한 흰 하운드. 귀에 오렌지색 반점이 많습니다.",
+		"istrian-coarsehaired": "오렌지색 반점과 뻣뻣한 얼굴을 가진 강모의 흰 하운드.",
+		"dalmatian": "둥근 검은(또는 간색) 점으로 덮인, 매끈하고 운동 능력이 뛰어난 흰 개.",
+		"posavac": "머리와 가슴에 흰 반점이 있는 밀빛 적색의 크로아티아 하운드.",
+		"barak": "흰 반점과 뻣뻣한 얼굴을 가진, 밀색이나 붉은 회색의 강모 보스니아 하운드.",
+		"english-foxhound": "곧은 다리와 둥근 발의 튼튼하고 뼈대 굵은 무리 사냥 하운드. 대개 삼색.",
+		"beagle": "길고 부드러운 귀와 흰 꼬리 끝을 가진, 삼색이나 레몬과 흰색의 작고 다부진 하운드.",
+		"basset-hound": "아주 긴 귀, 처진 눈꺼풀, 늘어진 피부의 무겁고 낮고 긴 하운드. 다른 어떤 바세보다 무겁습니다.",
+		"segugio-italiano": "길고 좁은 머리와 거대하고 납작한 귀의 이탈리아 하운드. 황갈색이나 블랙 탄이며 강모나 단모.",
+		"dunker": "탄색과 흰 반점이 있는 검은색이나 블루 멀의 노르웨이 하운드. 파란 눈이 많습니다.",
+		"sabueso-espanol": "늘어진 피부와 아주 긴 귀의 몸이 긴 스페인 하운드. 흰색에 오렌지색이나 검은 반점.",
+		"hanover-hound": "어두운 마스크와 주름진 이마의 붉은 호피 무늬 무거운 독일 혈흔 추적견.",
+		"hellenic-hound": "짧은 털과 긴 머리의 블랙 탄 그리스 하운드.",
+		"bavarian-mountain-hound": "어두운 마스크의 적색이나 황갈색인 가볍고 민첩한 혈흔 추적견. 가볍게 만든 하노버 하운드.",
+		"french-tricolour-hound": "검은 안장과 탄색 머리를 가진 삼색 대형 프랑스 무리 사냥 하운드.",
+		"french-white-black-hound": "흰색에 검은 반점과 청색 점박이, 눈 위에 탄색이 있는 대형 프랑스 무리 사냥 하운드.",
+		"serbian-tricolour-hound": "검은 안장과 얼굴, 가슴, 발에 흰색이 있는 붉은 탄색 세르비아 하운드.",
+		"transylvanian-hound": "검은색에 탄색 반점과 가슴에 약간의 흰색이 있는, 다리가 긴 헝가리 하운드.",
+		"slovak-hound": "짧고 촘촘한 털과 탄색 눈썹의 블랙 탄 슬로바키아 하운드.",
+		"alpine-dachsbracke": "사슴 같은 적색이나 블랙 탄의 다리 짧은 오스트리아 하운드. 닥스훈트보다 튼튼합니다.",
+		"hygen-hound": "적갈색에 검은색, 흰 반점이 많은 다부진 노르웨이 하운드.",
+		"halden-hound": "흰색에 탄색 테두리의 검은 반점이 있는 노르웨이 하운드.",
+		"brazilian-tracker": "청색 점박이나 삼색 털과 긴 귀를 가진 쿤하운드형 브라질 추적견.",
+		"montenegrin-hound": "털이 촘촘한 블랙 탄 몬테네그로 하운드.",
+		"grand-griffon-vendeen": "가장 큰 방데 그리퐁. 키가 크고 덥수룩하며 흰색에 오렌지, 회색, 삼색 반점.",
+		"beagle-harrier": "비글과 해리어 사이 크기의 중형 삼색 프랑스 하운드.",
+		"otterhound": "물갈퀴 발과 털이 많은 긴 귀를 가진, 덥수룩한 강모의 대형 하운드.",
+		"harrier": "중간 크기의 잉글리시 폭스하운드. 삼색이나 레몬과 흰색이며 비글보다 큽니다.",
+		"german-hound": "흰 블레이즈, 목걸이, 가슴, 다리가 있는 삼색 독일 하운드.",
+		"black-and-tan-coonhound": "짙은 탄색 반점, 아주 긴 귀, 긴 주둥이의 대형 검은 하운드.",
+		"american-foxhound": "잉글리시 폭스하운드보다 키가 크고 가벼우며, 다리가 길고 허리가 살짝 아치형입니다.",
+		"french-white-orange-hound": "흰색에 오렌지색이나 레몬색 반점이 있는 대형 프랑스 무리 사냥 하운드.",
+		"anglo-francais-tricolore": "영국 혈통이 섞인 대형 프랑스 무리 사냥 하운드. 검은 안장의 삼색.",
+		"anglo-francais-blanc-noir": "흰색에 검은 반점과 탄색이 있는 대형 무리 사냥 하운드.",
+		"anglo-francais-blanc-orange": "흰색에 오렌지색 반점이 있는 대형 무리 사냥 하운드.",
+		"anglo-francais-petite-venerie": "작은 사냥감용 중형 프랑스 무리 사냥 하운드. 삼색이나 흰색과 오렌지.",
+		"gonczy-polski": "폴리시 하운드보다 우아한, 더 가벼운 블랙 탄 폴란드 하운드.",
+		"segugio-maremmano": "황갈색이나 블랙 탄의 더 작은 이탈리아 하운드. 단모나 강모.",
+		"estonian-hound": "비글을 닮은 삼색 에스토니아 하운드. 비글보다 다리가 조금 깁니다.",
+		"segugio-appennino": "아펜니노 산맥의 가장 작은 이탈리아 하운드. 황갈색이나 블랙 탄.",
+		"sabueso-fino-colombiano": "긴 귀와 날씬한 몸의 콜롬비아 하운드. 블랙 탄이나 적색.",
+		"american-english-coonhound": "점박이('티킹') 털의 쿤하운드. 흰색에 레드틱이나 블루틱이 많습니다.",
+		"bluetick-coonhound": "짙은 청색의 촘촘한 점박이 털, 탄색 반점, 검은 반점을 가진 쿤하운드.",
+		"redbone-coonhound": "긴 귀를 가진 단색의 짙은 적색 쿤하운드.",
+		"treeing-walker": "큰 폭스하운드 같은 삼색 쿤하운드. 흰색에 검은색과 탄색.",
+		"plott-hound": "곰과 멧돼지 사냥용으로 만든 근육질 호피 무늬 하운드(검은 호피 무늬가 많음).",
+		"pointer": "콧등이 오목한 날씬하고 매끈한 포인팅 도그. 대개 흰색에 간색, 검은색, 오렌지, 레몬색 반점.",
+		"english-setter": "흰 바탕에 청색, 오렌지, 레몬, 간색 점('벨턴')과 긴 장식털을 가진 우아한 세터.",
+		"gordon-setter": "가장 무거운 세터. 윤기 나는 검은색에 마호가니색 탄 반점과 긴 장식털.",
+		"vizsla": "털색에 어울리는 붉은 코와 밝은 눈을 가진, 날씬하고 매끈한 금빛 녹슨 색 헝가리 포인터.",
+		"burgos-pointer": "간색 반점, 늘어진 입술, 긴 귀를 가진 간색 로언의 무거운 스페인 포인터.",
+		"brittany": "오렌지와 흰색이나 간색과 흰색의 다부지고 다리가 긴 조렵견. 짧은 꼬리로 태어나는 경우가 많습니다.",
+		"german-wirehaired-pointer": "단단하고 거친 털, 턱수염, 눈썹을 가진 간색과 흰색이나 간색 로언의 포인터.",
+		"weimaraner": "옅은 호박색이나 청회색 눈과 긴 귀를 가진 매끈한 은회색 포인터.",
+		"small-munsterlander": "길고 물결치는 갈색과 흰색이나 갈색 로언 털과 장식털 귀의 중형 독일 포인터.",
+		"blue-picardy-spaniel": "회흑색 점박이(블루 로언) 털과 검은 반점의 세터형 프랑스 스패니얼.",
+		"wirehaired-pointing-griffon": "단단하고 헝클어진 회갈색 털, 턱수염, 덥수룩한 눈썹을 가진 소박한 포인팅 도그.",
+		"picardy-spaniel": "회색 점박이에 갈색 반점, 머리와 다리에 탄색이 있는 프랑스 포인팅 스패니얼.",
+		"pont-audemer-spaniel": "갈색이나 갈색 로언의 곱슬털, 매끈한 얼굴, 곱슬 앞머리를 가진 프랑스 스패니얼.",
+		"braque-saint-germain": "흰색에 오렌지색 반점과 분홍 코의 프랑스 포인터.",
+		"german-longhaired-pointer": "길고 물결치는 간색이나 간색 로언 털의 독일 포인터. 큰 세터 같습니다.",
+		"large-munsterlander": "머리가 검은, 흰색과 검은색이나 검은 로언의 장모 독일 포인터.",
+		"german-shorthaired-pointer": "간색이나 간색과 흰색(점박이가 많음)의 운동 능력이 뛰어난 단모 포인터. 단미합니다.",
+		"irish-setter": "길고 비단 같은 장식털을 가진, 키 크고 윤기 나는 단색 마호가니 레드 세터.",
+		"braque-francais": "흰색에 갈색(간색) 반점과 점박이, 긴 귀와 늘어진 입술의 프랑스 포인터.",
+		"spinone": "턱수염과 상냥한 표정을 가진 대형 강모 이탈리아 포인터. 흰색이나 오렌지/갈색 로언.",
+		"french-spaniel": "흰색에 간색 반점, 귀와 다리에 장식털이 있는 대형 프랑스 포인팅 스패니얼.",
+		"ariege-pointer": "흰색에 오렌지나 간색 점박이와 반점이 있는 크고 무거운 프랑스 포인터.",
+		"braque-bourbonnais": "고운 간색이나 황갈색 점박이(복숭아꽃 털)로 덮인 프랑스 포인터. 꼬리가 없는 경우가 많습니다.",
+		"braque-auvergne": "머리가 검은, 흰색에 짙은 검은 점박이와 검은 반점의 프랑스 포인터.",
+		"portuguese-pointer": "넓은 머리와 삼각형 귀의, 노란색이나 갈색에 흰색인 정사각형 포르투갈 포인터.",
+		"bracco-italiano": "늘어진 피부, 긴 귀, 긴 머리의 대형 이탈리아 포인터. 흰색에 오렌지나 갈색.",
+		"pudelpointer": "독일의 푸들과 포인터 교배. 턱수염과 눈썹이 있는 뻣뻣한 간색이나 갈색 털.",
+		"stabyhoun": "길고 매끈한 털에 등이 살짝 물결치는, 검은색, 갈색, 오렌지에 흰색인 네덜란드 포인팅 도그.",
+		"drentsche-patrijshond": "흰색에 갈색이나 오렌지색 반점, 장식털 꼬리의 네덜란드 포인팅 스패니얼.",
+		"german-roughhaired-pointer": "억센 갈색 로언 털과 턱수염의 독일 포인터. 드라트하르보다 덜 뻣뻣합니다.",
+		"wirehaired-vizsla": "턱수염과 눈썹이 있는 뻣뻣한 금빛 녹슨 색 털의 비즐라.",
+		"cesky-fousek": "턱수염이 있는 갈색이나 갈색 로언의 체코 강모 포인터.",
+		"old-danish-pointer": "흰색에 간색 반점과 점박이, 늘어진 피부의 무거운 덴마크 포인터.",
+		"slovak-roughhaired-pointer": "턱수염과 호박색 눈의, 회색 로언에 갈색 반점이 있는 강모 포인터.",
+		"irish-red-white-setter": "흰 바탕에 선명한 붉은 반점이 있는 세터. 아이리시 세터보다 무겁습니다.",
+		"english-cocker": "아메리칸 코커보다 주둥이와 다리가 길고 털이 적은, 쾌활하고 귀가 긴 스패니얼.",
+		"portuguese-water-dog": "곱슬하거나 물결치는 검은색, 갈색, 흰색 털의 중형 워터 도그. 라이언 클립이 많습니다.",
+		"german-spaniel": "길고 물결치는 갈색이나 갈색 로언 털과 장식털 귀의 독일 조렵견.",
+		"barbet": "짙고 양털 같은 곱슬털, 턱수염(barbe), 긴 귀의 프랑스 워터 도그.",
+		"clumber-spaniel": "가장 무거운 스패니얼. 길고 낮으며 흰색에 머리의 레몬이나 오렌지색 반점.",
+		"curly-coated-retriever": "얼굴은 매끈하고 몸은 촘촘하고 작은 곱슬털(검은색이나 간색)로 덮인 키 큰 리트리버.",
+		"golden-retriever": "촘촘하고 물결치는 털, 장식털, 상냥한 표정의 금색에서 크림색 리트리버.",
+		"flat-coated-retriever": "길고 납작하고 윤기 나는 털과 긴 머리의 검은색이나 간색 리트리버. 골든보다 가볍습니다.",
+		"labrador": "짧고 촘촘한 털, 넓은 머리, 수달 같은 꼬리의 단색 검은색, 노란색, 초콜릿색 리트리버.",
+		"field-spaniel": "길고 낮은 스패니얼. 대개 단색의 검은색이나 간색이며 코커보다 몸이 깁니다.",
+		"irish-water-spaniel": "촘촘한 곱슬털, 곱슬 앞머리, 쥐처럼 매끈한 꼬리의 키 큰 간색 스패니얼.",
+		"english-springer": "간색과 흰색이나 흑백(점박이가 많음)의 중형 스패니얼. 코커보다 큽니다.",
+		"welsh-springer": "적백색 스프링어 같고, 귀가 작고 몸도 약간 작습니다.",
+		"sussex-spaniel": "짙은 골든 간색의 낮고 무거운 스패니얼. 찌푸린 듯한 표정.",
+		"american-cocker": "둥근 머리, 짧은 주둥이, 다리를 덮는 풍성한 털의 작은 스패니얼.",
+		"wetterhoun": "곱슬털과 말린 꼬리의, 검은색이나 간색인 튼튼한 프리슬란트 워터 도그.",
+		"chesapeake": "갈색, 사초색, 마른 풀색의 물결치고 기름진 털과 노란 눈의 힘센 리트리버.",
+		"lagotto": "오프화이트, 갈색, 오렌지색의 촘촘한 곱슬털과 둥근 머리를 가진 이탈리아의 송로버섯 찾는 워터 도그.",
+		"american-water-spaniel": "곱슬하거나 물결치는 털의 중형 갈색 스패니얼. 아이리시 워터 스패니얼보다 작고 꼬리에 장식털이 있습니다.",
+		"toller": "가장 작은 리트리버. 적색이나 오렌지색에 얼굴, 가슴, 발, 꼬리 끝이 흰색.",
+		"kooikerhondje": "귀 끝이 검은('귀걸이') 주황빛 적색과 흰색의 작은 네덜란드 스패니얼.",
+		"spanish-water-dog": "자라면서 코드처럼 뭉치는 양털 같은 털의 중형 워터 도그. 검은색, 갈색, 흰색, 베이지.",
+		"boykin": "물결치는 털의 단색 간갈색 중형 스패니얼. 사우스캐롤라이나 출신.",
+		"maltese": "땅까지 닿는 곧고 비단 같은 흰 털과 어두운 눈의 토이견.",
+		"papillon": "나비 날개 같은 크고 장식털 많은 귀의 토이 스패니얼(귀가 처진 종류는 팔렌).",
+		"brussels-griffon": "짧고 사람 같은 얼굴에 턱수염이 난, 아주 작은 붉은 강모견.",
+		"griffon-belge": "브뤼셀 그리펀의 검은색이나 블랙 탄 형. 강모에 턱수염이 있습니다.",
+		"petit-brabancon": "벨기에 그리펀의 단모 형. 같은 납작한 얼굴과 큰 눈.",
+		"french-bulldog": "큰 박쥐 귀, 납작한 얼굴, 짧은 털의 작고 다부진 불도그.",
+		"king-charles-spaniel": "둥근 머리와 납작하고 들린 얼굴의 토이 스패니얼. 캐벌리어는 주둥이가 길고 두개골이 평평합니다.",
+		"cavalier": "장식털 긴 귀와 큰 눈의 작은 스패니얼. 블레넘, 트라이컬러, 루비, 블랙 탄.",
+		"boston-terrier": "'턱시도' 무늬, 짧은 얼굴, 선 귀의 작고 다부진 흑백 개.",
+		"poodle": "단색의 촘촘한 곱슬털로 다듬는 경우가 많습니다. 토이, 미니어처, 미디엄, 스탠더드.",
+		"kromfohrlander": "머리에 탄색 반점이 있는 흰 작은 독일 반려견. 단모나 강모.",
+		"bolognese": "비숑 프리제와 달리 다듬지 않은 성긴 다발의 폭신한 털을 가진 작은 흰 비숑.",
+		"japanese-chin": "납작한 얼굴, 멀리 떨어진 눈, 장식털 귀의 작고 기품 있는 개. 대개 흑백.",
+		"pekingese": "풍성한 갈기, 납작한 얼굴, 짧고 휜 다리의, 사자 같은 작고 낮은 개.",
+		"shih-tzu": "길게 흘러내리는 털, 짧고 각진 주둥이, 콧등에서 위로 자라는 털의 작은 개.",
+		"tibetan-terrier": "눈을 덮는 긴 털과 설피 같은 크고 납작한 발의 중형 덥수룩한 개. 진짜 테리어는 아닙니다.",
+		"bichon-frise": "분첩처럼 폭신한 곱슬털을 둥글게 다듬은, 어두운 눈의 작은 흰 개.",
+		"chihuahua": "가장 작은 견종. 사과처럼 둥근 머리, 거대한 선 귀, 큰 눈. 단모나 장모.",
+		"lhasa-apso": "풍성하고 길고 곧은 털과 시추보다 긴 주둥이의 작고 다부진 티베트 개.",
+		"tibetan-spaniel": "살짝 둥근 머리, 짧은 주둥이, 목의 갈기, 깃털 같은 꼬리의 작은 개.",
+		"lowchen": "전통적으로 사자처럼 다듬는 작은 개. 앞은 긴 갈기, 뒤는 짧게 깎습니다.",
+		"havanese": "다양한 색의 길고 비단 같은 물결 털을 가진 튼튼한 작은 비숑.",
+		"pug": "주름진 납작한 검은 얼굴, 말린 꼬리, 황갈색이나 검은 털의 작고 정사각형인 개.",
+		"coton-de-tulear": "작고 튼튼한 몸에 솜 같은 흰 장모. 쾌활한 표정.",
+		"chinese-crested": "털이 없고 머리, 발, 꼬리에만 비단 같은 털이 있습니다(온몸에 털이 있는 파우더퍼프도 있음).",
+		"russian-toy": "큰 귀(장모형은 장식털)의 아주 작고 다리가 긴 개. 치와와보다 가냘픕니다.",
+		"prague-ratter": "대개 블랙 탄인 체코의 아주 작은 쥐잡이 개. 머리가 둥근 미니어처 핀셔의 축소판 같습니다.",
+		"bolonka": "흰색을 제외한 모든 색의 부드럽고 물결치는 털을 가진 러시아의 작은 반려견.",
+		"greyhound": "깊은 가슴, 홀쭉한 배, 다양한 색의 짧은 털을 가진 키 크고 날씬한 경주용 시각 하운드.",
+		"irish-wolfhound": "가장 키가 큰 견종. 거대한 강모 시각 하운드로 대개 회색.",
+		"whippet": "중형 그레이하운드. 같은 날씬하고 가슴 깊은 체형에 크기는 절반 정도.",
+		"deerhound": "아주 키가 큰 강모 청회색 시각 하운드. 아이리시 울프하운드보다 날씬하고 그레이하운드에 가깝습니다.",
+		"sloughi": "모래색에서 적색에 어두운 마스크의 매끈한 북아프리카 시각 하운드. 귀와 꼬리에 장식털이 없습니다.",
+		"borzoi": "길고 좁은 매부리코와 굽은 등을 가진, 비단 털의 키 큰 러시아 시각 하운드.",
+		"italian-greyhound": "가장 작은 시각 하운드. 토이 크기의 그레이하운드로 섬세하고 가냘픈 체형.",
+		"afghan-hound": "길고 비단 같은 털, 앞머리 장식털, 털이 짧은 얼굴, 고리 모양 꼬리의 키 큰 시각 하운드.",
+		"magyar-agar": "잉글리시 그레이하운드보다 튼튼하고 뼈대가 굵은 헝가리 시각 하운드.",
+		"saluki": "귀와 꼬리에 긴 장식털이 있는(또는 매끈한) 우아한 중동 시각 하운드.",
+		"galgo": "그레이하운드보다 머리가 길고 가늘며 근육이 납작한 스페인 시각 하운드.",
+		"azawakh": "긴 다리, 짧은 털, 흰 양말 무늬의 아주 키 크고 아주 마른 서아프리카 시각 하운드.",
+		"polish-greyhound": "강한 주둥이와 짧은 털의 크고 힘센 폴란드 시각 하운드.",
+		"kazakh-tazy": "귀와 꼬리에 장식털이 있는 중앙아시아 시각 하운드. 생김새는 살루키와 보르조이 사이.",
+		"anatolian-shepherd": "다양한 털색의 대형 튀르키예 가축 경비견. 검은 마스크의 황갈색이 많습니다. FCI의 캉갈은 이 개의 한 유형입니다.",
+		"boerboel": "황갈색, 적색, 호피 무늬에 검은 마스크, 각진 머리, 짧은 털의 대형 남아프리카 마스티프.",
+		"american-bulldog": "대부분 흰색에 반점이 있는 크고 운동 능력이 뛰어난 불도그. 잉글리시 불도그보다 다리와 주둥이가 깁니다.",
+		"catahoula": "눈에 띄는 멀 '표범 무늬' 털과 유리 같은 파란 눈이나 짝짝이 눈이 많은 대형 작업견."
+	},
+	"tells": {
+		"alaskan-malamute,siberian-husky,alaskan-klee-kai": "큰 쪽이 맬러뮤트입니다. 더 무겁고 눈이 갈색이며, 풍성한 꼬리를 등 위에 얹습니다. 허스키는 중형에 더 가볍고 파란 눈이 많으며 꼬리가 솔 같습니다. 클리 카이는 작은 허스키입니다.",
+		"golden-retriever,labrador,flat-coated-retriever,toller": "먼저 털을 보세요. 래브라도는 짧고 촘촘하며 수달 같은 꼬리, 골든은 길고 물결치는 금색, 플랫 코티드는 길고 납작한 검은색이나 간색입니다. 톨러는 훨씬 작고 적색이며 얼굴, 가슴, 발이 흰색입니다.",
+		"labrador,chesapeake,curly-coated-retriever": "래브라도의 털은 짧고 매끈합니다. 체서피크는 물결치고 기름지며 눈이 노랗습니다. 컬리 코티드는 얼굴 말고는 촘촘한 곱슬털로 덮여 있습니다.",
+		"german-shepherd,malinois,dutch-shepherd,tervuren": "저먼 셰퍼드는 몸이 길고 깊으며 등이 기울고 안장 무늬가 있습니다. 말리노이즈는 가볍고 정사각형이며 황갈색에 검은 마스크입니다. 더치 셰퍼드는 말리노이즈 체형에 늘 호피 무늬입니다. 테뷰런은 장모 황갈색 벨지안입니다.",
+		"groenendael,tervuren,malinois,laekenois": "네 벨지안 셰퍼드는 몸이 같습니다. 장모 검은색이 그루넨달, 장모 황갈색이 테뷰런, 단모 황갈색이 말리노이즈, 강모 황갈색이 라켄와입니다.",
+		"german-shepherd,white-swiss-shepherd,czechoslovakian-wolfdog,saarloos-wolfdog": "저먼 셰퍼드 모양의 흰 개는 화이트 스위스 셰퍼드입니다. 울프도그는 더 날씬하고 늑대 회색에 눈이 밝습니다. 체코슬로바키안은 옅은 마스크와 짧은 귀, 사를루스는 더 크고 호리호리합니다.",
+		"rough-collie,shetland-sheepdog,smooth-collie": "셸티는 작은 러프 콜리처럼 생겼습니다. 어깨 높이가 콜리의 약 60cm에 비해 약 35cm입니다. 스무스 콜리는 털이 짧은 러프 콜리입니다.",
+		"border-collie,australian-shepherd,mini-american-shepherd,australian-kelpie": "보더 콜리는 꼬리가 길고 대개 흑백입니다. 오스트레일리안 셰퍼드는 멀이 많고 구릿빛 반점에 꼬리가 짧습니다. 미니어처 아메리칸 셰퍼드는 작은 오스트레일리안 셰퍼드입니다. 켈피는 날씬하고 여우 얼굴에 털이 짧습니다.",
+		"pembroke-corgi,cardigan-corgi,swedish-vallhund,lancashire-heeler": "펨브로크는 꼬리가 없고 귀가 뾰족하며, 카디건은 여우 같은 긴 꼬리에 귀가 더 둥급니다. 발훈트는 늑대 회색, 랭커셔 힐러는 블랙 탄입니다.",
+		"australian-cattle-dog,stumpy-tail-cattle-dog": "둘 다 청색이나 적색 얼룩입니다. 스텀피 테일은 다리가 더 길고 짧은 꼬리로 태어나며, 캐틀 도그는 꼬리가 깁니다.",
+		"bulldog,french-bulldog,boston-terrier,continental-bulldog": "불도그는 크고 낮고 넓으며 로즈 이어입니다. 프렌치 불도그는 작고 박쥐 귀입니다. 보스턴 테리어는 더 날씬하고 흑백 턱시도 무늬입니다. 콘티넨털 불도그는 주둥이와 다리가 더 깁니다.",
+		"american-bulldog,dogo-argentino,boxer": "도고 아르헨티노는 순백에 매끈합니다. 아메리칸 불도그는 대부분 흰색에 반점이 있고 머리가 더 넓습니다. 복서는 황갈색이나 호피 무늬에 검은 마스크와 아래턱이 나온 입입니다.",
+		"staffordshire-bull-terrier,american-staffordshire,pit-bull,american-bully": "크기와 체형으로 봅니다. 스태퍼드셔 불 테리어가 가장 작고 다부지며, 아메리칸 스태퍼드셔는 더 크고 무겁고, 핏불은 더 날씬하고 다리가 길며, 아메리칸 불리는 가장 넓고 낮고 머리가 거대합니다.",
+		"bull-terrier,miniature-bull-terrier": "같은 달걀형 머리이고, 크기만 다릅니다.",
+		"dobermann,german-pinscher,miniature-pinscher,manchester-terrier,english-toy-terrier,prague-ratter": "모두 매끈한 블랙 탄입니다. 도베르만은 대형, 저먼 핀셔는 중형, 미니어처 핀셔는 아주 작고 발을 높이 들어 걷습니다. 맨체스터는 쐐기형 머리가 더 길고, 잉글리시 토이 테리어는 맨체스터의 축소판, 프라하 래터는 아주 작고 머리가 둥급니다.",
+		"miniature-schnauzer,standard-schnauzer,giant-schnauzer": "세 슈나우저는 크기만 다릅니다. 소, 중, 대.",
+		"akita,american-akita,shiba-inu": "아키타는 여우를 닮았고 적색, 참깨색, 흰색이며 검은 마스크가 없습니다. 아메리칸 아키타는 더 무겁고 곰 같은 머리에 검은 마스크가 많습니다. 시바견은 작습니다.",
+		"shiba-inu,jindo,finnish-spitz,kishu,shikoku,kai-ken,hokkaido": "피니시 스피츠는 온몸이 여우색 적색이고 꼬리가 길고 풍성합니다. 시바견은 작고 흰 우라지로가 있습니다. 진돗개와 기슈견은 더 크고 흰색이 많습니다. 시코쿠견은 참깨색, 가이견은 늘 호피 무늬, 홋카이도견이 가장 튼튼합니다.",
+		"samoyed,american-eskimo,japanese-spitz,german-spitz,volpino,kishu": "흰 스피츠. 사모예드는 가장 크고 미소를 짓습니다. 아메리칸 에스키모는 입술과 코가 검고 사자 같은 목도리털입니다. 재패니즈 스피츠는 작고 얼굴이 뾰족합니다. 볼피노는 이탈리아산으로 더 작습니다. 저먼 스피츠는 폭신하고 둥급니다.",
+		"pomeranian,german-spitz,keeshond,volpino": "포메라니안이 아주 작은 쪽입니다. 저먼 스피츠는 더 크고 흰색, 검은색, 주황색. 키스혼드는 회색에 어두운 안경. 볼피노는 작고 대개 흰색입니다.",
+		"keeshond,norwegian-elkhound,eurasier,swedish-vallhund": "키스혼드는 안경과 풍성한 갈기. 엘크하운드는 회색에 검은 주둥이, 단단히 만 꼬리. 유라시아는 표정이 차분하고 털색이 다양합니다. 발훈트는 코기처럼 낮습니다.",
+		"jamthund,norwegian-elkhound,black-norwegian-elkhound,karelian-bear-dog": "옘트훈트는 더 크고 뺨과 목이 크림색입니다. 회색 노르웨지안 엘크하운드는 안장이 더 어둡고, 블랙은 온통 검습니다. 카렐리안 베어 도그는 검은색에 흰 반점입니다.",
+		"east-siberian-laika,west-siberian-laika,russo-european-laika,yakutian-laika": "웨스트 시베리안은 늑대 같고 흰색이나 회색이 많습니다. 이스트 시베리안은 더 크고 무겁습니다. 러시안 유러피언은 흑백입니다. 야쿠티안은 반점이 있는 흰 썰매견으로 파란 눈이 많습니다.",
+		"maltese,bichon-frise,bolognese,coton-de-tulear,havanese": "작은 흰 개는 털로 구별합니다. 몰티즈는 곧고 비단 같으며 땅까지, 비숑 프리제는 곱슬털을 둥글게 다듬고, 볼로네제는 폭신하고 성기며, 코통은 솜처럼 부드럽습니다. 하바니즈는 비단 같은 물결 털에 털색이 다양합니다.",
+		"shih-tzu,lhasa-apso,tibetan-terrier,pekingese": "시추는 주둥이가 짧고 각지며, 라사 압소는 주둥이가 길고 털이 더 뻣뻣합니다. 티베탄 테리어는 더 크고 덥수룩합니다. 페키니즈는 낮고 납작한 얼굴에 갈기가 있습니다.",
+		"yorkshire-terrier,australian-silky,biewer,australian-terrier": "요키의 털은 길고 비단 같은 스틸 블루와 탄색입니다. 실키는 더 짧고 땅에 닿지 않으며, 비버는 흰색이 더해집니다. 오스트레일리안 테리어는 더 튼튼하고 목도리털과 뻣뻣한 털이 있습니다.",
+		"cavalier,king-charles-spaniel,papillon,japanese-chin": "캐벌리어는 두개골이 평평하고 주둥이가 짧으며, 킹 찰스는 머리가 둥글고 얼굴이 납작하게 들려 있습니다. 파피용은 큰 나비 귀, 재패니즈 친은 납작한 얼굴에 눈이 멀리 떨어져 있습니다.",
+		"english-cocker,american-cocker,english-springer,welsh-springer,field-spaniel,sussex-spaniel": "아메리칸 코커가 가장 작고 머리가 둥글며 털이 풍성합니다. 잉글리시 코커는 주둥이가 깁니다. 잉글리시 스프링어는 더 크고 간색이나 검은색에 흰색, 웰시 스프링어는 적백색입니다. 필드는 길고 낮으며, 서식스는 낮고 무거운 골든 간색입니다.",
+		"greyhound,whippet,italian-greyhound,galgo,magyar-agar": "먼저 크기. 그레이하운드는 대형, 휘핏은 중형, 이탈리안 그레이하운드는 토이입니다. 스패니시 그레이하운드는 머리가 더 길고 가늘며, 헝가리안 그레이하운드는 더 튼튼합니다.",
+		"irish-wolfhound,deerhound": "둘 다 키가 큰 강모입니다. 울프하운드는 더 무겁고 힘세며, 디어하운드는 더 날씬하고 그레이하운드에 가까우며 대개 청회색입니다.",
+		"saluki,afghan-hound,borzoi,sloughi,azawakh,kazakh-tazy": "아프간 하운드는 긴 비단 털과 앞머리 장식털. 보르조이는 긴 매부리코와 비단 털. 살루키는 매끈하고 귀와 꼬리에 장식털이 있으며, 슬루기와 아자와크는 장식털이 없고 아자와크는 아주 크고 마릅니다. 타지는 귀에 장식털이 있고 꼬리가 고리 모양입니다.",
+		"pharaoh-hound,ibizan-hound,cirneco,podenco-canario": "넷 다 큰 선 귀입니다. 이비전이 가장 크고 적백색, 파라오 하운드는 단색 탄 레드에 호박색 눈, 치르네코는 작은 파라오, 포덴코 카나리오는 크기가 중간입니다.",
+		"beagle,harrier,english-foxhound,american-foxhound,estonian-hound,beagle-harrier": "무늬는 같고 크기가 다릅니다. 비글은 소형, 해리어는 중형, 폭스하운드는 대형입니다(아메리칸이 잉글리시보다 크고 가볍습니다).",
+		"basset-hound,basset-artesien-normand,basset-bleu-de-gascogne,drever,westphalian-dachsbracke": "바셋 하운드가 가장 무겁고 피부가 늘어지고 눈꺼풀이 처졌습니다. 아르테지앵 노르망은 더 가볍고 삼색이나 황갈색입니다. 바세 블뢰는 청색 점박이입니다. 드레버와 베스트팔렌 닥스브라케는 다리가 더 길고 흰 블레이즈가 있습니다.",
+		"pbgv,gbgv,basset-fauve,griffon-fauve,briquet-griffon-vendeen,grand-griffon-vendeen": "방데 그리퐁은 이름과 함께 커집니다. 프티 바세가 가장 작고, 그랑 바세는 다리가 더 길고, 브리케는 중형, 그랑 그리퐁은 키가 큽니다. 브르타뉴의 두 견종은 황갈색이며 바세 포브는 낮고 그리퐁 포브는 다리가 깁니다.",
+		"bloodhound,black-and-tan-coonhound,hanover-hound": "블러드하운드는 깊은 주름과 처진 눈꺼풀입니다. 블랙 앤드 탄 쿤하운드는 더 매끈하고 귀가 깁니다. 하노버 하운드는 붉은 호피 무늬에 마스크가 있습니다.",
+		"bluetick-coonhound,american-english-coonhound,treeing-walker,redbone-coonhound,plott-hound": "블루틱은 짙은 청색 점박이, 아메리칸 잉글리시는 흰색에 점박이, 트리잉 워커는 흰색에 검은색과 탄색, 레드본은 단색 적색, 플롯은 호피 무늬입니다.",
+		"vizsla,wirehaired-vizsla,rhodesian-ridgeback,redbone-coonhound": "비즐라는 날씬한 금빛 녹슨 색에 코가 붉습니다. 와이어헤어드 비즐라는 턱수염이 있습니다. 리지백은 더 크고 밀색이며 등에 능선이 있습니다. 레드본은 하운드의 긴 귀가 있습니다.",
+		"weimaraner,german-shorthaired-pointer,pointer,braque-francais": "바이마라너는 온통 은회색입니다. 저먼 쇼트헤어드 포인터는 간색이나 간색 점박이입니다. 포인터는 콧등이 오목하고 흰 바탕에 반점이 있습니다. 브라크 프랑세는 간색 점박이에 귀가 더 깁니다.",
+		"irish-setter,irish-red-white-setter,english-setter,gordon-setter": "세터는 털색으로 구별합니다. 단색 적색은 아이리시, 적백색은 아이리시 레드 앤드 화이트, 점박이는 잉글리시, 블랙 탄은 고든입니다.",
+		"german-wirehaired-pointer,wirehaired-pointing-griffon,spinone,cesky-fousek,slovak-roughhaired-pointer,german-roughhaired-pointer": "강모 포인터. 저먼 와이어헤어드는 간색 로언에 턱수염, 코르탈스 그리펀은 더 덥수룩한 회갈색, 스피노네는 크고 상냥한 표정에 흰색이나 로언, 체스키 포우세크는 체코의 갈색 로언, 슬로바키안은 회색 로언에 호박색 눈입니다.",
+		"large-munsterlander,small-munsterlander,german-longhaired-pointer": "라지 뮌스터랜더는 흰색과 검은색, 스몰은 갈색과 흰색에 더 작고, 저먼 롱헤어드 포인터는 간색입니다.",
+		"smooth-fox-terrier,wire-fox-terrier,jack-russell,parson-russell,rat-terrier,toy-fox-terrier": "폭스 테리어는 정사각형에 다리가 더 길며 단모나 강모입니다. 잭 러셀은 키보다 몸이 길고, 파슨은 다리가 긴 러셀입니다. 랫 테리어는 귀가 크고 파티 컬러이며, 토이 폭스 테리어는 아주 작습니다.",
+		"rat-terrier,teddy-roosevelt-terrier,american-hairless-terrier": "테디 루스벨트 테리어는 다리 짧은 랫 테리어이고, 아메리칸 헤어리스는 털이 없습니다.",
+		"airedale,welsh-terrier,lakeland-terrier,irish-terrier": "큰 쪽이 에어데일입니다. 웰시는 작은 에어데일, 레이클랜드는 더 작고 털색이 많습니다. 아이리시는 온통 붉습니다.",
+		"norwich-terrier,norfolk-terrier,cairn-terrier,border-terrier": "노리치는 선 귀, 노퍽은 접힌 귀입니다. 케언은 더 덥수룩하고 여우 얼굴이며, 보더는 수달 같은 머리입니다.",
+		"west-highland,cairn-terrier,scottish-terrier,sealyham": "웨스티는 흰색에 머리가 둥급니다. 흰 케언은 얼굴이 더 여우 같습니다. 스코티시는 머리가 길고 대개 검습니다. 실리엄은 흰색에 접힌 귀와 긴 턱수염입니다.",
+		"bernese,greater-swiss,entlebucher,appenzeller": "장모인 쪽이 버니즈입니다. 그레이터 스위스는 크고 단모, 아펜첼러는 중형에 말린 꼬리, 엔틀레부허는 가장 작고 꼬리가 짧은 경우가 많습니다.",
+		"mastiff,bullmastiff,dogue-de-bordeaux,cane-corso,neapolitan-mastiff,boerboel": "마스티프는 거대하고 검은 마스크입니다. 불마스티프는 더 작고 다부집니다. 도그 드 보르도는 적색에 머리가 거대하고 검은 마스크가 없습니다. 카네 코르소는 운동 능력이 뛰어나고 검은색이나 회색이 많습니다. 나폴리탄은 주름에 싸여 있고, 보어보얼은 정사각형에 근육질입니다.",
+		"pyrenean-mountain-dog,maremma,kuvasz,slovak-cuvac,tatra-shepherd": "흰 산악견. 그레이트 피레니즈는 이중 늑대발톱에 머리에 회색 반점이 많습니다. 마렘마는 강모에 곰 같은 머리, 쿠바스는 물결 털입니다. 추바치와 타트라는 더 가볍고, 타트라는 갈기가 풍성합니다.",
+		"pyrenean-mastiff,spanish-mastiff": "피레니언 마스티프는 흰색에 선명한 반점과 더 긴 털, 스패니시 마스티프는 대개 황갈색이나 호피 무늬에 늘어진 피부가 더 무겁습니다.",
+		"newfoundland,landseer": "뉴펀들랜드는 대개 검은색이고, 랜드시어는 흰색에 검은 반점이며 더 큽니다.",
+		"kangal,anatolian-shepherd,central-asian-shepherd,caucasian-shepherd": "캉갈은 옅은 황갈색에 검은 마스크입니다. 아나톨리안 셰퍼드는 털색이 더 많습니다. 중앙아시아 셰퍼드는 육중한 단모, 코카시안은 곰 같은 짙은 털입니다.",
+		"mioritic-shepherd,carpathian-shepherd,bucovina-shepherd,romanian-raven-shepherd": "미오리틱은 덥수룩한 흰색이나 옅은 회색, 카르파티안은 늑대색, 부코비나는 흰색에 반점, 레이븐은 검은색입니다.",
+		"komondor,puli,bergamasco,spanish-water-dog": "코드 털. 코몬도르는 거대하고 흰색, 풀리는 중형에 대개 검은색, 베르가마스코는 회색에 납작한 판, 스패니시 워터 도그는 양털 같고 더 작습니다.",
+		"poodle,portuguese-water-dog,lagotto,barbet,spanish-water-dog": "곱슬털 워터 도그. 푸들은 다듬어 우아하고, 포르투갈 워터 도그는 더 튼튼하고 라이언 클립이 많으며, 라고토는 둥근 머리에 촘촘한 곱슬털, 바르베는 긴 턱수염과 양털 같은 털입니다.",
+		"old-english-sheepdog,bearded-collie,polish-lowland-sheepdog,briard,tibetan-terrier": "덥수룩한 개. 올드 잉글리시는 육중한 회백색에 꼬리가 없습니다. 비어디드는 날씬하고 털이 갈라집니다. 폴리시 롤런드는 다부지고 더 작습니다. 브리아드는 크고 이중 늑대발톱입니다. 티베탄 테리어는 설피 같은 발입니다.",
+		"chihuahua,russian-toy,prague-ratter,miniature-pinscher": "치와와는 사과처럼 둥근 머리입니다. 러시안 토이는 다리가 더 길고 귀가 큽니다(장식털이 많음). 프라하 래터는 머리가 더 둥근 아주 작은 블랙 탄입니다. 미니어처 핀셔는 매끈하고 발을 높이 들어 걷습니다.",
+		"brussels-griffon,griffon-belge,petit-brabancon,affenpinscher": "벨기에 그리펀은 얼굴이 같습니다. 붉은 강모가 브뤼셀, 검은 강모가 벨지안, 단모가 프티 브라바손입니다. 아펜핀셔는 검고 더 덥수룩하며 원숭이 같은 얼굴입니다.",
+		"grand-bleu-de-gascogne,petit-bleu-de-gascogne,griffon-bleu-de-gascogne,basset-bleu-de-gascogne": "가스코뉴의 청색 하운드는 크기와 털로 구별합니다. 그랑은 크고, 프티는 더 작고, 그리퐁은 강모, 바세는 낮습니다.",
+		"anglo-francais-tricolore,anglo-francais-blanc-noir,anglo-francais-blanc-orange,french-tricolour-hound,french-white-black-hound,french-white-orange-hound": "프랑스 대형 무리 사냥 하운드는 털색으로 알아봅니다. 삼색, 흰색과 검은색, 흰색과 오렌지. 앵글로 프렌치는 영국 혈통이 섞여 더 튼튼합니다.",
+		"swiss-hound,small-swiss-hound": "같은 네 가지 털색입니다. 다리가 짧은 쪽이 스몰 스위스 하운드입니다.",
+		"hanover-hound,bavarian-mountain-hound": "둘 다 적색에 어두운 마스크입니다. 하노버는 더 무겁고 주름지며, 바바리안은 더 가볍고 민첩합니다.",
+		"istrian-shorthaired,istrian-coarsehaired": "둘 다 흰색에 오렌지색입니다. 단모인지 강모인지의 차이입니다.",
+		"hamiltonstovare,finnish-hound,schillerstovare,smaland-hound": "해밀턴스퇴바레와 피니시 하운드는 검은 안장과 흰 블레이즈의 삼색입니다. 실레르스퇴바레는 흰색 없는 블랙 탄, 스몰란드 하운드는 블랙 탄에 다부집니다.",
+		"czechoslovakian-wolfdog,saarloos-wolfdog,siberian-husky": "울프도그는 허스키보다 키가 크고 날씬하며 눈이 호박색입니다. 허스키는 마스크가 있고 파란 눈이 많습니다.",
+		"pointer,dalmatian": "점박이 흰 단모견. 달마티안은 작고 둥근 점으로 덮여 있고, 포인터는 반점이 더 크고 콧등이 오목합니다."
+	}
+}

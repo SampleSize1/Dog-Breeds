@@ -1,0 +1,1382 @@
+{
+	"ui": {
+		"home_aria": "SampleSize_1:s startsida",
+		"sub": "Lär dig känna igen varje ras",
+		"groups_aria": "Grupper",
+		"groups_title": "Grupper",
+		"tool_name": "Dog Breeds",
+		"settings": "Inställningar",
+		"how": "Så fungerar det",
+		"clean_exit": "Lämna ren vy",
+		"stat_acc": "Träffsäkerhet",
+		"stat_streak": "Svit",
+		"stat_time": "Tid",
+		"done": "Klar",
+		"mode": "Läge",
+		"set": "Raser",
+		"answer": "Svara genom att",
+		"answer_choose": "Välja",
+		"answer_type": "Skriva",
+		"restart": "Börja om",
+		"clean_view": "Ren vy",
+		"credit": "Foton: Wikimedia Commons och Flickr, vart och ett granskat med ögat och med fotografens namn på bilden (bara fria licenser), visade direkt från där de finns; Flickr-fotona hittades via Openverse. Raser: FCI:s nomenklatur, AKC:s raslista och dess rankning för 2025, samt UKC. Namn, grupper och anteckningar skrivna för det här verktyget. Gjort av @samplesize_1.",
+		"intro_title": "Lär dig alla hundraser",
+		"intro_1": "<b>387 raser</b>: varje ras som FCI erkänner, varje AKC-ras och några vanliga som bara United Kennel Club listar. Börja med <b>Populära</b> (60), sedan <b>AKC</b>:s 206, sedan <b>Alla raser</b>.",
+		"intro_2": "Att välja är lättare än att skriva: byt <b>Svara genom att</b> i Inställningar när du är redo. <b>Korsningar</b> (labradoodle, cavapoo…) är inga raser: där namnger du de två föräldrarna.",
+		"intro_3": "Fotona kommer från Wikimedia Commons och Flickr, vart och ett granskat med ögat, och laddas medan du spelar. Dina framsteg stannar i den här webbläsaren. Rasnamnen på svenska; anteckningarna på engelska.",
+		"start": "Starta",
+		"key_space": "Mellanslag",
+		"set.popular": "Populära",
+		"set.akc": "AKC",
+		"set.every": "Alla raser",
+		"set.crosses": "Korsningar",
+		"set_hint.popular": "De {n} raser du troligast möter: AKC:s topp 50 för 2025 och tio till som är vanliga över hela världen.",
+		"set_hint.akc": "Alla {n} raser som American Kennel Club erkänner (dess collie i båda pälsvarianterna, som två raser).",
+		"set_hint.every": "Alla {n}: varje FCI-ras, varje AKC-ras och sju vanliga UKC-raser som pitbull.",
+		"set_hint.crosses": "{n} designerkorsningar. De är inga raser och varierar för mycket för att kännas igen på ett foto, så du namnger deras två föräldraraser.",
+		"set_title.popular": "De {n} populära raserna",
+		"set_title.akc": "De {n} AKC-raserna",
+		"set_title.every": "Alla {n} raser",
+		"group_title": "{group}: {n}",
+		"crosses_title": "{n} designerkorsningar",
+		"group.herding": "Vall- och boskapshundar",
+		"group.pinscher": "Pinschrar och schnauzrar",
+		"group.mastiff": "Molosser och bergshundar",
+		"group.terrier": "Terrier",
+		"group.spitz": "Spetsar och urtyper",
+		"group.scent": "Drivande hundar",
+		"group.pointer": "Stående fågelhundar",
+		"group.retriever": "Retriever och spaniel",
+		"group.companion": "Sällskapshundar",
+		"group.sighthound": "Vinthundar",
+		"kind.herding": "vallhund",
+		"kind.pinscher": "pinscher eller schnauzer",
+		"kind.mastiff": "molosser eller bergshund",
+		"kind.terrier": "terrier",
+		"kind.spitz": "spets eller hund av urtyp",
+		"kind.scent": "drivande hund",
+		"kind.pointer": "stående fågelhund",
+		"kind.retriever": "retriever, spaniel eller vattenhund",
+		"kind.companion": "sällskapshund",
+		"kind.sighthound": "vinthund",
+		"size.T": "mycket liten",
+		"size.S": "liten",
+		"size.M": "medelstor",
+		"size.L": "stor",
+		"size.G": "jättestor",
+		"all_groups": "Alla grupper",
+		"all_crosses": "Alla korsningar",
+		"rail_path": "Grupperna följer FCI:s: hundar avlade för samma arbete brukar likna varandra.",
+		"rail_crosses": "Första generationens korsningar av två raser, namngivna efter föräldrarna.",
+		"mode_hint.study": "Bläddra bland raserna. Tryck på en för dess foton, vad du ska titta efter och raserna som liknar den.",
+		"mode_hint.practice": "Namnge rasen på varje foto. Raser du inte lärt dig kommer oftast, och missar kommer tillbaka.",
+		"mode_hint.test": "Alla {n} en gång var, på tid, utan hjälp. Ditt bästa resultat sparas.",
+		"mode_hint_crosses.study": "Bläddra bland korsningarna. Tryck på en för att se dess två föräldraraser.",
+		"mode_hint_crosses.practice": "Namnge de två föräldraraserna till varje korsning. Missar kommer tillbaka.",
+		"mode_hint_crosses.test": "Alla {n} korsningar en gång var, på tid. Ditt bästa resultat sparas.",
+		"answer_hint.choose": "Välj bland fyra. De felaktiga är raser som liknar den, när det finns några.",
+		"answer_hint.type": "Skriv namnet. Andra namn räknas också (även de engelska), liksom ett litet fel i ett långt namn.",
+		"answer_hint_crosses": "Korsningar besvaras alltid genom att välja: fyra föräldrapar.",
+		"keys_study": "<kbd>←</kbd> <kbd>→</kbd> föregående och nästa ras · <kbd>Mellanslag</kbd> nästa foto · <kbd>B</kbd> tillbaka till alla · <kbd>P</kbd> öva",
+		"keys_choose": "<kbd>1</kbd>–<kbd>4</kbd> välj · <kbd>Mellanslag</kbd> nästa",
+		"keys_type": "<kbd>Enter</kbd> kontrollera · <kbd>Mellanslag</kbd> nästa",
+		"best_test": "Bästa test här: <b>{score}/{total}</b> på {time}",
+		"no_test": "Inget test gjort här än.",
+		"which_breed": "Vilken ras är det här?",
+		"pick_meta": "Välj namnet",
+		"type_meta": "Skriv namnet",
+		"type_ph": "Rasnamn",
+		"type_aria": "Rasens namn",
+		"check": "Kontrollera",
+		"hint": "Ledtråd",
+		"hint_1": "En {size} {kind} från {country}",
+		"show_answer": "Visa svaret",
+		"skip": "Hoppa över",
+		"which_one": "Vilken {word}?",
+		"be_specific": "Mer än en ras kallas så: säg vilken",
+		"could_be": "Det kan vara: {names}.",
+		"cross_ask": "Vilka två raser blir en {name}?",
+		"cross_meta": "Välj föräldrarna",
+		"cross_short": "Designerkorsning",
+		"cross_note": "En {name} är en första generationens korsning av två raser, ingen egen ras: valparna varierar, även i samma kull.",
+		"again": "igen",
+		"n_of": "{i} av {n}",
+		"correct": "Rätt",
+		"correct_spelled": "Rätt: det stavas {name}",
+		"correct_hinted": "Rätt, med ledtråd",
+		"not_quite": "Inte riktigt",
+		"the_answer": "Svaret",
+		"you_said": "Du svarade {name}",
+		"you_said_short": "du svarade {name}",
+		"not_a_breed": "”{text}” är ingen ras vi känner till",
+		"that_was": "{name}: {note}",
+		"to_come_back": {
+			"one": "{n} kommer tillbaka",
+			"other": "{n} kommer tillbaka"
+		},
+		"also_called": "Kallas även {names}",
+		"next": "Nästa",
+		"test_was": "Det var den här",
+		"result": "resultat",
+		"perfect": "Perfekt!",
+		"score_line": "{score} av {total} rätt",
+		"in_time": "på {time}",
+		"new_best": "nytt rekord",
+		"skipped_n": {
+			"one": "{n} foto laddades inte",
+			"other": "{n} foton laddades inte"
+		},
+		"missed_below": "De du missade finns nedan. Tryck på en för att studera den.",
+		"nothing_missed": "Inget missat.",
+		"score": "Poäng",
+		"time": "Tid",
+		"skipped": "överhoppade",
+		"study_it": "Studera den här rasen",
+		"try_again": "Försök igen",
+		"study_tip": "Tryck på en ras för att se den på nära håll. Bockade är inlärda: två rätt i rad när du övar, eller rätt i ett test.",
+		"crosses_tip": "Tryck på en korsning för att se föräldrarna.",
+		"learned_n": "{n} av {total} inlärda",
+		"look_for": "Vad du ska titta efter",
+		"mixed_up_with": "Förväxlas lätt med",
+		"wikipedia": "Läs mer på Wikipedia (på engelska)",
+		"all_breeds": "Alla raser",
+		"prev_breed": "Föregående",
+		"next_breed": "Nästa",
+		"practise_these": "Öva på de här",
+		"fci_no": "FCI {n}",
+		"akc_rank": "AKC nr {n} 2025",
+		"akc_new": "AKC, ny 2026",
+		"ukc": "UKC",
+		"nothing_here": "Inga raser här",
+		"nothing_here_meta": "Urvalet har inga raser i den här gruppen. Välj en annan grupp eller ett annat urval.",
+		"photo_loading": "Laddar foto",
+		"photo_alt": "En {name}",
+		"photo_alt_quiz": "En hund att namnge",
+		"photo_prev": "Föregående foto",
+		"photo_next": "Nästa foto",
+		"photo_credit": "Foto: {who}{licence} · {src}",
+		"photo_credit_src": "Foto{licence} · {src}",
+		"commons": "Wikimedia Commons",
+		"flickr": "Flickr",
+		"no_photo": "Inget foto kunde laddas",
+		"no_photo_title": "Inget foto"
+	},
+	"breeds": {
+		"groenendael": [
+			"Groenendael",
+			"Belgisk vallhund groenendael"
+		],
+		"tervuren": [
+			"Tervueren",
+			"Belgisk vallhund tervueren"
+		],
+		"malinois": [
+			"Malinois",
+			"Belgisk vallhund malinois"
+		],
+		"laekenois": [
+			"Laekenois",
+			"Belgisk vallhund laekenois"
+		],
+		"cardigan-corgi": [
+			"Welsh corgi cardigan"
+		],
+		"pembroke-corgi": [
+			"Welsh corgi pembroke"
+		],
+		"catalan-sheepdog": [
+			"Katalansk vallhund"
+		],
+		"portuguese-sheepdog": [
+			"Portugisisk vallhund"
+		],
+		"pyrenean-shepherd": [
+			"Pyreneisk vallhund"
+		],
+		"slovak-cuvac": [
+			"Slovakisk cuvac"
+		],
+		"rough-collie": [
+			"Collie, långhårig",
+			"Långhårig collie"
+		],
+		"german-shepherd": [
+			"Schäfer",
+			"Tysk schäferhund"
+		],
+		"dutch-shepherd": [
+			"Holländsk herdehund"
+		],
+		"polish-lowland-sheepdog": [
+			"Polsk lågländsk vallhund",
+			"PON"
+		],
+		"tatra-shepherd": [
+			"Polsk tatrahund"
+		],
+		"croatian-sheepdog": [
+			"Kroatisk vallhund"
+		],
+		"australian-cattle-dog": [
+			"Australian cattledog"
+		],
+		"smooth-collie": [
+			"Collie, korthårig",
+			"Korthårig collie"
+		],
+		"saarloos-wolfdog": [
+			"Saarlooswolfhond"
+		],
+		"majorca-shepherd": [
+			"Mallorcansk vallhund",
+			"Ca de bestiar"
+		],
+		"south-russian-shepherd": [
+			"Sydrysk ovtjarka"
+		],
+		"czechoslovakian-wolfdog": [
+			"Tjeckoslovakisk varghund"
+		],
+		"white-swiss-shepherd": [
+			"Vit herdehund",
+			"Berger blanc suisse"
+		],
+		"mioritic-shepherd": [
+			"Rumänsk mioritic-vallhund"
+		],
+		"carpathian-shepherd": [
+			"Rumänsk karpaterhund"
+		],
+		"bohemian-shepherd": [
+			"Bohemisk vallhund",
+			"Chodský pes"
+		],
+		"mini-american-shepherd": [
+			"Miniature american shepherd"
+		],
+		"austrian-pinscher": [
+			"Österrikisk pinscher"
+		],
+		"giant-schnauzer": [
+			"Riesenschnauzer"
+		],
+		"standard-schnauzer": [
+			"Mellanschnauzer"
+		],
+		"miniature-schnauzer": [
+			"Dvärgschnauzer"
+		],
+		"german-pinscher": [
+			"Tysk pinscher"
+		],
+		"miniature-pinscher": [
+			"Dvärgpinscher"
+		],
+		"black-russian-terrier": [
+			"Svart terrier",
+			"Rysk svart terrier"
+		],
+		"bernese": [
+			"Berner sennenhund"
+		],
+		"appenzeller": [
+			"Appenzeller sennenhund"
+		],
+		"entlebucher": [
+			"Entlebucher sennenhund"
+		],
+		"newfoundland": [
+			"Newfoundlandshund"
+		],
+		"greater-swiss": [
+			"Grosser schweizer sennenhund"
+		],
+		"st-bernard": [
+			"Sankt bernhardshund",
+			"Bernhardiner"
+		],
+		"spanish-mastiff": [
+			"Spansk mastiff"
+		],
+		"pyrenean-mastiff": [
+			"Pyreneisk mastiff"
+		],
+		"pyrenean-mountain-dog": [
+			"Pyreneisk berghund"
+		],
+		"bulldog": [
+			"Engelsk bulldogg",
+			"Bulldogg"
+		],
+		"estrela-mountain-dog": [
+			"Estrelahund"
+		],
+		"neapolitan-mastiff": [
+			"Mastino napoletano"
+		],
+		"tibetan-mastiff": [
+			"Tibetansk mastiff"
+		],
+		"great-dane": [
+			"Grand danois"
+		],
+		"caucasian-shepherd": [
+			"Kaukasisk ovtjarka"
+		],
+		"kangal": [
+			"Kangal",
+			"Anatolisk herdehund (kangal)"
+		],
+		"central-asian-shepherd": [
+			"Centralasiatisk ovtjarka"
+		],
+		"saint-miguel-cattle-dog": [
+			"Cão fila de são miguel",
+			"São miguel-hund"
+		],
+		"danish-swedish-farmdog": [
+			"Dansk-svensk gårdshund"
+		],
+		"bucovina-shepherd": [
+			"Rumänsk bucovina-vallhund"
+		],
+		"continental-bulldog": [
+			"Kontinental bulldogg"
+		],
+		"romanian-raven-shepherd": [
+			"Rumänsk korpvallhund"
+		],
+		"airedale": [
+			"Airedaleterrier"
+		],
+		"cairn-terrier": [
+			"Cairnterrier"
+		],
+		"australian-terrier": [
+			"Australisk terrier"
+		],
+		"bedlington": [
+			"Bedlingtonterrier"
+		],
+		"bull-terrier": [
+			"Bullterrier"
+		],
+		"smooth-fox-terrier": [
+			"Foxterrier, släthårig",
+			"Släthårig foxterrier"
+		],
+		"english-toy-terrier": [
+			"Engelsk toyterrier"
+		],
+		"wheaten-terrier": [
+			"Irish softcoated wheaten terrier"
+		],
+		"lakeland-terrier": [
+			"Lakelandterrier"
+		],
+		"manchester-terrier": [
+			"Manchesterterrier"
+		],
+		"norwich-terrier": [
+			"Norwichterrier"
+		],
+		"scottish-terrier": [
+			"Skotsk terrier"
+		],
+		"sealyham": [
+			"Sealyhamterrier"
+		],
+		"skye-terrier": [
+			"Skyeterrier"
+		],
+		"staffordshire-bull-terrier": [
+			"Staffordshire bullterrier"
+		],
+		"welsh-terrier": [
+			"Welshterrier"
+		],
+		"yorkshire-terrier": [
+			"Yorkshireterrier"
+		],
+		"german-hunting-terrier": [
+			"Tysk jaktterrier"
+		],
+		"irish-terrier": [
+			"Irländsk terrier"
+		],
+		"wire-fox-terrier": [
+			"Foxterrier, strävhårig",
+			"Strävhårig foxterrier"
+		],
+		"australian-silky": [
+			"Silkyterrier",
+			"Australisk silkyterrier"
+		],
+		"cesky-terrier": [
+			"Tjeckisk terrier"
+		],
+		"japanese-terrier": [
+			"Japansk terrier"
+		],
+		"norfolk-terrier": [
+			"Norfolkterrier"
+		],
+		"brazilian-terrier": [
+			"Brasiliansk terrier"
+		],
+		"miniature-bull-terrier": [
+			"Bullterrier, miniatyr",
+			"Miniatyrbullterrier"
+		],
+		"american-hairless-terrier": [
+			"Amerikansk nakenterrier"
+		],
+		"dachshund": [
+			"Tax"
+		],
+		"swedish-vallhund": [
+			"Västgötaspets",
+			"Svensk vallhund"
+		],
+		"karelian-bear-dog": [
+			"Karelsk björnhund"
+		],
+		"finnish-spitz": [
+			"Finsk spets"
+		],
+		"ibizan-hound": [
+			"Podenco ibicenco"
+		],
+		"portuguese-podengo": [
+			"Podengo português"
+		],
+		"keeshond": [
+			"Keeshond",
+			"Wolfsspitz"
+		],
+		"pomeranian": [
+			"Pomeranian",
+			"Dvärgspets"
+		],
+		"german-spitz": [
+			"Tysk spets"
+		],
+		"swedish-lapphund": [
+			"Svensk lapphund"
+		],
+		"finnish-lapphund": [
+			"Finsk lapphund"
+		],
+		"canadian-eskimo-dog": [
+			"Kanadensisk eskimåhund"
+		],
+		"samoyed": [
+			"Samojedhund"
+		],
+		"xoloitzcuintle": [
+			"Mexikansk nakenhund",
+			"Xoloitzcuintle"
+		],
+		"norwegian-buhund": [
+			"Norsk buhund"
+		],
+		"norwegian-elkhound": [
+			"Norsk älghund, grå",
+			"Gråhund"
+		],
+		"alaskan-malamute": [
+			"Alaskan malamute"
+		],
+		"pharaoh-hound": [
+			"Faraohund"
+		],
+		"japanese-spitz": [
+			"Japansk spets"
+		],
+		"lundehund": [
+			"Norsk lundehund"
+		],
+		"black-norwegian-elkhound": [
+			"Norsk älghund, svart"
+		],
+		"canaan-dog": [
+			"Kanaanhund"
+		],
+		"greenland-dog": [
+			"Grönlandshund"
+		],
+		"lapponian-herder": [
+			"Lapsk vallhund"
+		],
+		"icelandic-sheepdog": [
+			"Isländsk fårhund"
+		],
+		"russo-european-laika": [
+			"Rysk-europeisk lajka"
+		],
+		"east-siberian-laika": [
+			"Östsibirisk lajka"
+		],
+		"west-siberian-laika": [
+			"Västsibirisk lajka"
+		],
+		"peruvian-hairless": [
+			"Peruansk nakenhund"
+		],
+		"yakutian-laika": [
+			"Jakutisk lajka"
+		],
+		"american-eskimo": [
+			"Amerikansk eskimåhund"
+		],
+		"jindo": [
+			"Koreansk jindo"
+		],
+		"american-akita": [
+			"Amerikansk akita"
+		],
+		"finnish-hound": [
+			"Finsk stövare"
+		],
+		"polish-hound": [
+			"Polsk stövare"
+		],
+		"swiss-hound": [
+			"Schweizisk stövare"
+		],
+		"small-swiss-hound": [
+			"Liten schweizisk stövare"
+		],
+		"styrian-hound": [
+			"Steirischer rauhhaarbracke"
+		],
+		"brandlbracke": [
+			"Brandlbracke",
+			"Österrikisk brackhund"
+		],
+		"tyrolean-hound": [
+			"Tiroler bracke"
+		],
+		"bloodhound": [
+			"Blodhund",
+			"Bloodhound"
+		],
+		"westphalian-dachsbracke": [
+			"Westfälische dachsbracke"
+		],
+		"smaland-hound": [
+			"Smålandsstövare"
+		],
+		"schillerstovare": [
+			"Schillerstövare"
+		],
+		"hamiltonstovare": [
+			"Hamiltonstövare"
+		],
+		"serbian-hound": [
+			"Serbisk stövare"
+		],
+		"istrian-shorthaired": [
+			"Istarski kratkodlaki gonič",
+			"Korthårig istrisk stövare"
+		],
+		"istrian-coarsehaired": [
+			"Istarski oštrodlaki gonič",
+			"Strävhårig istrisk stövare"
+		],
+		"dalmatian": [
+			"Dalmatiner"
+		],
+		"english-foxhound": [
+			"Engelsk foxhound"
+		],
+		"segugio-italiano": [
+			"Segugio italiano"
+		],
+		"dunker": [
+			"Dunker",
+			"Norsk stövare"
+		],
+		"sabueso-espanol": [
+			"Sabueso español",
+			"Spansk stövare"
+		],
+		"hanover-hound": [
+			"Hannoveransk viltspårhund"
+		],
+		"hellenic-hound": [
+			"Grekisk stövare"
+		],
+		"bavarian-mountain-hound": [
+			"Bayersk viltspårhund"
+		],
+		"french-tricolour-hound": [
+			"Fransk trefärgad stövare"
+		],
+		"french-white-black-hound": [
+			"Fransk vit och svart stövare"
+		],
+		"serbian-tricolour-hound": [
+			"Serbisk trefärgad stövare"
+		],
+		"transylvanian-hound": [
+			"Transsylvansk stövare"
+		],
+		"slovak-hound": [
+			"Slovakisk stövare"
+		],
+		"alpine-dachsbracke": [
+			"Alpenländische dachsbracke"
+		],
+		"hygen-hound": [
+			"Hygenhund"
+		],
+		"halden-hound": [
+			"Haldenstövare"
+		],
+		"montenegrin-hound": [
+			"Montenegrinsk stövare"
+		],
+		"german-hound": [
+			"Tysk stövare"
+		],
+		"american-foxhound": [
+			"Amerikansk foxhound"
+		],
+		"french-white-orange-hound": [
+			"Fransk vit och orange stövare"
+		],
+		"gonczy-polski": [
+			"Polsk jakthund",
+			"Gończy polski"
+		],
+		"estonian-hound": [
+			"Estnisk stövare"
+		],
+		"pointer": [
+			"Pointer",
+			"Engelsk pointer"
+		],
+		"english-setter": [
+			"Engelsk setter"
+		],
+		"gordon-setter": [
+			"Gordonsetter"
+		],
+		"vizsla": [
+			"Vizsla, korthårig",
+			"Korthårig vizsla",
+			"Vizsla"
+		],
+		"burgos-pointer": [
+			"Perdiguero de burgos"
+		],
+		"brittany": [
+			"Epagneul breton",
+			"Bretagnisk spaniel"
+		],
+		"german-wirehaired-pointer": [
+			"Strävhårig vorsteh"
+		],
+		"small-munsterlander": [
+			"Liten münsterländer"
+		],
+		"blue-picardy-spaniel": [
+			"Epagneul bleu de picardie"
+		],
+		"wirehaired-pointing-griffon": [
+			"Griffon d’arrêt à poil dur korthals",
+			"Korthals griffon"
+		],
+		"picardy-spaniel": [
+			"Epagneul picard"
+		],
+		"pont-audemer-spaniel": [
+			"Epagneul de pont-audemer"
+		],
+		"german-longhaired-pointer": [
+			"Långhårig vorsteh"
+		],
+		"large-munsterlander": [
+			"Stor münsterländer"
+		],
+		"german-shorthaired-pointer": [
+			"Korthårig vorsteh"
+		],
+		"irish-setter": [
+			"Irländsk röd setter"
+		],
+		"french-spaniel": [
+			"Epagneul français",
+			"Fransk spaniel"
+		],
+		"ariege-pointer": [
+			"Braque de l’ariège"
+		],
+		"portuguese-pointer": [
+			"Perdigueiro português",
+			"Portugisisk pointer"
+		],
+		"german-roughhaired-pointer": [
+			"Stichelhaar"
+		],
+		"wirehaired-vizsla": [
+			"Vizsla, strävhårig",
+			"Strävhårig vizsla"
+		],
+		"old-danish-pointer": [
+			"Gammel dansk hønsehund"
+		],
+		"slovak-roughhaired-pointer": [
+			"Slovakisk strävhårig vorsteh"
+		],
+		"irish-red-white-setter": [
+			"Irländsk röd och vit setter"
+		],
+		"english-cocker": [
+			"Engelsk cocker spaniel"
+		],
+		"portuguese-water-dog": [
+			"Portugisisk vattenhund"
+		],
+		"german-spaniel": [
+			"Wachtelhund",
+			"Tysk spaniel"
+		],
+		"curly-coated-retriever": [
+			"Curly coated retriever"
+		],
+		"flat-coated-retriever": [
+			"Flatcoated retriever"
+		],
+		"irish-water-spaniel": [
+			"Irländsk vattenspaniel"
+		],
+		"english-springer": [
+			"Engelsk springer spaniel"
+		],
+		"american-cocker": [
+			"Amerikansk cocker spaniel"
+		],
+		"american-water-spaniel": [
+			"Amerikansk vattenspaniel"
+		],
+		"spanish-water-dog": [
+			"Spansk vattenhund"
+		],
+		"maltese": [
+			"Malteser"
+		],
+		"brussels-griffon": [
+			"Griffon bruxellois"
+		],
+		"griffon-belge": [
+			"Griffon belge"
+		],
+		"french-bulldog": [
+			"Fransk bulldogg"
+		],
+		"boston-terrier": [
+			"Bostonterrier"
+		],
+		"poodle": [
+			"Pudel"
+		],
+		"japanese-chin": [
+			"Japansk chin"
+		],
+		"tibetan-terrier": [
+			"Tibetansk terrier"
+		],
+		"bichon-frise": [
+			"Bichon frisé"
+		],
+		"tibetan-spaniel": [
+			"Tibetansk spaniel"
+		],
+		"havanese": [
+			"Bichon havanais"
+		],
+		"pug": [
+			"Mops"
+		],
+		"chinese-crested": [
+			"Chinese crested dog",
+			"Kinesisk nakenhund"
+		],
+		"russian-toy": [
+			"Russkiy toy",
+			"Rysk toy"
+		],
+		"prague-ratter": [
+			"Pražský krysařík",
+			"Prags råttfångare"
+		],
+		"bolonka": [
+			"Bolonka zwetna"
+		],
+		"irish-wolfhound": [
+			"Irländsk varghund"
+		],
+		"deerhound": [
+			"Deerhound",
+			"Skotsk hjorthund"
+		],
+		"borzoi": [
+			"Borzoi",
+			"Rysk vinthund"
+		],
+		"italian-greyhound": [
+			"Italiensk vinthund"
+		],
+		"afghan-hound": [
+			"Afghanhund"
+		],
+		"magyar-agar": [
+			"Magyar agár",
+			"Ungersk vinthund"
+		],
+		"galgo": [
+			"Galgo español",
+			"Spansk vinthund"
+		],
+		"polish-greyhound": [
+			"Chart polski",
+			"Polsk vinthund"
+		],
+		"kazakh-tazy": [
+			"Kazakisk tazy"
+		],
+		"anatolian-shepherd": [
+			"Anatolisk herdehund"
+		],
+		"american-bulldog": [
+			"Amerikansk bulldogg"
+		],
+		"catahoula": [
+			"Catahoula leopard dog"
+		]
+	},
+	"countries": {
+		"Belgium": "Belgien",
+		"Great Britain": "Storbritannien",
+		"France": "Frankrike",
+		"Hungary": "Ungern",
+		"Spain": "Spanien",
+		"Portugal": "Portugal",
+		"Slovakia": "Slovakien",
+		"Germany": "Tyskland",
+		"Italy": "Italien",
+		"Netherlands": "Nederländerna",
+		"Poland": "Polen",
+		"Croatia": "Kroatien",
+		"Australia": "Australien",
+		"Russia": "Ryssland",
+		"Czechoslovakia": "Tjeckoslovakien",
+		"United States": "USA",
+		"Switzerland": "Schweiz",
+		"Romania": "Rumänien",
+		"England": "England",
+		"Czechia": "Tjeckien",
+		"Austria": "Österrike",
+		"North Macedonia": "Nordmakedonien",
+		"Serbia": "Serbien",
+		"Canada": "Kanada",
+		"Brazil": "Brasilien",
+		"Tibet (China)": "Tibet (Kina)",
+		"Morocco": "Marocko",
+		"Japan": "Japan",
+		"Slovenia": "Slovenien",
+		"Argentina": "Argentina",
+		"China": "Kina",
+		"Denmark": "Danmark",
+		"Turkey": "Turkiet",
+		"Uruguay": "Uruguay",
+		"Bosnia and Herzegovina": "Bosnien och Hercegovina",
+		"Sweden": "Sverige",
+		"Ireland": "Irland",
+		"Central Africa": "Centralafrika",
+		"Finland": "Finland",
+		"Mexico": "Mexiko",
+		"Norway": "Norge",
+		"Malta": "Malta",
+		"Israel": "Israel",
+		"Greenland": "Grönland",
+		"Iceland": "Island",
+		"Peru": "Peru",
+		"South Korea": "Sydkorea",
+		"Thailand": "Thailand",
+		"Taiwan": "Taiwan",
+		"Indonesia": "Indonesien",
+		"South Africa": "Sydafrika",
+		"Greece": "Grekland",
+		"Montenegro": "Montenegro",
+		"Estonia": "Estland",
+		"Colombia": "Colombia",
+		"Mediterranean": "Medelhavet",
+		"Cuba": "Kuba",
+		"Madagascar": "Madagaskar",
+		"Afghanistan": "Afghanistan",
+		"Middle East": "Mellanöstern",
+		"Mali": "Mali",
+		"Kazakhstan": "Kazakstan"
+	},
+	"notes": {
+		"groenendael": "Den långhåriga svarta belgiska vallhunden: helsvart päls med stor krage, ståndöron och ett fint, elegant huvud.",
+		"tervuren": "Den långhåriga gulbruna belgiska vallhunden: mahognyfärgad päls med svarta hårspetsar, svart mask och yvig krage.",
+		"malinois": "Den korthåriga gulbruna belgiska vallhunden: torr, kvadratisk och högbent med svart mask och ståndöron. Lättare än en schäfer, med rak rygg.",
+		"laekenois": "Den strävhåriga belgiska vallhunden: rufsig, sträv gulbrun päls och skäggig nos på samma smidiga kropp.",
+		"old-english-sheepdog": "Stor, lurvig grå och vit hund med hår över ögonen och päronformad kropp, högre över bakdelen än över manken.",
+		"cardigan-corgi": "Lång och låg corgi med lång rävsvans, stora rundade öron och ofta blue merle eller tigrerad.",
+		"pembroke-corgi": "Kortbent röd och vit vallhund med spetsiga ståndöron och oftast utan svans. Cardigan har lång svans.",
+		"beauceron": "Stor svart fransk vallhund med tanteckning, tanfärgade \"röda strumpor\" och dubbla sporrar på bakbenen.",
+		"komondor": "En enorm vit vakthund täckt från huvud till svans av långa, tovade snören, som en gående mopp.",
+		"kuvasz": "Stor helvit ungersk vakthund med vågig päls och kilformat huvud med mörka ögon.",
+		"puli": "Medelstor ungersk vallhund med snörpäls, oftast svart. Mycket mindre än den vita komondoren.",
+		"pumi": "Ungersk vallhund med lockig päls, långt huvud och ståndöron med vikta spetsar.",
+		"schipperke": "Liten svart belgisk hund med rävansikte, ståndöron och en yvig krage som får framdelen att se större ut än bakdelen.",
+		"catalan-sheepdog": "Lurvig medelstor vallhund från Katalonien med gulbrun och grå päls i flera nyanser och långt hår i ansiktet.",
+		"shetland-sheepdog": "Ser ut som en liten långhårig collie: lång dubbel päls, man, öron med vikta spetsar och ett fint kilformat huvud.",
+		"portuguese-sheepdog": "Lurvig medelstor vallhund med skäggigt apansikte, gulbrun, grå eller svart.",
+		"briard": "Stor fransk vallhund med lång, lätt vågig päls, lugg över ögonen och dubbla sporrar bak.",
+		"pyrenean-shepherd": "Den minsta franska vallhunden: torr och livlig med rufsig päls och trekantigt ansikte (långhårig eller slätansiktad).",
+		"slovak-cuvac": "Vit slovakisk berghund, som en lättare kuvasz med tjock, vågig päls.",
+		"rough-collie": "Stor collie med lång, flödande päls, yvig man och ett långt, slätt kilformat huvud (Lassie). Större än en sheltie.",
+		"german-shepherd": "Stor vallhund med ståndöron och sluttande rygg, oftast svart med tanteckning och sadel. Längre och djupare i kroppen än en malinois.",
+		"bouvier-des-ardennes": "Strävhårig belgisk boskapshund, rufsigare och mindre än bouvier des Flandres, ofta utan svans.",
+		"berger-picard": "Smidig fransk vallhund med sträv gulbrun eller tigrerad päls, stora ståndöron och J-formad svans.",
+		"bouvier-des-flandres": "Stor, kraftig boskapshund med sträv päls, tjockt skägg och mustasch och ett kantigt huvud som ser klippt ut.",
+		"bergamasco": "Stor italiensk vallhund vars grå päls bildar platta, tovade sjok i stället för runda snören.",
+		"maremma": "Stor vit italiensk boskapsvaktare med sträv päls, björnhuvud och man runt halsen.",
+		"dutch-shepherd": "Byggd som en malinois men alltid tigrerad (guld eller silver), korthårig, långhårig eller strävhårig.",
+		"mudi": "Ungersk vallhund med vågig päls, kort nos och ståndöron, ofta merle, svart eller brun.",
+		"polish-lowland-sheepdog": "Medelstor, kompakt lurvig vallhund med hår över ögonen, lite som en liten bearded collie.",
+		"tatra-shepherd": "Stor vit polsk berghund med tjock päls, mörka ögon och man.",
+		"bearded-collie": "Smidig, långsträckt lurvig vallhund med lång päls som delar sig längs ryggen, skägg och glatt, vaket uttryck.",
+		"croatian-sheepdog": "Medelstor svart vallhund med vågig till lockig päls på kroppen och kort hår i ansiktet.",
+		"australian-cattle-dog": "Muskulös, kompakt boskapshund med blå eller röd prickig päls, mask över ett eller båda ögonen och ståndöron.",
+		"australian-kelpie": "Smidig, rävlik australisk vallhund med ståndöron och kort päls i svart, rött eller tan.",
+		"smooth-collie": "Samma kropp och huvud som den långhåriga collien, men med kort, tät päls.",
+		"border-collie": "Medelstor, atletisk vallhund, nästan alltid svartvit, med hukande, stirrande blick och halvresta öron.",
+		"saarloos-wolfdog": "Hög, gänglig, varglik hund med ljusgula ögon och varggrå eller rödaktig päls.",
+		"schapendoes": "Medelstor holländsk vallhund med lång, torr, lurvig päls och en lång, högt buren svans med fanor.",
+		"majorca-shepherd": "Stor, torr, helsvart spansk vallhund med långt huvud och kort eller lång päls.",
+		"south-russian-shepherd": "Enorm rysk vakthund under en lång, vit, lurvig päls som döljer ögonen.",
+		"czechoslovakian-wolfdog": "Varg korsad med schäfer: varggrå med ljus mask, bärnstensfärgade ögon och korta ståndöron.",
+		"australian-shepherd": "Medelstor vallhund, ofta blue eller red merle med koppar- och vita tecken, yvig päls och kort eller kuperad svans.",
+		"white-swiss-shepherd": "Byggd som en schäfer men helvit och med rakare rygg.",
+		"mioritic-shepherd": "Stor, lurvig rumänsk vakthund, vit eller ljusgrå, som en jätte-bobtail utan stubbsvans.",
+		"carpathian-shepherd": "Stor vargfärgad rumänsk boskapsvaktare med tjock päls och ljusare gulbrungrå kropp.",
+		"stumpy-tail-cattle-dog": "Som en högbentare australian cattledog med medfödd stubbsvans, blå eller röd prickig.",
+		"lancashire-heeler": "Liten, långsträckt svart boskapshund med tanteckning och ståndöron, som en pytteliten manchesterterrier på corgiben.",
+		"bohemian-shepherd": "Medelstor tjeckisk vallhund med lång svart päls med tanteckning, krage och små ståndöron.",
+		"mini-american-shepherd": "En mindre australian shepherd: samma merlepäls, koppartecken och korta svans i ungefär två tredjedels storlek.",
+		"austrian-pinscher": "Kraftig medelstor gårdshund, gul eller röd med vita tecken, brett huvud och rosenöron.",
+		"dobermann": "Slät, kvadratisk och muskulös, svart (eller brun) med rostfärgade tecken ovanför ögonen, på nosen och bröstet.",
+		"giant-schnauzer": "Den största schnauzern: svart eller peppar och salt, med skägg och ögonbryn på en stor, kraftfull kropp.",
+		"standard-schnauzer": "Den ursprungliga, medelstora schnauzern: strävhårig i peppar och salt eller svart, yviga ögonbryn och skägg.",
+		"miniature-schnauzer": "Liten schnauzer med skägg, ögonbryn och sträv päls, ofta peppar och salt, svart och silver eller vit.",
+		"german-pinscher": "Medelstor släthårig hund, svart och röd eller röd, som en liten dobermann.",
+		"miniature-pinscher": "Pytteliten, högstegad hund med slät röd eller svart päls med tanteckning. Ingen liten dobermann, fast den liknar en.",
+		"affenpinscher": "Pytteliten svart hund med apansikte: yviga ögonbryn, kort nos och sträv päls.",
+		"dutch-smoushond": "Liten gul hund med sträv, rufsig päls, skägg och mustasch, som en halmfärgad terrier.",
+		"black-russian-terrier": "Enorm svart hund med grov, vågig päls och skägg, byggd som en riesenschnauzer.",
+		"sharplaninac": "Stor balkansk boskapsvaktare med tjock järngrå päls, mörkare på ryggen.",
+		"bernese": "Stor långhårig trefärgad hund: svart med tanteckning, vit bläs och bröst. Den enda långhåriga schweiziska sennenhunden.",
+		"appenzeller": "Medelstor korthårig schweizisk trefärgad hund med svansen hårt ringlad över ryggen.",
+		"entlebucher": "Den minsta schweiziska trefärgade hunden, korthårig och kompakt, ofta med medfödd stubbsvans.",
+		"newfoundland": "Enorm, tung vattenhund, oftast svart (också brun eller svartvit), med brett huvud och tjock, oljig päls.",
+		"greater-swiss": "Den största schweiziska trefärgade hunden, korthårig: som en berner sennenhund i slät päls och med mer muskler.",
+		"st-bernard": "Massiv röd och vit berghund med stort huvud och mörk mask, korthårig eller långhårig.",
+		"spanish-mastiff": "Enorm spansk boskapsvaktare med lös hud och djup halsrynka, oftast gulbrun, tigrerad eller varggrå.",
+		"pyrenean-mastiff": "Jättelik vit mastiff med stora, skarpt avgränsade fläckar på huvudet och längre päls än den spanska mastiffen.",
+		"rafeiro-alentejo": "Stor portugisisk mastiff med björnhuvud, oftast svart, varggrå eller gulbrun med vitt.",
+		"dogue-de-bordeaux": "Massiv rödgul mastiff med ett enormt, rynkigt huvud, kort nos med underbett och ingen svart mask.",
+		"pyrenean-mountain-dog": "Enorm, ståtlig vit hund med tjock päls, ofta med grävlingsfärgade eller grå fläckar på huvudet och dubbla sporrar bak.",
+		"boxer": "Kvadratisk och muskulös, gulbrun eller tigrerad, med svart mask och kort, uppåtvänd nos med underbett.",
+		"leonberger": "Jättelik guld- till rödfärgad hund med lejonman och svart mask.",
+		"rottweiler": "Kraftig svart hund med skarpa rostfärgade tecken på kinder, nos, bröst och ben, och brett huvud.",
+		"bulldog": "Låg, bred och tung, med platt ansikte, stort rynkigt huvud, underbett och rosenöron.",
+		"bullmastiff": "Kraftig gulbrun, röd eller tigrerad vakthund med svart mask och kvadratiskt, rynkigt huvud. Kortare i benen och mer kompakt än mastiffen.",
+		"castro-laboreiro": "Torr, vargfärgad portugisisk berghund, mörkt tigrerad med mörkare mask.",
+		"estrela-mountain-dog": "Stor portugisisk vakthund, gulbrun eller varggrå med mörk mask, lång- eller korthårig och med krokformad svans.",
+		"hovawart": "Långhårig tysk vakthund, svart, svart och guld eller blond. Liknar en smidigare golden retriever med längre huvud; svart och guld är den klassiska färgen.",
+		"neapolitan-mastiff": "Enorm mastiff täckt av lösa veck och rynkor, oftast grå (blå), svart eller mahogny.",
+		"fila-brasileiro": "Stor brasiliansk mastiff med lös hud, halsrynka, hängande öron och en rygg som är högre över bakdelen än över manken.",
+		"landseer": "Jättelik vit hund med svarta fläckar, byggd som en newfoundlandshund men högre och lättare.",
+		"tibetan-mastiff": "Massiv hund med lejonman, ofta svart med tanteckning, guld eller röd, och svansen ringlad över ryggen.",
+		"great-dane": "Jättelik, elegant hund med långt, rektangulärt huvud, gulbrun, tigrerad, blå, svart, harlekin eller merle.",
+		"aidi": "Marockansk berghund med tjock päls, yvig svans och björnhuvud, oftast vit eller gulbrun.",
+		"ca-de-bou": "Medelstor till stor spansk molosser, gulbrun eller tigrerad, med brett huvud, rosenöron och svart mask.",
+		"tosa": "Stor japansk kampmastiff, oftast rödgul, med brett huvud och små hängande öron.",
+		"mastiff": "En av de tyngsta raserna: aprikos, gulbrun eller tigrerad med svart mask och svarta öron och brett, kvadratiskt huvud.",
+		"karst-shepherd": "Slovensk boskapsvaktare med tjock järngrå päls, mörkare på ryggen, och mörk mask.",
+		"dogo-argentino": "Stor, helvit, muskulös jakthund med kort päls och kraftigt huvud.",
+		"shar-pei": "Medelstor hund täckt av djupa rynkor, med \"flodhästnos\", pyttesmå öron och blåsvart tunga.",
+		"broholmer": "Stor dansk mastiff, gul med svart mask (eller svart), lättare än en engelsk mastiff.",
+		"caucasian-shepherd": "Enorm, tung vakthund med tjock päls som en björn, ofta grå, gulbrun eller röd med mörk mask.",
+		"kangal": "Stor turkisk vakthund med kort, tät ljust gulbrun päls, svart mask och svarta öron och ringlad svans.",
+		"central-asian-shepherd": "Massiv boskapsvaktare med brett huvud, ofta kuperade öron och kort eller medellång päls i många färger.",
+		"saint-miguel-cattle-dog": "Muskulös boskapshund från Azorerna, nästan alltid tigrerad, med brett huvud och ofta kuperade öron.",
+		"cane-corso": "Stor, atletisk italiensk mastiff, svart, grå eller gulbrun, med brett huvud och mindre lös hud än mastino napoletano.",
+		"presa-canario": "Kraftig molosser från Kanarieöarna, gulbrun eller tigrerad med svart mask och stort kvadratiskt huvud.",
+		"cimarron-uruguayo": "Muskulös uruguayansk hund, tigrerad eller gulbrun med svart mask, kort päls och ett medelstort mastiffhuvud.",
+		"bosnian-shepherd": "Stor balkansk berghund med lång, tjock päls, mest vit med färgade fläckar, och plymsvans.",
+		"danish-swedish-farmdog": "Liten, kompakt vit hund med svarta, tanfärgade eller bruna fläckar, som en kraftig jack russell.",
+		"bucovina-shepherd": "Enorm rumänsk vakthund, vit eller ljus med svarta eller grå fläckar, med tjock päls.",
+		"transmontano-mastiff": "Stor portugisisk boskapsvaktare med tjock päls, ofta vargfärgad eller fläckig, och mörk mask.",
+		"continental-bulldog": "Schweizisk bulldogg avlad för att andas lättare: längre nos och ben och färre rynkor än engelsk bulldogg.",
+		"romanian-raven-shepherd": "Stor rumänsk vallhund, svart eller svart med tanteckning, med tjock päls.",
+		"campeiro-bulldog": "Brasiliansk boskapsbulldogg med stort huvud, gulbrun eller tigrerad päls och längre nos än engelsk bulldogg.",
+		"kerry-blue": "Medelstor terrier med mjuk, vågig blågrå päls (svart som valp) och långt skägg.",
+		"cairn-terrier": "Liten, rufsig skotsk terrier med rävansikte, små ståndöron och väderbeständig päls i vete, röd, grå eller tigrerad (Toto).",
+		"airedale": "Den största terriern: tan med svart sadel, sträv päls, långt skägg och små vikta öron.",
+		"australian-terrier": "Liten, långsträckt terrier, blå och tan eller röd, med mjuk tofs och en krage av längre hår kring halsen.",
+		"bedlington": "Ser ut som ett lamm: päronformat huvud utan stop, mjuk lockig päls, tofs och välvd rygg.",
+		"border-terrier": "Liten, enkel brukshundsterrier med utterhuvud, sträv päls (röd, grizzle och tan, blå och tan) och små hängande öron.",
+		"bull-terrier": "Muskulös terrier med ett unikt äggformat huvud, små trekantiga ögon och inget stop mellan panna och nos.",
+		"smooth-fox-terrier": "Kvadratisk, mest vit terrier med tan- eller svarta fläckar, platt skalle och vikta V-öron. Kort, slät päls.",
+		"english-toy-terrier": "Pytteliten slät svart terrier med tanteckning och ståndöron formade som en ljuslåga: en miniatyr-manchesterterrier.",
+		"wheaten-terrier": "Medelstor irländsk terrier med mjuk, silkig, vågig päls i moget vetes färg, som faller ner över ögonen.",
+		"lakeland-terrier": "Liten, kvadratisk strävhårig terrier, ofta svart och tan eller röd, med skägg: som en liten welsh- eller airedaleterrier.",
+		"manchester-terrier": "Slät svart terrier med skarp tanteckning, långt kilformat huvud och knapp- eller ståndöron.",
+		"norwich-terrier": "En av de minsta brukshundsterriererna: strävhårig, röd, vete, svart och tan eller grizzle, med ståndöron.",
+		"scottish-terrier": "Kortbent svart (eller vete, tigrerad) terrier med långt huvud, stort skägg, ögonbryn och ståndöron.",
+		"sealyham": "Kortbent, mest vit terrier med långt huvud, tjockt skägg och vikta öron.",
+		"skye-terrier": "Lång och låg terrier med lång, rak päls som hänger ner till marken och över ansiktet, med behängda öron.",
+		"staffordshire-bull-terrier": "Kompakt, muskulös terrier med brett huvud, markerade kinder och kort päls. Mindre och kortbentare än amerikansk staffordshireterrier.",
+		"welsh-terrier": "Kvadratisk svart och tan strävhårig terrier med skägg, som en mindre airedaleterrier.",
+		"west-highland": "Liten vit terrier med runt huvud som en krysantemum, ståndöron och sträv päls.",
+		"yorkshire-terrier": "Pytteliten terrier med lång, silkig stålblå och tanfärgad päls, ofta uppsatt i en tofs.",
+		"german-hunting-terrier": "Kompakt svart och tan brukshundsterrier, strävhårig eller släthårig, med kraftiga käkar.",
+		"irish-terrier": "Högbent, helröd strävhårig terrier med skägg och vikta öron, längre i kroppen än airedale- eller welshterriern.",
+		"dandie-dinmont": "Lång och låg terrier med stort runt huvud under en silkig tofs, stora ögon och böjd rygg. Pepper eller mustard.",
+		"wire-fox-terrier": "Kvadratisk, mest vit terrier med tan- eller svarta fläckar och tät, sträv päls med skägg.",
+		"australian-silky": "Blå och tan toyterrier med silkig päls som delar sig längs ryggen, men kortare än yorkiens och inte ner till marken.",
+		"cesky-terrier": "Lång och låg grå terrier med mjuk, vågig päls, ögonbryn och skägg, trimmad som en schnauzer.",
+		"japanese-terrier": "Liten slät, mest vit terrier med svart huvud och svarta eller tanfärgade fläckar.",
+		"norfolk-terrier": "Som norwich men med vikta (hängande) öron: liten, strävhårig, röd, vete, svart och tan eller grizzle.",
+		"american-staffordshire": "Muskulös, satt terrier med brett huvud och kraftiga käkar, högre och tyngre än staffordshire bullterriern.",
+		"glen-of-imaal": "Lång och låg irländsk terrier med böjda framben, sträv päls i vete eller blått tigrerat och rosen- eller halvresta öron.",
+		"parson-russell": "Den högbentare, kvadratiska versionen av jack russell: mest vit med tan eller svart, benen lika långa som kroppen.",
+		"brazilian-terrier": "Liten slät trefärgad terrier (vit med svart och tan), lättare och högbentare än en jack russell.",
+		"jack-russell": "Liten vit terrier med tan eller svart, längre än hög, med slät, bruten eller sträv päls.",
+		"miniature-bull-terrier": "En liten bullterrier: samma äggformade huvud och trekantiga ögon på en kompakt kropp.",
+		"valencian-terrier": "Liten slät trefärgad råttfångare från Valencia med stora ståndöron, som en lätt jack russell.",
+		"andalusian-terrier": "Liten slät vit terrier med trefärgat huvud och stora ståndöron, från sherrykällarna i Jerez.",
+		"american-hairless-terrier": "Liten hund i råttterrierform, hårlös (huden ofta fläckig) eller med mycket kort päls.",
+		"biewer": "En yorkie i vitt, svart och tan: pytteliten, med lång, silkig päls med mittbena.",
+		"rat-terrier": "Slät, kompakt brokig terrier (vit med svart, tan eller rött) med stånd- eller tippöron.",
+		"teddy-roosevelt-terrier": "Råttterrierns kortbenta släkting: slät brokig päls, längre än hög.",
+		"toy-fox-terrier": "Pytteliten slät terrier med vit kropp och svart och tan eller tanfärgat huvud, med stora ståndöron.",
+		"pit-bull": "Muskulös, atletisk bullterrier med brett huvud och kort päls. Smidigare och högbentare än american bully.",
+		"american-bully": "Mycket bred, kraftigt muskulös bullras med stort, massivt huvud, lägre och bredare än pitbullen.",
+		"patterdale": "Kompakt brukshundsterrier från fjällen i norra England, oftast helsvart eller leverbrun, med slät eller bruten päls.",
+		"dachshund": "Mycket lång kropp på mycket korta ben, med långa hängande öron; korthårig, långhårig eller strävhårig, i standard- och dvärgstorlek.",
+		"swedish-vallhund": "Låg, kraftig spets som en grå corgi, med varggrå päls, ljusare selliknande teckning och ståndöron.",
+		"jamthund": "Stor svensk älghundsspets, grå med gräddvita \"svenska tecken\" på kinder, strupe och ben. Högre än norsk älghund.",
+		"basenji": "Liten korthårig afrikansk jakthund med rynkig panna, ståndöron och hårt ringlad svans. Den jodlar i stället för att skälla.",
+		"karelian-bear-dog": "Medelstor finsk spets, svart med skarpa vita tecken på huvud, bröst och ben.",
+		"finnish-spitz": "Rävröd spets med yvig ringlad svans och spetsiga ståndöron; mycket lik en räv.",
+		"ibizan-hound": "Hög, torr, hjortlik hund med enorma ståndöron, röd och vit, släthårig eller strävhårig.",
+		"portuguese-podengo": "Ursprunglig portugisisk jakthund med trekantiga ståndöron och kilformat huvud, i tre storlekar och slät eller sträv päls.",
+		"keeshond": "Medelstor varggrå spets med yvig man och mörka \"glasögon\" kring ögonen.",
+		"pomeranian": "Den minsta spetsen: en fluffig pälsboll (ofta orange) med rävansikte, pyttesmå öron och svansen över ryggen.",
+		"german-spitz": "Större än pomeraniern: en fluffig spets i vitt, svart eller orange med krage och svansen ringlad över ryggen.",
+		"swedish-lapphund": "Medelstor spets från Lappland, oftast helsvart eller brun, med tjock päls och ringlad svans.",
+		"finnish-lapphund": "Medelstor lapsk vallhund med mycket tjock päls och mjukt uttryck, ofta med glasögon och tvåfärgade tecken.",
+		"volpino": "Liten italiensk spets, oftast vit (eller röd), med spetsig rävnos och yvig päls.",
+		"cirneco": "Liten, smal siciliansk jakthund, tanfärgad med stora ståndöron. En liten version av faraohunden.",
+		"chow-chow": "Kraftig hund med lejonman, bister min, små öron, blåsvart tunga och raka bakben.",
+		"canadian-eskimo-dog": "Kraftig arktisk slädhund med tjock päls i alla färger, kilformat huvud och stor ringlad svans.",
+		"samoyed": "Fluffig vit slädhund med \"samojedleendet\" (uppåtvända mungipor), mörka ögon och ringlad svans.",
+		"xoloitzcuintle": "Mexikos nakenhund: slät, mörk hud, stora fladdermusöron och högst en hårtofs; det finns också en hårig variant. I tre storlekar.",
+		"norwegian-buhund": "Medelstor norsk gårdsspets, vete eller svart, med hårt ringlad svans och ståndöron.",
+		"norwegian-elkhound": "Kvadratisk grå spets med mörkare sadel, svart nosparti och hårt ringlad svans.",
+		"alaskan-malamute": "Stor, tung slädhund med yvig svans buren över ryggen, bruna ögon och mössa eller mask i ansiktet. Större än en husky.",
+		"pharaoh-hound": "Elegant tanröd hund med stora ståndöron och bärnstensfärgade ögon; den \"rodnar\" (nos och öron blir rosa).",
+		"akita": "Stor japansk spets, oftast röd, sesam eller vit med vita \"urajiro\"-tecken, små ögon och ringlad svans. Lättare och mer rävlik än amerikansk akita.",
+		"shiba-inu": "Liten, rävlik japansk spets, oftast röd med vita urajiro-tecken och ringlad svans.",
+		"hokkaido": "Medelstor japansk spets, kraftig och tjockpälsad, ofta röd, vit, svart och tan eller tigrerad, med små ögon.",
+		"japanese-spitz": "Liten snövit spets med spetsigt ansikte, tjock utstående päls och plymsvans.",
+		"lundehund": "Liten röd och vit spets med sex tår på varje fot och öron den kan stänga; byggd för att klättra på klippor efter lunnefåglar.",
+		"black-norwegian-elkhound": "En mindre, helsvart norsk älghund med hårt ringlad svans.",
+		"siberian-husky": "Medelstor slädhund, ofta med blå eller olikfärgade ögon, ansiktsmask och borstsvans. Lättare och mindre än en malamute.",
+		"canaan-dog": "Medelstor ursprunglig hund från Mellanöstern med kilformat huvud, lågt ansatta ståndöron och borstsvans, ofta sandfärgad eller vit.",
+		"greenland-dog": "Kraftig arktisk slädhund med tjock päls i alla färger och små trekantiga öron.",
+		"norrbottenspets": "Liten svensk jaktspets, vit med gula eller röda fläckar, ståndöron och ringlad svans.",
+		"lapponian-herder": "Finsk renvallhund: en mindre fluffig, högbentare spets än den finska lapphunden, oftast svart och tan.",
+		"icelandic-sheepdog": "Medelstor nordisk spets med tjock päls, dubbla sporrar och ringlad svans, ofta tan eller choklad med vitt.",
+		"eurasier": "Medelstor tysk spets avlad av chow chow, keeshond och samojed: gulbrun, varggrå eller röd, med lugnt uttryck.",
+		"russo-european-laika": "Medelstor rysk jaktspets, oftast svartvit, med ståndöron och ringlad svans.",
+		"east-siberian-laika": "Stor sibirisk jaktspets i många färger, grövre i benstommen än den västsibiriska lajkan.",
+		"west-siberian-laika": "Varglik sibirisk jaktspets, ofta vit eller vitgrå, med vassa ståndöron och ringlad svans.",
+		"peruvian-hairless": "Smal, elegant nakenhund med en hårtofs på huvudet, ibland med mörk hud; i tre storlekar.",
+		"kai-ken": "Medelstor japansk spets, alltid tigrerad (svart, röd eller vanlig), med ringlad eller skärformad svans.",
+		"kishu": "Medelstor japansk spets, oftast vit, med små ståndöron och ringlad svans.",
+		"shikoku": "Medelstor japansk spets, oftast sesam (röd med svarta hårspetsar), med vargansikte.",
+		"podenco-canario": "Torr tan och vit hund från Kanarieöarna med stora ståndöron, i storlek mellan podenco ibicenco och faraohund.",
+		"jindo": "Medelstor koreansk spets, oftast vit eller gulbrun, med ringlad eller skärformad svans och ståndöron.",
+		"thai-ridgeback": "Medelstor korthårig hund med en kam av hår som växer bakåt längs ryggraden, ofta blå, röd eller svart.",
+		"american-akita": "Tyngre, med björnhuvud, svart mask tillåten och alla färger. Rasen akita i AKC:s mening.",
+		"taiwan-dog": "Medelstor, torr, korthårig jakthund med ståndöron och skärformad svans, ofta svart, tigrerad eller gulbrun.",
+		"thai-bangkaew": "Medelstor thailändsk spets, vit med fläckar, yvig krage och plymsvans.",
+		"kintamani": "Spetstyp från Bali, oftast vit, med yvig krage och ringlad svans.",
+		"yakutian-laika": "Slädhund av spetstyp från Jakutien, oftast vit med svarta eller bruna fläckar, ofta blåögd.",
+		"american-eskimo": "Vit fluffig spets med svart pigment och lejonkrage, i toy-, miniatyr- och standardstorlek.",
+		"chinook": "Amerikansk slädhund, gulbrun (honungs- till rödguldfärgad) med mörkt nosparti och mörka öronkanter; utan spetsens ringlade svans.",
+		"alaskan-klee-kai": "Ser ut som en liten siberian husky, med samma mask och ofta blå ögon, i en tredjedels storlek.",
+		"carolina-dog": "Medelstor ingefärsfärgad, dingolik hund med stora ståndöron och fiskkrokssvans.",
+		"griffon-nivernais": "Smidig, lurvig fransk drivande hund med sträv, rufsig varggrå eller gråbrun päls och långt huvud.",
+		"briquet-griffon-vendeen": "Medelstor lurvig drivande hund från Vendée med sträv päls och långa öron; i storlek mellan grand griffon och bassetarna.",
+		"ariegeois": "Elegant fransk drivande hund, vit med svarta fläckar och tanteckning, finare och lättare än gascon saintongeois.",
+		"gascon-saintongeois": "Hög fransk packhund, vit med svarta fläckar och svart prickning, tan på kinderna och ovanför ögonen.",
+		"grand-bleu-de-gascogne": "Stor, högtidlig drivande hund med blåprickig päls (svarta prickar på vitt), svarta fläckar, tanfärgade ögonbryn och mycket långa öron.",
+		"poitevin": "Hög, torr, snabb fransk drivande hund, trefärgad med svart sadel eller orange och vit, med långt smalt huvud.",
+		"billy": "Stor, ljus fransk drivande hund, vit eller kaffe med mjölk med orange eller citronfärgade fläckar, mycket atletisk.",
+		"artois-hound": "Kraftig medelstor trefärgad fransk drivande hund med gulbrunt \"harfärgat\" huvud och svart täcke.",
+		"porcelaine": "Glänsande vit fransk drivande hund som porslin, med runda orange prickar, särskilt på öronen.",
+		"petit-bleu-de-gascogne": "En mindre grand bleu: blåprickig päls med svarta fläckar, tanfärgade ögonbryn och långa vikta öron.",
+		"griffon-bleu-de-gascogne": "Den strävhåriga gaskognska drivande hunden: blåprickig med svarta fläckar, med skägg och yviga ögonbryn.",
+		"gbgv": "Lång, låg, lurvig drivande hund som en större, högbentare PBGV, med lång svans buren som en sabel.",
+		"basset-artesien-normand": "Lång, låg, släthårig fransk basset, trefärgad eller gulbrun och vit, lättare och mindre rynkig än basset hound.",
+		"basset-bleu-de-gascogne": "Lång, låg drivande hund med gaskognska hundars blåprickiga päls och tanfärgade ögonbryn.",
+		"basset-fauve": "Liten strävhårig gulbrun eller röd basset från Bretagne, kvickare och lättare än andra bassetar.",
+		"finnish-hound": "Trefärgad finsk stövare: svart sadel, tanfärgat huvud och ben, vit bläs, bröst och tassar.",
+		"polish-hound": "Tung svart och tan polsk stövare med lösa läppar, långa öron och djupt bröst.",
+		"swiss-hound": "Långhuvad schweizisk stövare med mycket långa vikta öron; trefärgad, svart och tan, blåprickig eller vit och orange beroende på kanton.",
+		"small-swiss-hound": "Den kortbenta schweiziska stövaren, med samma långa öron och samma fyra färgvarianter.",
+		"styrian-hound": "Österrikisk bergstövare med sträv röd eller gulbrun päls och borstigt skägg.",
+		"brandlbracke": "Slät svart österrikisk stövare med tanfärgade \"fyrögon\" ovanför ögonen och tanfärgade ben.",
+		"griffon-fauve": "Strävhårig gulbrun eller röd bretonsk drivande hund: en högbentare version av basset fauve.",
+		"pbgv": "Liten, lång, låg, rufsig drivande hund, vit med citron-, orange- eller trefärgade tecken, med skägg och långa ögonbryn.",
+		"tyrolean-hound": "Österrikisk stövare, röd eller svart och tan, ofta med vit krage eller bläs, med tät päls.",
+		"bloodhound": "Stor drivande hund med djupa rynkor, långa hängande öron, hängande läppar och ögonlock, svart och tan, lever och tan eller röd.",
+		"westphalian-dachsbracke": "Kortbent tysk drivande hund, trefärgad med vit bläs, krage och svanstipp; högbentare än en tax.",
+		"smaland-hound": "Kompakt svart och tan svensk stövare, ibland född med stubbsvans.",
+		"drever": "Kortbent svensk drivande hund i alla färger med vitt i ansiktet, på halsen, tassarna och svanstippen.",
+		"schillerstovare": "Svensk svart och tan stövare med svart sadel: lättare och elegantare än hamiltonstövaren.",
+		"hamiltonstovare": "Svensk trefärgad: svart sadel, djupt brunt huvud och ben, och vit bläs, bröst, tassar och svanstipp.",
+		"rhodesian-ridgeback": "Stor vetefärgad hund med en kam av hår som växer bakåt längs ryggraden.",
+		"serbian-hound": "Röd eller gulbrun balkansk stövare med en svart sadel som når upp till huvudet.",
+		"istrian-shorthaired": "Torr, slät vit stövare med orange fläckar, ofta på öronen, från Istrien.",
+		"istrian-coarsehaired": "Strävhårig vit stövare med orange fläckar och borstigt ansikte.",
+		"dalmatian": "Vit hund täckt av runda svarta (eller leverbruna) fläckar, slät och atletisk.",
+		"posavac": "Kroatisk stövare, vete-röd med vita tecken på huvud och bröst.",
+		"barak": "Strävhårig bosnisk stövare, vetefärgad eller rödaktigt grå med vita tecken och borstigt ansikte.",
+		"english-foxhound": "Kraftig, grovbenad packhund, oftast trefärgad, med raka ben och runda tassar.",
+		"beagle": "Liten, kompakt drivande hund, trefärgad eller citron och vit, med långa mjuka öron och vit svanstipp.",
+		"basset-hound": "Tung, låg och lång drivande hund med mycket långa öron, hängande ögonlock och lös hud; tyngre än alla andra bassetar.",
+		"segugio-italiano": "Italiensk stövare med långt, smalt huvud, enorma platta öron och gulbrun eller svart och tan päls, strävhårig eller korthårig.",
+		"dunker": "Norsk stövare, svart eller blue merle med tan och vita tecken; ofta med blå ögon.",
+		"sabueso-espanol": "Långsträckt spansk stövare med lös hud och mycket långa öron, vit med orange eller svarta fläckar.",
+		"hanover-hound": "Tung tysk viltspårhund, rödtigrerad med mörk mask och rynkig panna.",
+		"hellenic-hound": "Svart och tan grekisk stövare med kort päls och långt huvud.",
+		"bavarian-mountain-hound": "Lätt, smidig viltspårhund, röd eller gulbrun med mörk mask: en lättare hannoveransk viltspårhund.",
+		"french-tricolour-hound": "Stor fransk packhund, trefärgad med svart sadel och tanfärgat huvud.",
+		"french-white-black-hound": "Stor fransk packhund, vit med svarta fläckar och blå prickning, med tan ovanför ögonen.",
+		"serbian-tricolour-hound": "Serbisk stövare, rödtanfärgad med svart sadel och vitt i ansiktet, på bröstet och tassarna.",
+		"transylvanian-hound": "Ungersk stövare, svart med tanteckning och lite vitt på bröstet, på långa ben.",
+		"slovak-hound": "Svart och tan slovakisk stövare med kort, tät päls och tanfärgade ögonbryn.",
+		"alpine-dachsbracke": "Kortbent österrikisk drivande hund, hjortröd eller svart och tan, kraftigare än en tax.",
+		"hygen-hound": "Kompakt norsk stövare, rödbrun med svart, ofta med vita tecken.",
+		"halden-hound": "Norsk stövare, vit med svarta fläckar kantade av tan.",
+		"brazilian-tracker": "Brasiliansk spårhund av coonhoundtyp med blåprickig eller trefärgad päls och långa öron.",
+		"montenegrin-hound": "Svart och tan montenegrinsk stövare med tät päls.",
+		"grand-griffon-vendeen": "Den största griffonen från Vendée: hög, lurvig, vit med orange, grå eller trefärgade tecken.",
+		"beagle-harrier": "Medelstor trefärgad fransk drivande hund, i storlek mellan beagle och harrier.",
+		"otterhound": "Stor, lurvig, strävhårig drivande hund med simhud mellan tårna och långa, rikt behårade öron.",
+		"harrier": "En medelstor engelsk foxhound: trefärgad eller citron och vit, större än en beagle.",
+		"german-hound": "Trefärgad tysk stövare med vit bläs, krage, bröst och ben.",
+		"black-and-tan-coonhound": "Stor svart drivande hund med djup tanteckning, mycket långa öron och långt nosparti.",
+		"american-foxhound": "Högre och lättare än engelsk foxhound, med längre ben och lätt välvd länd.",
+		"french-white-orange-hound": "Stor fransk packhund, vit med orange eller citronfärgade fläckar.",
+		"anglo-francais-tricolore": "Stor fransk packhund med engelskt blod, trefärgad med svart sadel.",
+		"anglo-francais-blanc-noir": "Stor packhund, vit med svarta fläckar och tanteckning.",
+		"anglo-francais-blanc-orange": "Stor packhund, vit med orange fläckar.",
+		"anglo-francais-petite-venerie": "Medelstor fransk packhund för småvilt, trefärgad eller vit och orange.",
+		"gonczy-polski": "Lättare svart och tan polsk stövare, elegantare än polsk stövare.",
+		"segugio-maremmano": "Mindre italiensk stövare, gulbrun eller svart och tan, korthårig eller strävhårig.",
+		"estonian-hound": "Beaglelik estnisk stövare, trefärgad, något högbentare än en beagle.",
+		"segugio-appennino": "Den minsta italienska stövaren, gulbrun eller svart och tan, från Apenninerna.",
+		"sabueso-fino-colombiano": "Colombiansk stövare, svart och tan eller röd, med långa öron och torr kropp.",
+		"american-english-coonhound": "Coonhound med prickig (\"tickad\") päls, ofta redtick eller bluetick med vitt.",
+		"bluetick-coonhound": "Coonhound med mörkblå, tätt prickig päls, tanteckning och svarta fläckar.",
+		"redbone-coonhound": "Helt djupröd coonhound med långa öron.",
+		"treeing-walker": "Trefärgad coonhound som en stor foxhound, vit med svart och tan.",
+		"plott-hound": "Muskulös tigrerad drivande hund (ofta svarttigrerad) avlad för björn- och vildsvinsjakt.",
+		"pointer": "Torr, slät stående fågelhund med konkav nosrygg, oftast vit med leverbruna, svarta, orange eller citronfärgade fläckar.",
+		"english-setter": "Elegant setter med vit päls prickig (\"belton\") i blått, orange, citron eller lever, och långa fanor.",
+		"gordon-setter": "Den tyngsta settern: blanksvart med mahognyfärgad tanteckning och långa fanor.",
+		"vizsla": "Torr, slät ungersk stående fågelhund i gyllene rostfärg, med matchande rödaktig nos och ljusa ögon.",
+		"burgos-pointer": "Tung spansk stående fågelhund, leverskimmel med leverbruna fläckar, lösa läppar och långa öron.",
+		"brittany": "Kompakt, högbent fågelhund, orange och vit eller lever och vit, ofta född med kort svans.",
+		"german-wirehaired-pointer": "Lever och vit eller leverskimmel stående fågelhund med hård, sträv päls, skägg och ögonbryn.",
+		"weimaraner": "Slät silvergrå stående fågelhund med ljust bärnstensfärgade eller blågrå ögon och långa öron.",
+		"small-munsterlander": "Medelstor tysk stående fågelhund med lång, vågig brun och vit eller brunskimmel päls och behängda öron.",
+		"blue-picardy-spaniel": "Fransk spaniel av settertyp med gråsvart prickig (blåskimmel) päls och svarta fläckar.",
+		"wirehaired-pointing-griffon": "Rustik stående fågelhund med hård, rufsig gråbrun päls, skägg och yviga ögonbryn.",
+		"picardy-spaniel": "Fransk stående spaniel, gråprickig med bruna fläckar och tan på huvud och ben.",
+		"pont-audemer-spaniel": "Fransk spaniel med lockig brun eller brunskimmel päls, slätt ansikte och en tofs av lockar.",
+		"braque-saint-germain": "Fransk stående fågelhund, vit med orange fläckar och rosa nos.",
+		"german-longhaired-pointer": "Tysk stående fågelhund med lång, vågig lever- eller leverskimmel päls, som en stor setter.",
+		"large-munsterlander": "Långhårig tysk stående fågelhund, vit och svart eller svartskimmel, med svart huvud.",
+		"german-shorthaired-pointer": "Atletisk korthårig stående fågelhund, leverbrun eller lever och vit (ofta prickig), med kuperad svans.",
+		"irish-setter": "Hög, glänsande helt mahognyröd setter med långa, silkiga fanor.",
+		"braque-francais": "Fransk stående fågelhund, vit med bruna (lever-) fläckar och prickning, långa öron och lösa läppar.",
+		"spinone": "Stor strävhårig italiensk stående fågelhund, vit eller orange-/brunskimmel, med skägg och vänligt uttryck.",
+		"french-spaniel": "Stor fransk stående spaniel, vit med leverbruna fläckar och fanor på öron och ben.",
+		"ariege-pointer": "Stor, tung fransk stående fågelhund, vit med orange eller leverbrun prickning och fläckar.",
+		"braque-bourbonnais": "Fransk stående fågelhund täckt av fin lever- eller gulbrun prickning (\"persikoblomspäls\"), ofta utan svans.",
+		"braque-auvergne": "Fransk stående fågelhund, vit med tät svart prickning och svarta fläckar, med svart huvud.",
+		"portuguese-pointer": "Kvadratisk portugisisk stående fågelhund, gul eller brun med vitt, med brett huvud och trekantiga öron.",
+		"bracco-italiano": "Stor italiensk stående fågelhund med lös hud, långa öron och långt huvud, vit med orange eller brunt.",
+		"pudelpointer": "Tysk korsning av pudel och pointer: sträv lever- eller brun päls med skägg och ögonbryn.",
+		"stabyhoun": "Holländsk stående fågelhund, svart, brun eller orange med vitt, med lång slät päls och lätt vågig rygg.",
+		"drentsche-patrijshond": "Holländsk stående spaniel, vit med bruna eller orange fläckar och svans med fanor.",
+		"german-roughhaired-pointer": "Tysk stående fågelhund med borstig brunskimmel päls och skägg, mindre sträv än strävhårig vorsteh.",
+		"wirehaired-vizsla": "En vizsla i sträv gyllene rostfärgad päls, med skägg och ögonbryn.",
+		"cesky-fousek": "Tjeckisk strävhårig stående fågelhund, brun eller brunskimmel, med skägg.",
+		"old-danish-pointer": "Tung dansk stående fågelhund, vit med leverbruna fläckar och prickning, med lös hud.",
+		"slovak-roughhaired-pointer": "Strävhårig stående fågelhund, gråskimmel med bruna fläckar, med skägg och bärnstensfärgade ögon.",
+		"irish-red-white-setter": "Setter med vit päls och tydliga röda fläckar, tyngre än irländsk röd setter.",
+		"english-cocker": "Glad långörad spaniel med längre nos och ben än amerikansk cocker spaniel, och mindre päls.",
+		"portuguese-water-dog": "Medelstor vattenhund med lockig eller vågig svart, brun eller vit päls, ofta lejonklippt.",
+		"german-spaniel": "Tysk stötande hund med lång, vågig brun eller brunskimmel päls och behängda öron.",
+		"barbet": "Fransk vattenhund under en tjock, ullig, lockig päls, med skägg (barbe) och långa öron.",
+		"clumber-spaniel": "Den tyngsta spanieln: lång, låg och vit med citron- eller orangefärgade tecken på huvudet.",
+		"curly-coated-retriever": "Hög retriever täckt av täta, små lockar (svarta eller leverbruna), med slätt ansikte.",
+		"golden-retriever": "Guld- till gräddfärgad retriever med tät, vågig päls, fanor och vänligt uttryck.",
+		"flat-coated-retriever": "Svart eller leverbrun retriever med lång, platt, glänsande päls, långt huvud och lättare byggnad än en golden.",
+		"labrador": "Helt svart, gul eller chokladbrun retriever med kort, tät päls, brett huvud och uttersvans.",
+		"field-spaniel": "Lång, låg spaniel, oftast helsvart eller leverbrun, längre i kroppen än en cocker.",
+		"irish-water-spaniel": "Hög leverbrun spaniel med täta lockar, lockig tofs och en slät råttliknande svans.",
+		"english-springer": "Medelstor spaniel, lever och vit eller svart och vit (ofta prickig), högre än en cocker.",
+		"welsh-springer": "Som en röd och vit springer, med mindre öron och något mindre byggnad.",
+		"sussex-spaniel": "Låg, tung spaniel i djupt gyllene leverfärg, med bister min.",
+		"american-cocker": "Liten spaniel med kupolformat huvud, kort nos och riklig päls som täcker benen.",
+		"wetterhoun": "Kraftig frisisk vattenhund, svart eller leverbrun, med lockig päls och ringlad svans.",
+		"chesapeake": "Kraftfull retriever med vågig, oljig päls i brunt, starrfärgat eller vissengräsfärgat, och gula ögon.",
+		"lagotto": "Italiensk tryffelletande vattenhund med tät lockig päls, benvit, brun eller orange, med runt huvud.",
+		"american-water-spaniel": "Medelstor brun spaniel med lockig eller vågig päls, mindre än irländsk vattenspaniel och med fanor på svansen.",
+		"toller": "Den minsta retrievern: röd eller orange med vitt i ansiktet, på bröstet, tassarna och svanstippen.",
+		"kooikerhondje": "Liten holländsk spaniel, orangeröd och vit, med svarta öronspetsar (\"örhängen\").",
+		"spanish-water-dog": "Medelstor vattenhund med ullig päls som bildar snören när den växer, svart, brun, vit eller beige.",
+		"boykin": "Medelstor helt leverbrun spaniel med vågig päls, från South Carolina.",
+		"maltese": "Dvärghund med lång, rak, silkig vit päls ner till marken och mörka ögon.",
+		"papillon": "Dvärgspaniel med stora öron med fransar som fjärilsvingar (varianten med hängande öron är phalène).",
+		"brussels-griffon": "Pytteliten röd strävhårig hund med kort, nästan mänskligt ansikte och skägg.",
+		"griffon-belge": "Den svarta eller svart och tan varianten av griffon bruxellois, strävhårig och skäggig.",
+		"petit-brabancon": "Den släthåriga varianten av de belgiska griffonerna, med samma platta ansikte och stora ögon.",
+		"french-bulldog": "Liten, kompakt bulldogg med stora fladdermusöron, platt ansikte och kort päls.",
+		"king-charles-spaniel": "Dvärgspaniel med kupolformat huvud och platt, uppåtvänt ansikte; cavaliern har längre nos och platt skalle.",
+		"cavalier": "Liten spaniel med långa behängda öron och stora ögon, i blenheim, trefärgad, ruby eller svart och tan.",
+		"boston-terrier": "Liten, kompakt svartvit hund med \"smokingteckning\", kort ansikte och ståndöron.",
+		"poodle": "Tät lockig päls i en färg, ofta klippt; i toy-, dvärg-, mellan- och storstorlek.",
+		"kromfohrlander": "Liten tysk sällskapshund, vit med tanfärgade fläckar på huvudet, släthårig eller strävhårig.",
+		"bolognese": "Liten vit bichon med fluffig päls i tofsar, oklippt och öppen, till skillnad från bichon frisé.",
+		"japanese-chin": "Liten, aristokratisk hund med platt ansikte, brett isärsittande ögon och behängda öron, oftast svartvit.",
+		"pekingese": "Liten, låg, lejonlik hund med tjock man, platt ansikte och korta, böjda ben.",
+		"shih-tzu": "Liten hund med lång, flödande päls, kort kvadratisk nos och hår på nosen som växer uppåt.",
+		"tibetan-terrier": "Medelstor lurvig hund med lång päls över ögonen och stora platta snöskotassar; ingen riktig terrier.",
+		"bichon-frise": "Liten vit hund med fluffig, lockig päls som en pudervippa, rundklippt, och mörka ögon.",
+		"chihuahua": "Den minsta rasen: äppelformat kupigt huvud, enorma ståndöron och stora ögon, korthårig eller långhårig.",
+		"lhasa-apso": "Liten, kraftig tibetansk hund med riklig, lång, rak päls och längre nos än shih tzun.",
+		"tibetan-spaniel": "Liten hund med lätt kupigt huvud, kort nos, man på halsen och plymsvans.",
+		"lowchen": "Liten hund som traditionellt klipps som ett lejon: lång man fram, kortklippt bak.",
+		"havanese": "Liten, kraftig bichon med lång, silkig, vågig päls i många färger.",
+		"pug": "Liten kvadratisk hund med rynkigt, platt svart ansikte, ringlad svans och gulbrun eller svart päls.",
+		"coton-de-tulear": "Bomullslik vit långpäls på en liten, kraftig kropp, med glatt uttryck.",
+		"chinese-crested": "Hårlös, med silkigt hår på huvud, tassar och svans (eller helt hårig, powderpuff).",
+		"russian-toy": "Pytteliten, högbent hund med stora öron (fransiga hos den långhåriga varianten), finare än en chihuahua.",
+		"prague-ratter": "Pytteliten tjeckisk råttfångare, oftast svart och tan, som en förminskad dvärgpinscher med rundare huvud.",
+		"bolonka": "Liten rysk sällskapshund med mjuk, vågig päls i alla färger utom vitt.",
+		"greyhound": "Hög, torr kapplöpningsvinthund med djupt bröst, uppdragen buk och kort päls i många färger.",
+		"irish-wolfhound": "Den högsta rasen: en jättelik strävhårig vinthund, oftast grå.",
+		"whippet": "En medelstor greyhound: samma torra, djupbröstade form i ungefär halva storleken.",
+		"deerhound": "Mycket hög, strävhårig, blågrå vinthund; smidigare och mer greyhoundlik än irländsk varghund.",
+		"sloughi": "Släthårig nordafrikansk vinthund, sandfärgad till röd med mörk mask; utan fanor på öron och svans.",
+		"borzoi": "Hög, silkeslen rysk vinthund med lång, smal romersk nos och böjd rygg.",
+		"italian-greyhound": "Den minsta vinthunden: en greyhound i dvärgstorlek, fin och skör i byggnaden.",
+		"afghan-hound": "Hög vinthund med lång, silkig päls, tofs, korthårigt ansikte och ringsvans.",
+		"magyar-agar": "Ungersk vinthund, kraftigare och grövre i benstommen än engelsk greyhound.",
+		"saluki": "Graciös vinthund från Mellanöstern med långa fanor på öron och svans (eller släthårig).",
+		"galgo": "Spansk vinthund med längre, finare huvud och plattare muskler än greyhounden.",
+		"azawakh": "Mycket hög, mycket mager västafrikansk vinthund med långa ben, kort päls och vita strumpor.",
+		"polish-greyhound": "Stor, kraftig polsk vinthund med kraftigt nosparti och kort päls.",
+		"kazakh-tazy": "Centralasiatisk vinthund med fanor på öron och svans, till utseendet mellan saluki och borzoi.",
+		"anatolian-shepherd": "Stor turkisk boskapsvaktare i många färger, ofta gulbrun med svart mask. FCI:s kangal är en typ av den.",
+		"boerboel": "Stor sydafrikansk mastiff, gulbrun, röd eller tigrerad med svart mask, kvadratiskt huvud och kort päls.",
+		"american-bulldog": "Stor atletisk bulldogg, mest vit med fläckar, högbentare och med längre nos än engelsk bulldogg.",
+		"catahoula": "Stor brukshund med iögonfallande merle \"leopardpäls\" och ofta glasblå eller olikfärgade ögon."
+	},
+	"tells": {
+		"alaskan-malamute,siberian-husky,alaskan-klee-kai": "Malamuten är den stora: tyngre, med bruna ögon och yvig svans buren över ryggen. Huskyn är medelstor och lättare, ofta blåögd, med borstsvans. Klee kai är en liten husky.",
+		"golden-retriever,labrador,flat-coated-retriever,toller": "Titta först på pälsen: labradorens är kort och tät med uttersvans; goldens lång, vågig och guldfärgad; flatcoatens lång, platt, svart eller leverbrun. Tollern är mycket mindre, röd, med vitt i ansiktet, på bröstet och tassarna.",
+		"labrador,chesapeake,curly-coated-retriever": "Labradorens päls är kort och slät; chesapeakens vågig och oljig, med gula ögon; curlyn är täckt av täta lockar utom i ansiktet.",
+		"german-shepherd,malinois,dutch-shepherd,tervuren": "Schäfern är längre och djupare, med sluttande rygg och sadel. Malinoisen är lättare och kvadratisk, gulbrun med svart mask. Den holländska herdehunden är byggd som malinoisen men alltid tigrerad. Tervueren är en långhårig gulbrun belgare.",
+		"groenendael,tervuren,malinois,laekenois": "De fyra belgiska vallhundarna har samma kropp: lång och svart är groenendael, lång och gulbrun tervueren, kort och gulbrun malinois, sträv och gulbrun laekenois.",
+		"german-shepherd,white-swiss-shepherd,czechoslovakian-wolfdog,saarloos-wolfdog": "En vit hund i schäferns form är vit herdehund. Varghundarna är smidigare och varggrå med ljusa ögon: den tjeckoslovakiska har ljus mask och korta öron, saarlooswolfhonden är högre och gängligare.",
+		"rough-collie,shetland-sheepdog,smooth-collie": "Sheltien ser ut som en liten långhårig collie: runt 35 cm i mankhöjd mot collies 60. Korthårig collie är en långhårig collie med kort päls.",
+		"border-collie,australian-shepherd,mini-american-shepherd,australian-kelpie": "Border collien har lång svans och är oftast svartvit. Aussien är ofta merle, med koppartecken och kort svans. Miniature american shepherd är en mindre aussie. Kelpien är torr, med rävansikte och kort päls.",
+		"pembroke-corgi,cardigan-corgi,swedish-vallhund,lancashire-heeler": "Pembroken saknar svans och har spetsiga öron; cardiganen har lång rävsvans och rundare öron. Västgötaspetsen är varggrå. Lancashire heelern är svart med tanteckning.",
+		"australian-cattle-dog,stumpy-tail-cattle-dog": "Båda är blå- eller rödprickiga. Stumpy tail är högbentare och föds med stubbsvans; cattledogen har hel svans.",
+		"bulldog,french-bulldog,boston-terrier,continental-bulldog": "Den engelska bulldoggen är stor, låg och bred med rosenöron. Den franska är liten med fladdermusöron. Bostonterriern är smidigare, svartvit i smoking. Kontinental bulldogg har längre nos och ben.",
+		"american-bulldog,dogo-argentino,boxer": "Dogo argentino är helvit och slät. Amerikansk bulldogg är mest vit med fläckar och har bredare huvud. Boxern är gulbrun eller tigrerad med svart mask och underbett.",
+		"staffordshire-bull-terrier,american-staffordshire,pit-bull,american-bully": "Storlek och form: staffen är minst och mest kompakt; amstaffen högre och tyngre; pitbullen smidigare och högbentare; american bully bredast och lägst, med enormt huvud.",
+		"bull-terrier,miniature-bull-terrier": "Samma äggformade huvud: bara storleken skiljer.",
+		"dobermann,german-pinscher,miniature-pinscher,manchester-terrier,english-toy-terrier,prague-ratter": "Alla släta, svarta med tanteckning. Dobermannen är stor; tysk pinscher medelstor; dvärgpinschern pytteliten och högstegad. Manchesterterriern har längre kilformat huvud; engelsk toyterrier är en manchester i miniatyr; pražský krysařík är pytteliten med runt huvud.",
+		"miniature-schnauzer,standard-schnauzer,giant-schnauzer": "De tre schnauzrarna skiljer sig i storlek: liten, mellan och stor.",
+		"akita,american-akita,shiba-inu": "Japansk akita är rävlik, röd, sesam eller vit, utan svart mask. Amerikansk akita är tyngre, med björnhuvud och ofta svart mask. Shiban är liten.",
+		"shiba-inu,jindo,finnish-spitz,kishu,shikoku,kai-ken,hokkaido": "Finsk spets är rävröd överallt, med lång plymsvans. Shiban är liten med vit urajiro. Jindon och kishun är större, ofta vita. Shikokun är sesam; kain alltid tigrerad; hokkaidon kraftigast.",
+		"samoyed,american-eskimo,japanese-spitz,german-spitz,volpino,kishu": "Vita spetsar: samojeden är störst, med sitt leende. Amerikansk eskimåhund har svarta läppar och nos och lejonkrage. Japansk spets är liten och spetsig. Volpinon är italiensk och ännu mindre. Tysk spets är fluffig och rund.",
+		"pomeranian,german-spitz,keeshond,volpino": "Pomeraniern är den pyttelilla. Tysk spets är större, vit, svart eller orange. Keeshonden är grå med mörka glasögon. Volpinon är liten och oftast vit.",
+		"keeshond,norwegian-elkhound,eurasier,swedish-vallhund": "Keeshonden har glasögon och tjock man. Älghunden är grå med svart nosparti och hårt ringlad svans. Eurasiern har lugnare uttryck och finns i många färger. Västgötaspetsen är låg som en corgi.",
+		"jamthund,norwegian-elkhound,black-norwegian-elkhound,karelian-bear-dog": "Jämthunden är högre, med gräddvita kinder och strupe. Grå norsk älghund har mörkare sadel; den svarta är helsvart. Karelsk björnhund är svart med vita tecken.",
+		"east-siberian-laika,west-siberian-laika,russo-european-laika,yakutian-laika": "Västsibirisk lajka ser ut som en varg, ofta vit eller grå. Östsibirisk är större och tyngre. Rysk-europeisk är svartvit. Jakutisk lajka är en vit slädhund med fläckar, ofta blåögd.",
+		"maltese,bichon-frise,bolognese,coton-de-tulear,havanese": "De små vita hundarna skiljs åt på pälsen: malteserns rak och silkig ner till marken; bichon friséns lockig och rundklippt; bolognesens fluffig och öppen; cotonens mjuk som bomull. Bichon havanais är silkig och vågig och finns i många färger.",
+		"shih-tzu,lhasa-apso,tibetan-terrier,pekingese": "Shih tzun har kort, kvadratisk nos; lhasan längre nos och hårdare päls. Tibetansk terrier är större och lurvigare. Pekingesen är låg, med platt ansikte och man.",
+		"yorkshire-terrier,australian-silky,biewer,australian-terrier": "Yorkiens päls är lång, silkig, stålblå och tan; silkyns kortare och når inte marken; biewern har vitt till. Australisk terrier är kraftigare, med krage och sträv päls.",
+		"cavalier,king-charles-spaniel,papillon,japanese-chin": "Cavaliern har platt skalle och kort nos; king charlesen kupigt huvud och platt, uppåtvänt ansikte. Papillonen har stora fjärilsöron. Japansk chin har platt ansikte och brett isärsittande ögon.",
+		"english-cocker,american-cocker,english-springer,welsh-springer,field-spaniel,sussex-spaniel": "Amerikansk cocker är minst, med kupigt huvud och riklig päls. Engelsk cocker har längre nos. Engelsk springer är högre, lever eller svart med vitt; welsh springer röd och vit. Fielden är lång och låg; sussexen låg, tung och gyllene leverfärgad.",
+		"greyhound,whippet,italian-greyhound,galgo,magyar-agar": "Storleken först: greyhound stor, whippet mellan, italiensk vinthund dvärg. Galgon har längre, finare huvud; magyar agár är kraftigare.",
+		"irish-wolfhound,deerhound": "Båda höga och strävhåriga. Irländsk varghund är tyngre och kraftigare; deerhounden smidigare och mer greyhoundlik, oftast blågrå.",
+		"saluki,afghan-hound,borzoi,sloughi,azawakh,kazakh-tazy": "Afghanhunden är klädd i långt silke, med tofs. Borzoin har lång romersk nos och silkig päls. Salukin är slät med fanor på öron och svans; sloughi och azawakh saknar fanor, och azawakhen är mycket hög och mager. Tazyn har fransiga öron och ringsvans.",
+		"pharaoh-hound,ibizan-hound,cirneco,podenco-canario": "Stora ståndöron på alla fyra. Podenco ibicenco är högst, röd och vit; faraohunden är helt tanröd med bärnstensögon; cirneco är en liten farao; podenco canario är mittemellan i storlek.",
+		"beagle,harrier,english-foxhound,american-foxhound,estonian-hound,beagle-harrier": "Samma teckning, olika storlek: beaglen är liten, harriern medelstor, foxhoundarna stora (den amerikanska högre och lättare än den engelska).",
+		"basset-hound,basset-artesien-normand,basset-bleu-de-gascogne,drever,westphalian-dachsbracke": "Basset hounden är tyngst, med lös hud och hängande ögonlock. Artésien normand är lättare, trefärgad eller gulbrun. Basset bleu är blåprickig. Drevern och westfälische dachsbracke är högbentare, med vit bläs.",
+		"pbgv,gbgv,basset-fauve,griffon-fauve,briquet-griffon-vendeen,grand-griffon-vendeen": "Griffonerna från Vendée växer med namnet: petit basset minst, grand basset högbentare, briquet medelstor, grand griffon hög. De bretonska är gulbruna: basset fauve låg, griffon fauve högbent.",
+		"bloodhound,black-and-tan-coonhound,hanover-hound": "Blodhunden har djupa rynkor och hängande ögonlock. Black and tan coonhound är slätare, med långa öron. Hannoveransk viltspårhund är rödtigrerad med mask.",
+		"bluetick-coonhound,american-english-coonhound,treeing-walker,redbone-coonhound,plott-hound": "Bluetick är mörkblå och prickig. American English är prickig med vitt. Treeing walker är vit med svart och tan. Redbone är helröd; plott tigrerad.",
+		"vizsla,wirehaired-vizsla,rhodesian-ridgeback,redbone-coonhound": "Vizslan är torr och gyllene rostfärgad, med röd nos. Den strävhåriga vizslan har skägg. Ridgebacken är större, vetefärgad, med kammen. Redbone har drivande hundens långa öron.",
+		"weimaraner,german-shorthaired-pointer,pointer,braque-francais": "Weimaranern är helt silvergrå. Korthårig vorsteh är leverbrun eller leverprickig. Pointern har konkav nosrygg och fläckar på vitt. Braque français har leverbrun prickning och längre öron.",
+		"irish-setter,irish-red-white-setter,english-setter,gordon-setter": "Färgen skiljer setrarna åt: helröd irländsk, röd och vit irländsk röd och vit, prickig engelsk, svart med tanteckning gordon.",
+		"german-wirehaired-pointer,wirehaired-pointing-griffon,spinone,cesky-fousek,slovak-roughhaired-pointer,german-roughhaired-pointer": "Strävhåriga stående fågelhundar: strävhårig vorsteh är leverskimmel med skägg; korthalsgriffonen rufsigare och gråbrun; spinonen stor med vänligt uttryck, vit eller skimmel; fouseken en tjeckisk brunskimmel; den slovakiska gråskimmel med bärnstensögon.",
+		"large-munsterlander,small-munsterlander,german-longhaired-pointer": "Stor münsterländer är vit och svart; liten brun och vit och mindre; långhårig vorsteh leverbrun.",
+		"smooth-fox-terrier,wire-fox-terrier,jack-russell,parson-russell,rat-terrier,toy-fox-terrier": "Foxterrierna är kvadratiska och högre; släthåriga eller strävhåriga. Jack russellen är längre än hög; parsonen är den högbenta russellen. Råttterriern har stora öron och brokig päls; toy foxterriern är pytteliten.",
+		"rat-terrier,teddy-roosevelt-terrier,american-hairless-terrier": "Teddy roosevelt-terriern är en kortbent råttterrier; amerikansk nakenterrier saknar päls.",
+		"airedale,welsh-terrier,lakeland-terrier,irish-terrier": "Airedalen är den stora; welshterriern en mindre airedale; lakelanden ännu mindre och i fler färger. Den irländska är helröd.",
+		"norwich-terrier,norfolk-terrier,cairn-terrier,border-terrier": "Norwichterriern har ståndöron och norfolkterriern vikta. Cairnen är rufsigare, med rävansikte. Bordern har utterhuvud.",
+		"west-highland,cairn-terrier,scottish-terrier,sealyham": "Westien är vit med runt huvud. En vit cairn har rävaktigare ansikte. Skotsk terrier har långt huvud och är oftast svart. Sealyhamen är vit med vikta öron och långt skägg.",
+		"bernese,greater-swiss,entlebucher,appenzeller": "Berner sennenhund är den långhåriga. Grosser schweizer sennenhund är stor och korthårig; appenzellern medelstor med ringlad svans; entlebuchern minst, ofta med stubbsvans.",
+		"mastiff,bullmastiff,dogue-de-bordeaux,cane-corso,neapolitan-mastiff,boerboel": "Mastiffen är enorm, med svart mask. Bullmastiffen är mindre och kompakt. Dogue de bordeaux är röd med enormt huvud och ingen svart mask. Cane corso är atletisk, ofta svart eller grå. Mastino napoletano är insvept i veck. Boerboelen är kvadratisk och muskulös.",
+		"pyrenean-mountain-dog,maremma,kuvasz,slovak-cuvac,tatra-shepherd": "Vita berghundar: pyreneisk berghund har dubbla sporrar och ofta grå fläckar på huvudet. Maremman är strävhårig med björnhuvud. Kuvaszen är vågig. Cuvacen och tatrahunden är lättare, tatrahunden med tjock man.",
+		"pyrenean-mastiff,spanish-mastiff": "Pyreneisk mastiff är vit med skarpa fläckar och längre päls; spansk mastiff är oftast gulbrun eller tigrerad, med tyngre lös hud.",
+		"newfoundland,landseer": "Newfoundlandshunden är oftast svart; landseern är vit med svarta fläckar och högre.",
+		"kangal,anatolian-shepherd,central-asian-shepherd,caucasian-shepherd": "Kangalen är ljust gulbrun med svart mask. Anatolisk herdehund finns i fler färger. Centralasiatisk ovtjarka är massiv och korthårig; kaukasisk ovtjarka har tjock björnpäls.",
+		"mioritic-shepherd,carpathian-shepherd,bucovina-shepherd,romanian-raven-shepherd": "Mioriticen är lurvig, vit eller ljusgrå; karpaterhunden vargfärgad; bucovinan vit med fläckar; korpvallhunden svart.",
+		"komondor,puli,bergamasco,spanish-water-dog": "Snörpälsar: komondoren är enorm och vit; pulin medelstor och oftast svart; bergamascon grå med platta sjok; spansk vattenhund ullig och mindre.",
+		"poodle,portuguese-water-dog,lagotto,barbet,spanish-water-dog": "Lockiga vattenhundar: pudeln är klippt och elegant; den portugisiska kraftigare, ofta lejonklippt; lagotton har runt huvud och täta lockar; barbeten långt skägg och ullig päls.",
+		"old-english-sheepdog,bearded-collie,polish-lowland-sheepdog,briard,tibetan-terrier": "Lurviga hundar: bobtailen är massiv, grå och vit, utan svans. Beardien är smidig, med mittbena. Polsk lågländsk vallhund är kompakt och mindre. Briarden är stor med dubbla sporrar. Tibetansk terrier har snöskotassar.",
+		"chihuahua,russian-toy,prague-ratter,miniature-pinscher": "Chihuahuan har äppelformat kupigt huvud. Russkiy toy är högbentare, med stora (ofta fransiga) öron. Pražský krysařík är en pytteliten svart och tan med rundare huvud. Dvärgpinschern är slät och högstegad.",
+		"brussels-griffon,griffon-belge,petit-brabancon,affenpinscher": "De belgiska griffonerna har samma ansikte: röd och strävhårig är griffon bruxellois, svart och strävhårig griffon belge, slät petit brabançon. Affenpinschern är svart, rufsigare, med apansikte.",
+		"grand-bleu-de-gascogne,petit-bleu-de-gascogne,griffon-bleu-de-gascogne,basset-bleu-de-gascogne": "De blå gaskognska drivande hundarna skiljer sig i storlek och päls: grand stor, petit mindre, griffon strävhårig, basset låg.",
+		"anglo-francais-tricolore,anglo-francais-blanc-noir,anglo-francais-blanc-orange,french-tricolour-hound,french-white-black-hound,french-white-orange-hound": "De stora franska packhundarna känns igen på färgen: trefärgad, vit och svart eller vit och orange. De anglo-franska är kraftigare, med engelskt blod.",
+		"swiss-hound,small-swiss-hound": "Samma fyra färger: liten schweizisk stövare är den kortbenta.",
+		"hanover-hound,bavarian-mountain-hound": "Båda röda med mörk mask. Den hannoveranska är tyngre och rynkigare; den bayerska lättare och smidigare.",
+		"istrian-shorthaired,istrian-coarsehaired": "Båda vita med orange: kort eller sträv päls.",
+		"hamiltonstovare,finnish-hound,schillerstovare,smaland-hound": "Hamiltonstövaren och finsk stövare är trefärgade med svart sadel och vit bläs. Schillerstövaren är svart och tan utan vitt. Smålandsstövaren är svart och tan och kompakt.",
+		"czechoslovakian-wolfdog,saarloos-wolfdog,siberian-husky": "Varghundarna är högre och smidigare än en husky, med bärnstensögon; huskyn har mask och ofta blå ögon.",
+		"pointer,dalmatian": "En fläckig vit korthårig hund: dalmatinern är täckt av små runda fläckar; pointern har större fläckar och konkav nosrygg."
+	}
+}

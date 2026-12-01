@@ -1,3 +1,4 @@
+// @ts-check
 /* The photos: Wikimedia Commons and Flickr photos, shown straight from where they live, credited to their
  * photographers. No page code: the browser's fetch and storage are handed in, so the unit tests run it against
  * recorded answers.

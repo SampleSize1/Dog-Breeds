@@ -1,0 +1,1934 @@
+{
+	"ui": {
+		"home_aria": "SampleSize_1 主页",
+		"sub": "学会认出每一个犬种",
+		"groups_aria": "类别",
+		"groups_title": "类别",
+		"tool_name": "Dog Breeds",
+		"settings": "设置",
+		"how": "使用说明",
+		"clean_exit": "退出简洁视图",
+		"stat_acc": "准确率",
+		"stat_streak": "连对",
+		"stat_time": "用时",
+		"done": "完成",
+		"mode": "模式",
+		"set": "犬种",
+		"answer": "作答方式",
+		"answer_choose": "选择",
+		"answer_type": "输入",
+		"restart": "重新开始",
+		"clean_view": "简洁视图",
+		"credit": "照片：Wikimedia Commons 和 Flickr，每张都经过人工查看，并在照片上注明摄影者（只用自由许可），直接从存放处显示；Flickr 照片通过 Openverse 找到。犬种：FCI 犬种名录、AKC 犬种列表及其 2025 年排名，以及 UKC。名称、类别和说明为本工具撰写。作者 @samplesize_1。",
+		"intro_title": "认识所有犬种",
+		"intro_1": "<b>387 个犬种</b>：FCI 认可的每一个犬种、AKC 的每一个犬种，以及几个只有 United Kennel Club 收录的常见犬种。先从<b>热门</b>（60）开始，然后是 <b>AKC</b> 的 206 个，再到<b>全部犬种</b>。",
+		"intro_2": "选择比输入容易：准备好后在设置里切换<b>作答方式</b>。<b>混种</b>（拉布拉多贵宾、骑士贵宾…）不是犬种：这里要说出两个亲本犬种。",
+		"intro_3": "照片来自 Wikimedia Commons 和 Flickr，每张都经过人工查看，边玩边加载。你的进度保存在这个浏览器中。犬种名称为中文，说明为英文。",
+		"start": "开始",
+		"key_space": "空格",
+		"set.popular": "热门",
+		"set.akc": "AKC",
+		"set.every": "全部犬种",
+		"set.crosses": "混种",
+		"set_hint.popular": "你最可能遇到的 {n} 个犬种：AKC 2025 年前 50 名，以及另外 10 个在世界各地常见的犬种。",
+		"set_hint.akc": "American Kennel Club 认可的全部 {n} 个犬种（它的柯利犬两种毛型都有，按两个犬种来学）。",
+		"set_hint.every": "全部 {n} 个：每个 FCI 犬种、每个 AKC 犬种，以及 7 个常见的 UKC 犬种，比如比特犬。",
+		"set_hint.crosses": "{n} 个设计师混种。它们不是犬种，外貌差别太大，无法凭照片认出，所以你要说出它们的两个亲本犬种。",
+		"set_title.popular": "{n} 个热门犬种",
+		"set_title.akc": "{n} 个 AKC 犬种",
+		"set_title.every": "全部 {n} 个犬种",
+		"group_title": "{group}：{n}",
+		"crosses_title": "{n} 个设计师混种",
+		"group.herding": "牧羊犬和牧牛犬",
+		"group.pinscher": "宾莎犬和雪纳瑞",
+		"group.mastiff": "獒犬和山地犬",
+		"group.terrier": "梗犬",
+		"group.spitz": "狐狸犬和原始犬种",
+		"group.scent": "嗅觉猎犬",
+		"group.pointer": "指示犬和赛特犬",
+		"group.retriever": "寻回犬和猎鹬犬",
+		"group.companion": "伴侣犬和玩具犬",
+		"group.sighthound": "视觉猎犬",
+		"kind.herding": "牧羊犬",
+		"kind.pinscher": "宾莎犬或雪纳瑞",
+		"kind.mastiff": "獒犬或山地犬",
+		"kind.terrier": "梗犬",
+		"kind.spitz": "狐狸犬或原始犬种",
+		"kind.scent": "嗅觉猎犬",
+		"kind.pointer": "指示犬或赛特犬",
+		"kind.retriever": "寻回犬、猎鹬犬或水犬",
+		"kind.companion": "伴侣犬",
+		"kind.sighthound": "视觉猎犬",
+		"size.T": "超小型",
+		"size.S": "小型",
+		"size.M": "中型",
+		"size.L": "大型",
+		"size.G": "超大型",
+		"all_groups": "全部类别",
+		"all_crosses": "全部混种",
+		"rail_path": "类别按照 FCI 划分：为同一种工作培育的狗，往往长得相像。",
+		"rail_crosses": "两个犬种的第一代混种，以亲本命名。",
+		"mode_hint.study": "浏览犬种。点一个查看它的照片、辨认要点和长得像的犬种。",
+		"mode_hint.practice": "说出每张照片中的犬种。你还没掌握的犬种出现得最多，答错的会再出现。",
+		"mode_hint.test": "全部 {n} 个各考一次，计时，没有提示。你的最佳成绩会被保存。",
+		"mode_hint_crosses.study": "浏览混种。点一个查看它的两个亲本犬种。",
+		"mode_hint_crosses.practice": "说出每个混种的两个亲本犬种。答错的会再出现。",
+		"mode_hint_crosses.test": "全部 {n} 个混种各考一次，计时。你的最佳成绩会被保存。",
+		"answer_hint.choose": "四选一。如果有长得像的犬种，错误选项就是它们。",
+		"answer_hint.type": "输入名称。其他叫法（包括英文名）也算对，长名称里的小笔误也算。",
+		"answer_hint_crosses": "混种总是用选择作答：四组亲本。",
+		"keys_study": "<kbd>←</kbd> <kbd>→</kbd> 上一个和下一个犬种 · <kbd>空格</kbd> 下一张照片 · <kbd>B</kbd> 返回全部 · <kbd>P</kbd> 练习",
+		"keys_choose": "<kbd>1</kbd>–<kbd>4</kbd> 选择 · <kbd>空格</kbd> 下一题",
+		"keys_type": "<kbd>Enter</kbd> 检查 · <kbd>空格</kbd> 下一题",
+		"best_test": "这里的最佳测试：<b>{score}/{total}</b>，用时 {time}",
+		"no_test": "这里还没有做过测试。",
+		"which_breed": "这是什么犬种？",
+		"pick_meta": "选出它的名称",
+		"type_meta": "输入它的名称",
+		"type_ph": "犬种名称",
+		"type_aria": "犬种的名称",
+		"check": "检查",
+		"hint": "提示",
+		"hint_1": "来自{country}的{size}{kind}",
+		"show_answer": "显示答案",
+		"skip": "跳过",
+		"which_one": "哪一种{word}？",
+		"be_specific": "不止一个犬种叫这个名字：请说出是哪一个",
+		"could_be": "可能是：{names}。",
+		"cross_ask": "{name}是哪两个犬种的混种？",
+		"cross_meta": "选出它的亲本",
+		"cross_short": "设计师混种",
+		"cross_note": "{name}是两个犬种的第一代混种，本身不是犬种：即使同一窝，小狗的样子也各不相同。",
+		"again": "再来",
+		"n_of": "{i} / {n}",
+		"correct": "正确",
+		"correct_spelled": "正确：写作{name}",
+		"correct_hinted": "正确，用了提示",
+		"not_quite": "不太对",
+		"the_answer": "答案",
+		"you_said": "你的答案：{name}",
+		"you_said_short": "你的答案：{name}",
+		"not_a_breed": "“{text}”不是我们知道的犬种",
+		"that_was": "{name}：{note}",
+		"to_come_back": {
+			"other": "还有 {n} 个会再出现"
+		},
+		"also_called": "又名：{names}",
+		"next": "下一题",
+		"test_was": "就是这个",
+		"result": "结果",
+		"perfect": "满分！",
+		"score_line": "{total} 题答对 {score} 题",
+		"in_time": "用时 {time}",
+		"new_best": "新纪录",
+		"skipped_n": {
+			"other": "{n} 张照片没有加载出来"
+		},
+		"missed_below": "答错的在下面。点一个就能学习它。",
+		"nothing_missed": "没有答错。",
+		"score": "得分",
+		"time": "用时",
+		"skipped": "已跳过",
+		"study_it": "学习这个犬种",
+		"try_again": "再试一次",
+		"study_tip": "点一个犬种可以仔细看。打勾的表示已掌握：练习中连续答对两次，或在测试中答对。",
+		"crosses_tip": "点一个混种查看它的亲本。",
+		"learned_n": "已掌握 {n} / {total}",
+		"look_for": "辨认要点",
+		"mixed_up_with": "容易混淆的犬种",
+		"wikipedia": "在维基百科上了解更多（英文）",
+		"all_breeds": "全部犬种",
+		"prev_breed": "上一个",
+		"next_breed": "下一个",
+		"practise_these": "练习这些",
+		"fci_no": "FCI {n}",
+		"akc_rank": "AKC 2025 年第 {n} 名",
+		"akc_new": "AKC，2026 年新增",
+		"ukc": "UKC",
+		"nothing_here": "这里没有犬种",
+		"nothing_here_meta": "这一组里没有这个类别的犬种。请换一个类别或一组。",
+		"photo_loading": "正在加载照片",
+		"photo_alt": "{name}",
+		"photo_alt_quiz": "一只待辨认的狗",
+		"photo_prev": "上一张照片",
+		"photo_next": "下一张照片",
+		"photo_credit": "照片：{who}{licence} · {src}",
+		"photo_credit_src": "照片{licence} · {src}",
+		"commons": "Wikimedia Commons",
+		"flickr": "Flickr",
+		"no_photo": "没有照片能加载出来",
+		"no_photo_title": "没有照片"
+	},
+	"breeds": {
+		"groenendael": [
+			"格罗安达犬",
+			"比利时格罗安达牧羊犬"
+		],
+		"tervuren": [
+			"特伏丹犬",
+			"比利时特伏丹牧羊犬"
+		],
+		"malinois": [
+			"比利时马林诺斯犬",
+			"马犬",
+			"马林诺斯"
+		],
+		"laekenois": [
+			"拉坎诺斯犬",
+			"比利时拉坎诺斯牧羊犬"
+		],
+		"old-english-sheepdog": [
+			"英国古代牧羊犬",
+			"古代牧羊犬"
+		],
+		"cardigan-corgi": [
+			"卡迪根威尔士柯基犬",
+			"卡迪根柯基"
+		],
+		"pembroke-corgi": [
+			"彭布罗克威尔士柯基犬",
+			"彭布罗克柯基",
+			"柯基"
+		],
+		"beauceron": [
+			"博斯牧羊犬",
+			"法国狼犬"
+		],
+		"komondor": [
+			"可蒙犬"
+		],
+		"kuvasz": [
+			"库瓦兹犬"
+		],
+		"puli": [
+			"波利犬"
+		],
+		"pumi": [
+			"波密犬"
+		],
+		"schipperke": [
+			"舒柏奇犬"
+		],
+		"catalan-sheepdog": [
+			"加泰罗尼亚牧羊犬"
+		],
+		"shetland-sheepdog": [
+			"喜乐蒂牧羊犬",
+			"喜乐蒂",
+			"设得兰牧羊犬"
+		],
+		"portuguese-sheepdog": [
+			"葡萄牙牧羊犬"
+		],
+		"briard": [
+			"伯瑞犬"
+		],
+		"pyrenean-shepherd": [
+			"比利牛斯牧羊犬"
+		],
+		"slovak-cuvac": [
+			"斯洛伐克楚维卡犬"
+		],
+		"rough-collie": [
+			"粗毛柯利犬",
+			"苏格兰牧羊犬",
+			"柯利犬"
+		],
+		"german-shepherd": [
+			"德国牧羊犬",
+			"德牧",
+			"黑背"
+		],
+		"bouvier-des-ardennes": [
+			"阿登牧牛犬"
+		],
+		"berger-picard": [
+			"皮卡第牧羊犬"
+		],
+		"bouvier-des-flandres": [
+			"法兰德斯牧牛犬"
+		],
+		"bergamasco": [
+			"贝加马斯卡牧羊犬"
+		],
+		"maremma": [
+			"马雷马牧羊犬"
+		],
+		"dutch-shepherd": [
+			"荷兰牧羊犬"
+		],
+		"mudi": [
+			"穆迪犬"
+		],
+		"polish-lowland-sheepdog": [
+			"波兰低地牧羊犬"
+		],
+		"tatra-shepherd": [
+			"波兰塔特拉牧羊犬"
+		],
+		"bearded-collie": [
+			"长须柯利犬"
+		],
+		"croatian-sheepdog": [
+			"克罗地亚牧羊犬"
+		],
+		"australian-cattle-dog": [
+			"澳大利亚牧牛犬",
+			"澳洲牧牛犬"
+		],
+		"australian-kelpie": [
+			"澳大利亚卡尔比犬",
+			"卡尔比犬"
+		],
+		"smooth-collie": [
+			"短毛柯利犬"
+		],
+		"border-collie": [
+			"边境牧羊犬",
+			"边牧"
+		],
+		"saarloos-wolfdog": [
+			"萨卢斯猎狼犬"
+		],
+		"schapendoes": [
+			"斯恰潘道斯犬"
+		],
+		"majorca-shepherd": [
+			"马略卡牧羊犬"
+		],
+		"south-russian-shepherd": [
+			"南俄罗斯牧羊犬"
+		],
+		"czechoslovakian-wolfdog": [
+			"捷克狼犬"
+		],
+		"australian-shepherd": [
+			"澳大利亚牧羊犬",
+			"澳牧"
+		],
+		"white-swiss-shepherd": [
+			"瑞士白色牧羊犬"
+		],
+		"mioritic-shepherd": [
+			"罗马尼亚米奥利蒂克牧羊犬"
+		],
+		"carpathian-shepherd": [
+			"罗马尼亚喀尔巴阡牧羊犬"
+		],
+		"stumpy-tail-cattle-dog": [
+			"澳大利亚短尾牧牛犬"
+		],
+		"lancashire-heeler": [
+			"兰开夏赫勒犬"
+		],
+		"bohemian-shepherd": [
+			"波希米亚牧羊犬"
+		],
+		"mini-american-shepherd": [
+			"迷你美国牧羊犬"
+		],
+		"austrian-pinscher": [
+			"奥地利宾莎犬"
+		],
+		"dobermann": [
+			"杜宾犬",
+			"杜宾"
+		],
+		"giant-schnauzer": [
+			"巨型雪纳瑞"
+		],
+		"standard-schnauzer": [
+			"标准雪纳瑞"
+		],
+		"miniature-schnauzer": [
+			"迷你雪纳瑞"
+		],
+		"german-pinscher": [
+			"德国宾莎犬"
+		],
+		"miniature-pinscher": [
+			"迷你宾莎犬",
+			"迷你杜宾",
+			"小鹿犬"
+		],
+		"affenpinscher": [
+			"猴面宾莎犬",
+			"猴面梗"
+		],
+		"dutch-smoushond": [
+			"荷兰斯牟雄德犬"
+		],
+		"black-russian-terrier": [
+			"俄罗斯黑梗"
+		],
+		"sharplaninac": [
+			"沙尔普兰尼纳犬"
+		],
+		"bernese": [
+			"伯恩山犬"
+		],
+		"appenzeller": [
+			"阿彭策尔山犬"
+		],
+		"entlebucher": [
+			"恩特雷布赫山犬"
+		],
+		"newfoundland": [
+			"纽芬兰犬"
+		],
+		"greater-swiss": [
+			"大瑞士山地犬"
+		],
+		"st-bernard": [
+			"圣伯纳犬"
+		],
+		"spanish-mastiff": [
+			"西班牙獒犬"
+		],
+		"pyrenean-mastiff": [
+			"比利牛斯獒犬"
+		],
+		"rafeiro-alentejo": [
+			"阿连特茹獒犬"
+		],
+		"dogue-de-bordeaux": [
+			"波尔多犬"
+		],
+		"pyrenean-mountain-dog": [
+			"大白熊犬",
+			"比利牛斯山地犬"
+		],
+		"boxer": [
+			"拳师犬"
+		],
+		"leonberger": [
+			"兰伯格犬"
+		],
+		"rottweiler": [
+			"罗威纳犬",
+			"罗威纳"
+		],
+		"bulldog": [
+			"英国斗牛犬",
+			"斗牛犬"
+		],
+		"bullmastiff": [
+			"斗牛獒"
+		],
+		"castro-laboreiro": [
+			"卡斯特罗拉博雷罗犬"
+		],
+		"estrela-mountain-dog": [
+			"埃斯特雷拉山犬"
+		],
+		"hovawart": [
+			"霍夫瓦尔特犬"
+		],
+		"neapolitan-mastiff": [
+			"那不勒斯獒"
+		],
+		"fila-brasileiro": [
+			"巴西獒犬",
+			"巴西菲勒犬"
+		],
+		"landseer": [
+			"兰西尔犬"
+		],
+		"tibetan-mastiff": [
+			"藏獒"
+		],
+		"great-dane": [
+			"大丹犬"
+		],
+		"aidi": [
+			"艾迪犬",
+			"阿特拉斯山犬"
+		],
+		"ca-de-bou": [
+			"马略卡獒犬"
+		],
+		"tosa": [
+			"土佐犬"
+		],
+		"mastiff": [
+			"英国獒犬",
+			"马士提夫"
+		],
+		"karst-shepherd": [
+			"卡斯特牧羊犬"
+		],
+		"dogo-argentino": [
+			"阿根廷杜高犬",
+			"杜高犬"
+		],
+		"shar-pei": [
+			"沙皮犬"
+		],
+		"broholmer": [
+			"布罗荷马獒"
+		],
+		"caucasian-shepherd": [
+			"高加索牧羊犬",
+			"高加索犬"
+		],
+		"kangal": [
+			"坎高犬"
+		],
+		"central-asian-shepherd": [
+			"中亚牧羊犬"
+		],
+		"saint-miguel-cattle-dog": [
+			"圣米格尔牧牛犬"
+		],
+		"cane-corso": [
+			"卡斯罗犬",
+			"意大利卡斯罗犬"
+		],
+		"presa-canario": [
+			"加纳利犬"
+		],
+		"cimarron-uruguayo": [
+			"乌拉圭西马伦犬"
+		],
+		"bosnian-shepherd": [
+			"托恩雅克犬"
+		],
+		"danish-swedish-farmdog": [
+			"丹麦瑞典农场犬"
+		],
+		"bucovina-shepherd": [
+			"罗马尼亚布科维纳牧羊犬"
+		],
+		"transmontano-mastiff": [
+			"特拉斯蒙塔诺獒犬"
+		],
+		"continental-bulldog": [
+			"大陆斗牛犬"
+		],
+		"romanian-raven-shepherd": [
+			"罗马尼亚渡鸦牧羊犬"
+		],
+		"campeiro-bulldog": [
+			"坎佩罗斗牛犬"
+		],
+		"kerry-blue": [
+			"凯利蓝梗"
+		],
+		"cairn-terrier": [
+			"凯恩梗"
+		],
+		"airedale": [
+			"万能梗",
+			"艾尔谷梗"
+		],
+		"australian-terrier": [
+			"澳大利亚梗"
+		],
+		"bedlington": [
+			"贝灵顿梗"
+		],
+		"border-terrier": [
+			"边境梗"
+		],
+		"bull-terrier": [
+			"牛头梗"
+		],
+		"smooth-fox-terrier": [
+			"短毛猎狐梗"
+		],
+		"english-toy-terrier": [
+			"英国玩具梗"
+		],
+		"wheaten-terrier": [
+			"爱尔兰软毛梗",
+			"软毛麦色梗"
+		],
+		"lakeland-terrier": [
+			"湖畔梗"
+		],
+		"manchester-terrier": [
+			"曼彻斯特梗"
+		],
+		"norwich-terrier": [
+			"罗威士梗",
+			"诺维奇梗"
+		],
+		"scottish-terrier": [
+			"苏格兰梗"
+		],
+		"sealyham": [
+			"西里汉梗"
+		],
+		"skye-terrier": [
+			"斯凯梗"
+		],
+		"staffordshire-bull-terrier": [
+			"斯塔福郡斗牛梗"
+		],
+		"welsh-terrier": [
+			"威尔士梗"
+		],
+		"west-highland": [
+			"西高地白梗",
+			"西高地"
+		],
+		"yorkshire-terrier": [
+			"约克夏梗",
+			"约克夏"
+		],
+		"german-hunting-terrier": [
+			"德国猎梗"
+		],
+		"irish-terrier": [
+			"爱尔兰梗"
+		],
+		"dandie-dinmont": [
+			"丹迪丁蒙梗"
+		],
+		"wire-fox-terrier": [
+			"刚毛猎狐梗"
+		],
+		"australian-silky": [
+			"丝毛梗",
+			"澳大利亚丝毛梗"
+		],
+		"cesky-terrier": [
+			"捷克梗"
+		],
+		"japanese-terrier": [
+			"日本梗"
+		],
+		"norfolk-terrier": [
+			"诺福克梗"
+		],
+		"american-staffordshire": [
+			"美国斯塔福郡梗",
+			"美斯梗"
+		],
+		"glen-of-imaal": [
+			"艾莫劳峡谷梗"
+		],
+		"parson-russell": [
+			"帕尔森罗塞尔梗"
+		],
+		"brazilian-terrier": [
+			"巴西梗"
+		],
+		"jack-russell": [
+			"杰克罗素梗",
+			"杰克罗素"
+		],
+		"miniature-bull-terrier": [
+			"迷你牛头梗"
+		],
+		"valencian-terrier": [
+			"瓦伦西亚梗"
+		],
+		"andalusian-terrier": [
+			"安达卢西亚梗"
+		],
+		"american-hairless-terrier": [
+			"美国无毛梗"
+		],
+		"biewer": [
+			"比沃梗",
+			"比沃约克夏梗"
+		],
+		"rat-terrier": [
+			"捕鼠梗"
+		],
+		"teddy-roosevelt-terrier": [
+			"泰迪罗斯福梗"
+		],
+		"toy-fox-terrier": [
+			"玩具猎狐梗"
+		],
+		"pit-bull": [
+			"美国比特斗牛梗",
+			"比特犬",
+			"美国比特犬"
+		],
+		"american-bully": [
+			"美国恶霸犬",
+			"恶霸犬"
+		],
+		"patterdale": [
+			"帕特代尔梗"
+		],
+		"dachshund": [
+			"腊肠犬"
+		],
+		"swedish-vallhund": [
+			"瑞典瓦汉德犬",
+			"瑞典柯基犬"
+		],
+		"jamthund": [
+			"耶姆特猎犬",
+			"瑞典猎鹿犬"
+		],
+		"basenji": [
+			"巴仙吉犬"
+		],
+		"karelian-bear-dog": [
+			"卡累利阿熊犬"
+		],
+		"finnish-spitz": [
+			"芬兰狐狸犬"
+		],
+		"ibizan-hound": [
+			"伊维萨猎犬"
+		],
+		"portuguese-podengo": [
+			"葡萄牙波登可犬"
+		],
+		"keeshond": [
+			"荷兰毛狮犬"
+		],
+		"pomeranian": [
+			"博美犬",
+			"博美"
+		],
+		"german-spitz": [
+			"德国狐狸犬"
+		],
+		"swedish-lapphund": [
+			"瑞典拉普猎犬"
+		],
+		"finnish-lapphund": [
+			"芬兰拉普猎犬"
+		],
+		"volpino": [
+			"意大利狐狸犬"
+		],
+		"cirneco": [
+			"埃特纳猎犬",
+			"西西里猎犬"
+		],
+		"chow-chow": [
+			"松狮犬"
+		],
+		"canadian-eskimo-dog": [
+			"加拿大爱斯基摩犬"
+		],
+		"samoyed": [
+			"萨摩耶犬",
+			"萨摩耶"
+		],
+		"xoloitzcuintle": [
+			"墨西哥无毛犬",
+			"叔罗犬"
+		],
+		"norwegian-buhund": [
+			"挪威布哈德犬"
+		],
+		"norwegian-elkhound": [
+			"挪威猎鹿犬"
+		],
+		"alaskan-malamute": [
+			"阿拉斯加雪橇犬",
+			"阿拉斯加"
+		],
+		"pharaoh-hound": [
+			"法老王猎犬"
+		],
+		"akita": [
+			"秋田犬"
+		],
+		"shiba-inu": [
+			"柴犬"
+		],
+		"hokkaido": [
+			"北海道犬"
+		],
+		"japanese-spitz": [
+			"日本狐狸犬",
+			"银狐犬"
+		],
+		"lundehund": [
+			"挪威伦德猎犬"
+		],
+		"black-norwegian-elkhound": [
+			"黑色挪威猎鹿犬"
+		],
+		"siberian-husky": [
+			"西伯利亚哈士奇",
+			"哈士奇"
+		],
+		"canaan-dog": [
+			"迦南犬"
+		],
+		"greenland-dog": [
+			"格陵兰犬"
+		],
+		"norrbottenspets": [
+			"北博滕狐狸犬"
+		],
+		"lapponian-herder": [
+			"拉普兰牧羊犬"
+		],
+		"icelandic-sheepdog": [
+			"冰岛牧羊犬"
+		],
+		"eurasier": [
+			"欧亚大陆犬"
+		],
+		"russo-european-laika": [
+			"俄欧莱卡犬"
+		],
+		"east-siberian-laika": [
+			"东西伯利亚莱卡犬"
+		],
+		"west-siberian-laika": [
+			"西西伯利亚莱卡犬"
+		],
+		"peruvian-hairless": [
+			"秘鲁无毛犬"
+		],
+		"kai-ken": [
+			"甲斐犬"
+		],
+		"kishu": [
+			"纪州犬"
+		],
+		"shikoku": [
+			"四国犬"
+		],
+		"podenco-canario": [
+			"加那利波登可犬"
+		],
+		"jindo": [
+			"珍岛犬"
+		],
+		"thai-ridgeback": [
+			"泰国脊背犬"
+		],
+		"american-akita": [
+			"美国秋田犬"
+		],
+		"taiwan-dog": [
+			"台湾犬",
+			"台湾土狗"
+		],
+		"thai-bangkaew": [
+			"泰国邦格威犬"
+		],
+		"kintamani": [
+			"金塔马尼巴厘犬"
+		],
+		"yakutian-laika": [
+			"雅库特莱卡犬"
+		],
+		"american-eskimo": [
+			"美国爱斯基摩犬"
+		],
+		"chinook": [
+			"奇努克犬"
+		],
+		"alaskan-klee-kai": [
+			"阿拉斯加克利凯犬"
+		],
+		"carolina-dog": [
+			"卡罗来纳犬"
+		],
+		"griffon-nivernais": [
+			"尼韦奈格里芬犬"
+		],
+		"briquet-griffon-vendeen": [
+			"布里凯旺代格里芬犬"
+		],
+		"ariegeois": [
+			"阿列日猎犬"
+		],
+		"gascon-saintongeois": [
+			"加斯科涅圣通日猎犬"
+		],
+		"grand-bleu-de-gascogne": [
+			"大型加斯科涅蓝犬"
+		],
+		"poitevin": [
+			"普瓦图犬"
+		],
+		"billy": [
+			"比利犬"
+		],
+		"artois-hound": [
+			"阿图瓦猎犬"
+		],
+		"porcelaine": [
+			"瓷器犬"
+		],
+		"petit-bleu-de-gascogne": [
+			"小型加斯科涅蓝犬"
+		],
+		"griffon-bleu-de-gascogne": [
+			"加斯科涅蓝色格里芬犬"
+		],
+		"gbgv": [
+			"大型旺代巴吉度格里芬犬"
+		],
+		"basset-artesien-normand": [
+			"阿图瓦诺曼巴吉度犬"
+		],
+		"basset-bleu-de-gascogne": [
+			"加斯科涅蓝色巴吉度犬"
+		],
+		"basset-fauve": [
+			"布列塔尼黄褐色巴吉度犬"
+		],
+		"finnish-hound": [
+			"芬兰猎犬"
+		],
+		"polish-hound": [
+			"波兰猎犬"
+		],
+		"swiss-hound": [
+			"瑞士猎犬"
+		],
+		"small-swiss-hound": [
+			"小型瑞士猎犬"
+		],
+		"styrian-hound": [
+			"施蒂利亚粗毛猎犬"
+		],
+		"brandlbracke": [
+			"奥地利黑褐猎犬"
+		],
+		"griffon-fauve": [
+			"布列塔尼黄褐色格里芬犬"
+		],
+		"pbgv": [
+			"小型旺代巴吉度格里芬犬",
+			"迷你贝吉格里芬凡丁犬"
+		],
+		"tyrolean-hound": [
+			"蒂罗尔猎犬"
+		],
+		"bloodhound": [
+			"寻血猎犬"
+		],
+		"westphalian-dachsbracke": [
+			"威斯特法伦达克斯布雷克犬"
+		],
+		"smaland-hound": [
+			"斯莫兰猎犬"
+		],
+		"drever": [
+			"德瑞弗犬",
+			"瑞典腊肠猎犬"
+		],
+		"schillerstovare": [
+			"席勒猎犬"
+		],
+		"hamiltonstovare": [
+			"汉密尔顿猎犬"
+		],
+		"rhodesian-ridgeback": [
+			"罗得西亚脊背犬"
+		],
+		"serbian-hound": [
+			"塞尔维亚猎犬"
+		],
+		"istrian-shorthaired": [
+			"伊斯特拉短毛猎犬"
+		],
+		"istrian-coarsehaired": [
+			"伊斯特拉粗毛猎犬"
+		],
+		"dalmatian": [
+			"斑点狗",
+			"大麦町犬"
+		],
+		"posavac": [
+			"波萨瓦猎犬"
+		],
+		"barak": [
+			"波斯尼亚粗毛猎犬"
+		],
+		"english-foxhound": [
+			"英国猎狐犬"
+		],
+		"beagle": [
+			"比格犬",
+			"比格"
+		],
+		"basset-hound": [
+			"巴吉度猎犬",
+			"巴吉度"
+		],
+		"segugio-italiano": [
+			"意大利猎犬"
+		],
+		"dunker": [
+			"挪威猎犬",
+			"邓克尔犬"
+		],
+		"sabueso-espanol": [
+			"西班牙猎犬"
+		],
+		"hanover-hound": [
+			"汉诺威猎犬"
+		],
+		"hellenic-hound": [
+			"希腊猎犬"
+		],
+		"bavarian-mountain-hound": [
+			"巴伐利亚山地猎犬"
+		],
+		"french-tricolour-hound": [
+			"法国三色猎犬"
+		],
+		"french-white-black-hound": [
+			"法国黑白猎犬"
+		],
+		"serbian-tricolour-hound": [
+			"塞尔维亚三色猎犬"
+		],
+		"transylvanian-hound": [
+			"特兰西瓦尼亚猎犬"
+		],
+		"slovak-hound": [
+			"斯洛伐克猎犬"
+		],
+		"alpine-dachsbracke": [
+			"阿尔卑斯达克斯布雷克犬"
+		],
+		"hygen-hound": [
+			"海根猎犬"
+		],
+		"halden-hound": [
+			"哈尔登猎犬"
+		],
+		"brazilian-tracker": [
+			"巴西追踪犬"
+		],
+		"montenegrin-hound": [
+			"黑山山地猎犬"
+		],
+		"grand-griffon-vendeen": [
+			"大型旺代格里芬犬"
+		],
+		"beagle-harrier": [
+			"比格哈利犬"
+		],
+		"otterhound": [
+			"猎水獭犬"
+		],
+		"harrier": [
+			"哈利犬"
+		],
+		"german-hound": [
+			"德国猎犬"
+		],
+		"black-and-tan-coonhound": [
+			"黑褐猎浣熊犬"
+		],
+		"american-foxhound": [
+			"美国猎狐犬"
+		],
+		"french-white-orange-hound": [
+			"法国白橙猎犬"
+		],
+		"anglo-francais-tricolore": [
+			"大型英法三色猎犬"
+		],
+		"anglo-francais-blanc-noir": [
+			"大型英法黑白猎犬"
+		],
+		"anglo-francais-blanc-orange": [
+			"大型英法白橙猎犬"
+		],
+		"anglo-francais-petite-venerie": [
+			"小型英法猎犬"
+		],
+		"gonczy-polski": [
+			"波兰狩猎犬"
+		],
+		"segugio-maremmano": [
+			"马雷马猎犬"
+		],
+		"estonian-hound": [
+			"爱沙尼亚猎犬"
+		],
+		"segugio-appennino": [
+			"亚平宁猎犬"
+		],
+		"sabueso-fino-colombiano": [
+			"哥伦比亚菲诺猎犬"
+		],
+		"american-english-coonhound": [
+			"美国英国猎浣熊犬"
+		],
+		"bluetick-coonhound": [
+			"蓝斑猎浣熊犬"
+		],
+		"redbone-coonhound": [
+			"红骨猎浣熊犬"
+		],
+		"treeing-walker": [
+			"树丛沃克猎浣熊犬"
+		],
+		"plott-hound": [
+			"普罗特猎犬"
+		],
+		"pointer": [
+			"英国指示犬",
+			"波音达犬"
+		],
+		"english-setter": [
+			"英国赛特犬"
+		],
+		"gordon-setter": [
+			"戈登赛特犬"
+		],
+		"vizsla": [
+			"维兹拉犬",
+			"匈牙利维兹拉犬"
+		],
+		"burgos-pointer": [
+			"布尔戈斯指示犬"
+		],
+		"brittany": [
+			"布列塔尼犬"
+		],
+		"german-wirehaired-pointer": [
+			"德国刚毛指示犬"
+		],
+		"weimaraner": [
+			"魏玛犬"
+		],
+		"small-munsterlander": [
+			"小型明斯特兰德犬"
+		],
+		"blue-picardy-spaniel": [
+			"蓝色皮卡第斯班尼犬"
+		],
+		"wirehaired-pointing-griffon": [
+			"刚毛指示格里芬犬"
+		],
+		"picardy-spaniel": [
+			"皮卡第斯班尼犬"
+		],
+		"pont-audemer-spaniel": [
+			"蓬托德梅尔斯班尼犬"
+		],
+		"braque-saint-germain": [
+			"圣日耳曼指示犬"
+		],
+		"german-longhaired-pointer": [
+			"德国长毛指示犬"
+		],
+		"large-munsterlander": [
+			"大型明斯特兰德犬"
+		],
+		"german-shorthaired-pointer": [
+			"德国短毛指示犬"
+		],
+		"irish-setter": [
+			"爱尔兰赛特犬"
+		],
+		"braque-francais": [
+			"法国指示犬"
+		],
+		"spinone": [
+			"意大利史毕诺犬"
+		],
+		"french-spaniel": [
+			"法国斯班尼犬"
+		],
+		"ariege-pointer": [
+			"阿列日指示犬"
+		],
+		"braque-bourbonnais": [
+			"波旁指示犬"
+		],
+		"braque-auvergne": [
+			"奥弗涅指示犬"
+		],
+		"portuguese-pointer": [
+			"葡萄牙指示犬"
+		],
+		"bracco-italiano": [
+			"意大利布拉可犬",
+			"意大利指示犬"
+		],
+		"pudelpointer": [
+			"贵宾指示犬"
+		],
+		"stabyhoun": [
+			"斯塔比嚎犬"
+		],
+		"drentsche-patrijshond": [
+			"德伦特鹧鸪犬"
+		],
+		"german-roughhaired-pointer": [
+			"德国粗毛指示犬"
+		],
+		"wirehaired-vizsla": [
+			"刚毛维兹拉犬"
+		],
+		"cesky-fousek": [
+			"捷克福斯克犬"
+		],
+		"old-danish-pointer": [
+			"古丹麦指示犬"
+		],
+		"slovak-roughhaired-pointer": [
+			"斯洛伐克粗毛指示犬"
+		],
+		"irish-red-white-setter": [
+			"爱尔兰红白赛特犬"
+		],
+		"english-cocker": [
+			"英国可卡犬"
+		],
+		"portuguese-water-dog": [
+			"葡萄牙水犬"
+		],
+		"german-spaniel": [
+			"德国斯班尼犬",
+			"德国猎鹬犬"
+		],
+		"barbet": [
+			"巴贝犬"
+		],
+		"clumber-spaniel": [
+			"克伦伯猎鹬犬",
+			"克伦伯"
+		],
+		"curly-coated-retriever": [
+			"卷毛寻回犬"
+		],
+		"golden-retriever": [
+			"金毛寻回犬",
+			"金毛",
+			"金毛犬"
+		],
+		"flat-coated-retriever": [
+			"平毛寻回犬"
+		],
+		"labrador": [
+			"拉布拉多寻回犬",
+			"拉布拉多"
+		],
+		"field-spaniel": [
+			"田野猎鹬犬"
+		],
+		"irish-water-spaniel": [
+			"爱尔兰水猎犬"
+		],
+		"english-springer": [
+			"英国史宾格犬",
+			"史宾格"
+		],
+		"welsh-springer": [
+			"威尔士史宾格犬"
+		],
+		"sussex-spaniel": [
+			"苏塞克斯猎鹬犬"
+		],
+		"american-cocker": [
+			"美国可卡犬"
+		],
+		"wetterhoun": [
+			"韦特豪恩犬",
+			"荷兰水猎犬"
+		],
+		"chesapeake": [
+			"切萨皮克湾寻回犬"
+		],
+		"lagotto": [
+			"罗曼娜水犬"
+		],
+		"american-water-spaniel": [
+			"美国水猎犬"
+		],
+		"toller": [
+			"新斯科舍猎鸭寻回犬",
+			"托勒犬"
+		],
+		"kooikerhondje": [
+			"荷兰诱鸭犬"
+		],
+		"spanish-water-dog": [
+			"西班牙水犬"
+		],
+		"boykin": [
+			"博伊金猎鹬犬"
+		],
+		"maltese": [
+			"马尔济斯犬",
+			"马尔济斯"
+		],
+		"papillon": [
+			"蝴蝶犬"
+		],
+		"brussels-griffon": [
+			"布鲁塞尔格里芬犬"
+		],
+		"griffon-belge": [
+			"比利时格里芬犬"
+		],
+		"petit-brabancon": [
+			"小布拉班松犬"
+		],
+		"french-bulldog": [
+			"法国斗牛犬",
+			"法斗"
+		],
+		"king-charles-spaniel": [
+			"查理王小猎犬"
+		],
+		"cavalier": [
+			"骑士查理王小猎犬",
+			"骑士查理王"
+		],
+		"boston-terrier": [
+			"波士顿梗"
+		],
+		"poodle": [
+			"贵宾犬",
+			"贵宾",
+			"泰迪"
+		],
+		"kromfohrlander": [
+			"克罗姆费兰德犬"
+		],
+		"bolognese": [
+			"博洛尼亚犬"
+		],
+		"japanese-chin": [
+			"日本狆"
+		],
+		"pekingese": [
+			"北京犬",
+			"京巴"
+		],
+		"shih-tzu": [
+			"西施犬",
+			"西施"
+		],
+		"tibetan-terrier": [
+			"西藏梗"
+		],
+		"bichon-frise": [
+			"比熊犬",
+			"比熊"
+		],
+		"chihuahua": [
+			"吉娃娃"
+		],
+		"lhasa-apso": [
+			"拉萨犬"
+		],
+		"tibetan-spaniel": [
+			"西藏猎犬"
+		],
+		"lowchen": [
+			"罗秦犬",
+			"小狮子犬"
+		],
+		"havanese": [
+			"哈瓦那犬"
+		],
+		"pug": [
+			"巴哥犬",
+			"八哥犬"
+		],
+		"coton-de-tulear": [
+			"棉花面纱犬"
+		],
+		"chinese-crested": [
+			"中国冠毛犬"
+		],
+		"russian-toy": [
+			"俄罗斯玩具犬"
+		],
+		"prague-ratter": [
+			"布拉格捕鼠犬"
+		],
+		"bolonka": [
+			"俄罗斯彩色博隆卡犬",
+			"博隆卡"
+		],
+		"greyhound": [
+			"灵缇犬",
+			"灵缇"
+		],
+		"irish-wolfhound": [
+			"爱尔兰猎狼犬"
+		],
+		"whippet": [
+			"惠比特犬"
+		],
+		"deerhound": [
+			"苏格兰猎鹿犬"
+		],
+		"sloughi": [
+			"北非猎犬"
+		],
+		"borzoi": [
+			"苏俄猎狼犬",
+			"俄罗斯猎狼犬"
+		],
+		"italian-greyhound": [
+			"意大利灵缇犬",
+			"意灵"
+		],
+		"afghan-hound": [
+			"阿富汗猎犬"
+		],
+		"magyar-agar": [
+			"匈牙利灵缇"
+		],
+		"saluki": [
+			"萨路基猎犬"
+		],
+		"galgo": [
+			"西班牙灵缇"
+		],
+		"azawakh": [
+			"阿札瓦克犬"
+		],
+		"polish-greyhound": [
+			"波兰灵缇"
+		],
+		"kazakh-tazy": [
+			"哈萨克塔兹犬"
+		],
+		"anatolian-shepherd": [
+			"安纳托利亚牧羊犬"
+		],
+		"boerboel": [
+			"南非獒犬",
+			"布尔獒"
+		],
+		"american-bulldog": [
+			"美国斗牛犬"
+		],
+		"catahoula": [
+			"卡塔胡拉豹犬"
+		]
+	},
+	"countries": {
+		"Belgium": "比利时",
+		"Great Britain": "英国",
+		"France": "法国",
+		"Hungary": "匈牙利",
+		"Spain": "西班牙",
+		"Portugal": "葡萄牙",
+		"Slovakia": "斯洛伐克",
+		"Germany": "德国",
+		"Italy": "意大利",
+		"Netherlands": "荷兰",
+		"Poland": "波兰",
+		"Croatia": "克罗地亚",
+		"Australia": "澳大利亚",
+		"Russia": "俄罗斯",
+		"Czechoslovakia": "捷克斯洛伐克",
+		"United States": "美国",
+		"Switzerland": "瑞士",
+		"Romania": "罗马尼亚",
+		"England": "英格兰",
+		"Czechia": "捷克",
+		"Austria": "奥地利",
+		"North Macedonia": "北马其顿",
+		"Serbia": "塞尔维亚",
+		"Canada": "加拿大",
+		"Brazil": "巴西",
+		"Tibet (China)": "西藏（中国）",
+		"Morocco": "摩洛哥",
+		"Japan": "日本",
+		"Slovenia": "斯洛文尼亚",
+		"Argentina": "阿根廷",
+		"China": "中国",
+		"Denmark": "丹麦",
+		"Turkey": "土耳其",
+		"Uruguay": "乌拉圭",
+		"Bosnia and Herzegovina": "波斯尼亚和黑塞哥维那",
+		"Sweden": "瑞典",
+		"Ireland": "爱尔兰",
+		"Central Africa": "中部非洲",
+		"Finland": "芬兰",
+		"Mexico": "墨西哥",
+		"Norway": "挪威",
+		"Malta": "马耳他",
+		"Israel": "以色列",
+		"Greenland": "格陵兰",
+		"Iceland": "冰岛",
+		"Peru": "秘鲁",
+		"South Korea": "韩国",
+		"Thailand": "泰国",
+		"Taiwan": "台湾",
+		"Indonesia": "印度尼西亚",
+		"South Africa": "南非",
+		"Greece": "希腊",
+		"Montenegro": "黑山",
+		"Estonia": "爱沙尼亚",
+		"Colombia": "哥伦比亚",
+		"Mediterranean": "地中海",
+		"Cuba": "古巴",
+		"Madagascar": "马达加斯加",
+		"Afghanistan": "阿富汗",
+		"Middle East": "中东",
+		"Mali": "马里",
+		"Kazakhstan": "哈萨克斯坦"
+	},
+	"notes": {
+		"groenendael": "长毛黑色的比利时牧羊犬：通体乌黑的被毛、宽大的颈部饰毛、立耳和精致优雅的头部。",
+		"tervuren": "长毛黄褐色的比利时牧羊犬：毛尖发黑的红木色被毛、黑色面罩和浓密的颈部饰毛。",
+		"malinois": "短毛黄褐色的比利时牧羊犬：精干、身形方正、四肢修长，黑色面罩、立耳。比德国牧羊犬轻，背线平直。",
+		"laekenois": "刚毛的比利时牧羊犬：同样精干的身体上，是凌乱粗硬的黄褐色被毛和带胡须的口吻。",
+		"old-english-sheepdog": "毛遮住眼睛的大型蓬松灰白色犬，身体呈梨形，臀部高于肩部。",
+		"cardigan-corgi": "身长腿短的柯基，长着狐狸般的长尾和又大又圆的耳朵，常见蓝陨石色或虎斑。",
+		"pembroke-corgi": "短腿红白色牧羊犬，尖尖的立耳，通常没有尾巴。卡迪根的尾巴很长。",
+		"beauceron": "大型黑褐色法国牧羊犬，腿上有褐色的“红袜子”，后腿有双狼爪。",
+		"komondor": "从头到尾覆盖着毡状长绳毛的巨型白色护卫犬，像一把会走路的拖把。",
+		"kuvasz": "通体白色的大型匈牙利护卫犬，被毛呈波浪状，楔形头部，眼睛深色。",
+		"puli": "绳状被毛的中型匈牙利牧羊犬，通常为黑色。比白色的可蒙犬小得多。",
+		"pumi": "卷毛的匈牙利牧羊犬，头部较长，立耳的耳尖向前折。",
+		"schipperke": "狐狸脸、立耳的小型黑色比利时犬，浓密的颈部饰毛让前半身显得比后半身大。",
+		"catalan-sheepdog": "加泰罗尼亚的蓬松中型牧羊犬，黄褐与灰色多种色调混杂，脸上也有长毛。",
+		"shetland-sheepdog": "像一只小号的粗毛柯利：长长的双层被毛、鬃毛、耳尖下折的耳朵和精致的楔形头部。",
+		"portuguese-sheepdog": "蓬松的中型牧羊犬，长着带胡须、像猴子的脸，黄褐色、灰色或黑色。",
+		"briard": "大型法国牧羊犬，被毛长而略带波浪，刘海遮眼，后腿有双狼爪。",
+		"pyrenean-shepherd": "最小的法国牧羊犬：精干活泼，被毛凌乱，脸呈三角形（有长毛型和短脸毛型）。",
+		"slovak-cuvac": "白色的斯洛伐克山地犬，像一只更轻的库瓦兹犬，被毛浓密带波浪。",
+		"rough-collie": "大型柯利犬，被毛长而飘逸，鬃毛丰厚，头部长而光滑呈楔形（灵犬莱西）。比喜乐蒂大。",
+		"german-shepherd": "立耳、背线向后倾斜的大型牧羊犬，通常为黑褐色带鞍状斑。身体比马林诺斯犬更长更深。",
+		"bouvier-des-ardennes": "刚毛的比利时牧牛犬，比法兰德斯牧牛犬更蓬乱、更小，常常没有尾巴。",
+		"berger-picard": "身形修长的法国牧羊犬，粗硬的黄褐色或虎斑被毛，大立耳，尾巴呈J形。",
+		"bouvier-des-flandres": "大型敦实的牧牛犬，被毛粗硬，胡须浓密，方正的头部像修剪过一样。",
+		"bergamasco": "大型意大利牧羊犬，灰色被毛结成扁平的毡片，而不是圆形绳毛。",
+		"maremma": "大型白色意大利护羊犬，被毛粗硬，头似熊，颈部有一圈鬃毛。",
+		"dutch-shepherd": "体形同马林诺斯犬，但总是虎斑色（金色或银色），有短毛、长毛和刚毛。",
+		"mudi": "波浪被毛、短口吻、立耳的匈牙利牧羊犬，常见陨石色、黑色或棕色。",
+		"polish-lowland-sheepdog": "毛遮住眼睛的中型紧凑蓬松牧羊犬，有点像小号的长须柯利犬。",
+		"tatra-shepherd": "大型白色波兰山地犬，被毛浓密，眼睛深色，有鬃毛。",
+		"bearded-collie": "精干、身长的蓬松牧羊犬，长毛沿背部中分，有胡须，表情明快机警。",
+		"croatian-sheepdog": "中型黑色牧羊犬，身上的毛从波浪到卷曲，脸上是短毛。",
+		"australian-cattle-dog": "肌肉发达、紧凑的牧牛犬，蓝色或红色斑点被毛，一只或两只眼睛有面罩，立耳。",
+		"australian-kelpie": "立耳、像狐狸的精干澳大利亚牧羊犬，短毛，黑色、红色或褐色。",
+		"smooth-collie": "体形和头部与粗毛柯利相同，只是被毛短而密。",
+		"border-collie": "中型、运动能力强的牧羊犬，大多为黑白色，伏低身体、目光紧盯，半立耳。",
+		"saarloos-wolfdog": "高大瘦长、像狼的犬，浅黄色眼睛，狼灰色或带红色的被毛。",
+		"schapendoes": "中型荷兰牧羊犬，被毛长、干而蓬乱，长长的饰毛尾巴高高扬起。",
+		"majorca-shepherd": "大型、精干、通体黑色的西班牙牧羊犬，头部较长，短毛或长毛。",
+		"south-russian-shepherd": "巨型俄罗斯护卫犬，被又长又白、遮住眼睛的蓬松被毛覆盖。",
+		"czechoslovakian-wolfdog": "狼与德国牧羊犬的杂交：狼灰色带浅色面罩，琥珀色眼睛，短小的立耳。",
+		"australian-shepherd": "中型牧羊犬，常见蓝陨石或红陨石色，带铜色和白色斑纹，被毛丰厚，尾巴短或断尾。",
+		"white-swiss-shepherd": "体形像德国牧羊犬，但纯白，背线更平直。",
+		"mioritic-shepherd": "大型蓬松的罗马尼亚护卫犬，白色或浅灰色，像一只没有短尾的巨型英国古代牧羊犬。",
+		"carpathian-shepherd": "狼色的大型罗马尼亚护羊犬，被毛浓密，身体为较浅的黄褐灰色。",
+		"stumpy-tail-cattle-dog": "像腿更长的澳大利亚牧牛犬，天生短尾，蓝色或红色斑点。",
+		"lancashire-heeler": "立耳的小型身长黑褐色牧牛犬，像长着柯基腿的迷你曼彻斯特梗。",
+		"bohemian-shepherd": "中型捷克牧羊犬，长长的黑褐色被毛，颈部饰毛，小立耳。",
+		"mini-american-shepherd": "缩小版的澳大利亚牧羊犬：同样的陨石色被毛、铜色斑纹和短尾，体形约为三分之二。",
+		"austrian-pinscher": "结实的中型农场犬，黄色或红色带白色斑纹，头宽，玫瑰耳。",
+		"dobermann": "光滑、方正、肌肉发达，黑色（或棕色），眼睛上方、口吻和胸前有锈色斑纹。",
+		"giant-schnauzer": "最大的雪纳瑞：黑色或椒盐色，高大有力的身体上有胡须和眉毛。",
+		"standard-schnauzer": "最初的中型雪纳瑞：椒盐色或黑色的硬毛，浓眉和胡须。",
+		"miniature-schnauzer": "有胡须、眉毛和硬毛的小型雪纳瑞，常见椒盐色、黑银色或白色。",
+		"german-pinscher": "中型短毛犬，黑红色或红色，像一只小杜宾犬。",
+		"miniature-pinscher": "步态高抬的小不点，光滑的红色或黑褐色被毛。虽然很像，但它不是小号杜宾犬。",
+		"affenpinscher": "长着猴子脸的小型黑色犬：浓眉、短口吻、粗毛。",
+		"dutch-smoushond": "小型黄色犬，被毛粗硬凌乱，有胡须，像一只稻草色的梗犬。",
+		"black-russian-terrier": "巨型黑色犬，被毛粗糙带波浪，有胡须，体形像巨型雪纳瑞。",
+		"sharplaninac": "大型巴尔干护羊犬，浓密的铁灰色被毛，背部颜色更深。",
+		"bernese": "长毛的大型三色犬：黑色带褐色斑纹，白色的鼻梁线和胸部。唯一的长毛瑞士山地犬。",
+		"appenzeller": "中型短毛瑞士三色犬，尾巴紧紧卷在背上。",
+		"entlebucher": "最小的瑞士三色犬，短毛紧凑，常常天生短尾。",
+		"newfoundland": "巨大沉重的水犬，通常为黑色（也有棕色或黑白色），头宽，被毛浓密油润。",
+		"greater-swiss": "最大的瑞士三色犬，短毛：像被毛短、肌肉更发达的伯恩山犬。",
+		"st-bernard": "红白色的魁梧山地犬，头大，深色面罩，短毛或长毛。",
+		"spanish-mastiff": "巨型西班牙护畜犬，皮肤松弛，喉部垂皮很深，通常为黄褐色、虎斑或狼灰色。",
+		"pyrenean-mastiff": "巨型白色獒犬，头上有大块清晰的斑，被毛比西班牙獒犬长。",
+		"rafeiro-alentejo": "头似熊的大型葡萄牙獒犬，通常为黑色、狼灰色或黄褐色带白。",
+		"dogue-de-bordeaux": "魁梧的红黄褐色獒犬，头部巨大多皱，口吻短、下颚突出，没有黑色面罩。",
+		"pyrenean-mountain-dog": "被毛浓密、巨大而威严的白色犬，头上常有獾色或灰色斑，后腿有双狼爪。",
+		"boxer": "方正、肌肉发达，黄褐色或虎斑，黑色面罩，口吻短而上翘，下颚突出。",
+		"leonberger": "金色到红色的巨型犬，有狮子般的鬃毛和黑色面罩。",
+		"rottweiler": "强壮的黑色犬，脸颊、口吻、胸部和腿上有清晰的锈色斑纹，头宽。",
+		"bulldog": "矮、宽、重，脸扁，头大多皱，下颚突出，玫瑰耳。",
+		"bullmastiff": "强壮的黄褐色、红色或虎斑护卫犬，黑色面罩，头部方正多皱。比英国獒犬腿短、更紧凑。",
+		"castro-laboreiro": "精干的狼色葡萄牙山地犬，深色虎斑，面罩颜色更深。",
+		"estrela-mountain-dog": "大型葡萄牙护卫犬，黄褐色或狼灰色带深色面罩，长毛或短毛，尾端呈钩状。",
+		"hovawart": "长毛德国护卫犬，黑色、黑金色或金黄色。像一只头更长、更精干的金毛寻回犬；黑金色是经典毛色。",
+		"neapolitan-mastiff": "巨型獒犬，全身覆盖松弛的褶皱，通常为灰色（蓝色）、黑色或红木色。",
+		"fila-brasileiro": "大型巴西獒犬，皮肤松弛，有喉部垂皮和垂耳，背线臀部高于肩部。",
+		"landseer": "带黑色斑块的巨型白色犬，体形像纽芬兰犬，但更高更轻。",
+		"tibetan-mastiff": "魁梧的犬，有狮子般的鬃毛，常见黑褐色、金色或红色，尾巴卷在背上。",
+		"great-dane": "巨大优雅的犬，头部长方形，有黄褐色、虎斑、蓝色、黑色、斑点（花色）或陨石色。",
+		"aidi": "摩洛哥山地犬，被毛浓密，尾巴蓬松，头似熊，通常为白色或黄褐色。",
+		"ca-de-bou": "中到大型的西班牙獒犬，黄褐色或虎斑，头宽，玫瑰耳，黑色面罩。",
+		"tosa": "大型日本斗犬，通常为红黄褐色，头宽，小垂耳。",
+		"mastiff": "最重的犬种之一：杏色、黄褐色或虎斑，黑色面罩和耳朵，头部宽而方正。",
+		"karst-shepherd": "斯洛文尼亚护羊犬，浓密的铁灰色被毛，背部更深，深色面罩。",
+		"dogo-argentino": "通体白色的大型肌肉型猎犬，短毛，头部强壮。",
+		"shar-pei": "布满深深皱纹的中型犬，“河马”般的口吻，耳朵很小，舌头蓝黑色。",
+		"broholmer": "大型丹麦獒犬，黄色带黑色面罩（或黑色），比英国獒犬轻。",
+		"caucasian-shepherd": "巨大沉重的护卫犬，被毛浓密如熊，常见灰色、黄褐色或红色带深色面罩。",
+		"kangal": "大型土耳其护卫犬，短而密的浅黄褐色被毛，黑色面罩和耳朵，尾巴卷起。",
+		"central-asian-shepherd": "魁梧的护畜犬，头宽，耳朵常被剪短，短毛或中长毛，毛色多样。",
+		"saint-miguel-cattle-dog": "亚速尔群岛的肌肉型牧牛犬，几乎都是虎斑，头宽，耳朵常被剪短。",
+		"cane-corso": "运动型大型意大利獒犬，黑色、灰色或黄褐色，头宽，松皮比那不勒斯獒少。",
+		"presa-canario": "加那利群岛的强壮獒犬，黄褐色或虎斑带黑色面罩，头部大而方正。",
+		"cimarron-uruguayo": "肌肉发达的乌拉圭犬，虎斑或黄褐色带黑色面罩，短毛，中等大小的獒犬式头部。",
+		"bosnian-shepherd": "大型巴尔干山地犬，被毛长而浓密，以白色为主带彩色斑块，尾巴如羽毛。",
+		"danish-swedish-farmdog": "小巧紧凑的白色犬，带黑色、褐色或棕色斑块，像一只结实的杰克罗素梗。",
+		"bucovina-shepherd": "巨型罗马尼亚护卫犬，白色或浅色带黑色或灰色斑块，被毛浓密。",
+		"transmontano-mastiff": "大型葡萄牙护畜犬，被毛浓密，常见狼色或花斑，深色面罩。",
+		"continental-bulldog": "为了呼吸更顺畅而培育的瑞士斗牛犬：口吻和腿比英国斗牛犬长，皱纹更少。",
+		"romanian-raven-shepherd": "大型罗马尼亚牧羊犬，黑色或黑褐色，被毛浓密。",
+		"campeiro-bulldog": "巴西牧牛斗牛犬，头大，黄褐色或虎斑被毛，口吻比英国斗牛犬长。",
+		"kerry-blue": "中型梗犬，柔软波浪状的蓝灰色被毛（幼犬时为黑色），长胡须。",
+		"cairn-terrier": "蓬松的小型苏格兰梗，狐狸脸，小立耳，耐候的被毛为小麦色、红色、灰色或虎斑（《绿野仙踪》里的托托）。",
+		"airedale": "最大的梗犬：褐色带黑色鞍斑，硬毛，长胡须，小折耳。",
+		"australian-terrier": "蓝褐色或红色的小型身长梗犬，头顶有柔软的毛冠，颈部有一圈较长的毛。",
+		"bedlington": "像一只小羊：没有额段的梨形头部、柔软的卷毛、头顶毛冠和拱起的背。",
+		"border-terrier": "朴素的小型工作梗，头似水獭，硬毛（红色、灰褐、蓝褐），小垂耳。",
+		"bull-terrier": "肌肉发达的梗犬，独特的蛋形头部，三角形小眼睛，额头到鼻子没有额段。",
+		"smooth-fox-terrier": "以白色为主的方正梗犬，带褐色或黑色斑块，头顶平，V形折耳。短而光滑的被毛。",
+		"english-toy-terrier": "小巧光滑的黑褐色梗犬，立耳像烛火：迷你版的曼彻斯特梗。",
+		"wheaten-terrier": "中型爱尔兰梗，柔软如丝、带波浪的被毛是成熟小麦的颜色，垂落到眼睛。",
+		"lakeland-terrier": "小型方正的硬毛梗，常见黑褐色或红色，有胡须：像小号的威尔士梗或万能梗。",
+		"manchester-terrier": "光滑的黑褐色梗犬，褐色斑纹清晰，长楔形头部，纽扣耳或立耳。",
+		"norwich-terrier": "最小的工作梗之一：硬毛，红色、小麦色、黑褐色或灰褐色，立耳。",
+		"scottish-terrier": "短腿的黑色（或小麦色、虎斑）梗犬，头长，大胡须，有眉毛，立耳。",
+		"sealyham": "短腿、以白色为主的梗犬，头长，胡须浓密，折耳。",
+		"skye-terrier": "身长腿短的梗犬，又长又直的被毛垂到地面和脸上，耳朵有饰毛。",
+		"staffordshire-bull-terrier": "紧凑、肌肉发达的梗犬，头宽，脸颊突出，短毛。比美国斯塔福郡梗小、腿短。",
+		"welsh-terrier": "方正的黑褐色硬毛梗，有胡须，像小号的万能梗。",
+		"west-highland": "小型白色梗犬，头圆得像一朵菊花，立耳，硬毛。",
+		"yorkshire-terrier": "小巧的梗犬，钢蓝色和褐色的长丝毛，头上常扎一个小辫。",
+		"german-hunting-terrier": "紧凑的黑褐色工作梗，刚毛或短毛，下颚有力。",
+		"irish-terrier": "腿长、通体红色的硬毛梗，有胡须和折耳，身体比万能梗或威尔士梗长。",
+		"dandie-dinmont": "身长腿短的梗犬，丝滑的毛冠下是又大又圆的头，大眼睛，背部弯曲。椒色或芥末色。",
+		"wire-fox-terrier": "以白色为主的方正梗犬，带褐色或黑色斑块，被毛浓密粗硬，有胡须。",
+		"australian-silky": "蓝褐色的玩具梗，丝滑的被毛沿背部中分，但比约克夏短，不会拖到地面。",
+		"cesky-terrier": "身长腿短的灰色梗犬，被毛柔软带波浪，有眉毛和胡须，修剪成雪纳瑞的样子。",
+		"japanese-terrier": "以白色为主的小型短毛梗，头部黑色，身上有黑色或褐色斑点。",
+		"norfolk-terrier": "和罗威士梗一样，但耳朵是折下的（垂耳）：小型硬毛，红色、小麦色、黑褐色或灰褐色。",
+		"american-staffordshire": "肌肉发达、粗壮的梗犬，头宽，下颚强壮，比斯塔福郡斗牛梗高大更重。",
+		"glen-of-imaal": "身长腿短的爱尔兰梗，前腿弯曲，粗毛为小麦色或蓝色虎斑，玫瑰耳或半立耳。",
+		"parson-russell": "杰克罗素梗中腿更长、更方正的版本：以白色为主带褐色或黑色，腿长与身长相等。",
+		"brazilian-terrier": "小型短毛三色梗（白色带黑色和褐色），比杰克罗素梗更轻、腿更长。",
+		"jack-russell": "白色带褐色或黑色的小型梗犬，身长大于身高，被毛有光滑、碎毛和粗毛。",
+		"miniature-bull-terrier": "小号的牛头梗：紧凑的身体上同样是蛋形头部和三角眼。",
+		"valencian-terrier": "瓦伦西亚的小型短毛三色捕鼠犬，大立耳，像一只轻巧的杰克罗素梗。",
+		"andalusian-terrier": "小型短毛白色梗，头部三色，大立耳，来自赫雷斯的雪利酒窖。",
+		"american-hairless-terrier": "捕鼠梗体形的小型犬，无毛（皮肤常有斑点）或被毛极短。",
+		"biewer": "白、黑、褐三色的约克夏：小巧，丝滑的长毛中分。",
+		"rat-terrier": "光滑紧凑的花色梗犬（白色带黑色、褐色或红色），立耳或耳尖下折。",
+		"teddy-roosevelt-terrier": "捕鼠梗的短腿表亲：光滑的花色被毛，身长大于身高。",
+		"toy-fox-terrier": "小巧的短毛梗，白色身体，黑褐色或褐色头部，大立耳。",
+		"pit-bull": "肌肉发达、运动型的斗牛梗，头宽，短毛。比美国恶霸犬更精干、腿更长。",
+		"american-bully": "非常宽阔、肌肉厚实的斗牛类犬种，头部大而厚重，比比特犬更矮更宽。",
+		"patterdale": "英格兰北部丘陵的紧凑工作梗，通常为纯黑或肝色，被毛光滑或碎毛。",
+		"dachshund": "身体很长，腿很短，长长的垂耳；有短毛、长毛和刚毛，分标准型和迷你型。",
+		"swedish-vallhund": "矮壮的狐狸犬，像一只灰色柯基，狼灰色被毛，像背带一样的浅色花纹，立耳。",
+		"jamthund": "大型瑞典猎驼鹿狐狸犬，灰色，脸颊、喉部和腿上有奶油色的“瑞典斑纹”。比挪威猎鹿犬高。",
+		"basenji": "短毛的小型非洲猎犬，额头有皱纹，立耳，尾巴紧紧卷起。它不吠叫，而是发出类似约德尔的叫声。",
+		"karelian-bear-dog": "中型芬兰狐狸犬，黑色，头、胸和腿上有清晰的白色斑纹。",
+		"finnish-spitz": "狐红色的狐狸犬，蓬松的卷尾和尖尖的立耳，非常像狐狸。",
+		"ibizan-hound": "高大精干、像鹿一样的犬，巨大的立耳，红白色，短毛或刚毛。",
+		"portuguese-podengo": "葡萄牙原始猎犬，三角形立耳，楔形头部，有三种体形，短毛或刚毛。",
+		"keeshond": "中型狼灰色狐狸犬，鬃毛浓密，眼睛周围有深色的“眼镜”。",
+		"pomeranian": "最小的狐狸犬：一团蓬松的毛球（常见橙色），狐狸脸，小耳朵，尾巴翻在背上。",
+		"german-spitz": "比博美犬大的蓬松狐狸犬，白色、黑色或橙色，有颈部饰毛，尾巴卷在背上。",
+		"swedish-lapphund": "拉普兰的中型狐狸犬，通常为纯黑或纯棕色，被毛浓密，卷尾。",
+		"finnish-lapphund": "中型拉普兰牧羊犬，被毛非常浓密，表情温柔，常有眼镜花纹和双色斑纹。",
+		"volpino": "小型意大利狐狸犬，通常为白色（或红色），尖尖的狐狸嘴，被毛丰厚。",
+		"cirneco": "小巧修长的西西里猎犬，褐色，大立耳。法老王猎犬的小号版。",
+		"chow-chow": "结实的犬，狮子般的鬃毛，皱眉的表情，小耳朵，蓝黑色舌头，后腿笔直。",
+		"canadian-eskimo-dog": "强壮的北极雪橇犬，被毛浓密，任何颜色都有，楔形头部，大卷尾。",
+		"samoyed": "蓬松的白色雪橇犬，有“萨摩耶微笑”（嘴角上扬），深色眼睛，卷尾。",
+		"xoloitzcuintle": "墨西哥的无毛犬：光滑的深色皮肤，大大的蝙蝠耳，最多一撮毛；也有有毛的品种。有三种体形。",
+		"norwegian-buhund": "中型挪威农场狐狸犬，小麦色或黑色，尾巴紧卷，立耳。",
+		"norwegian-elkhound": "方正的灰色狐狸犬，鞍状斑颜色较深，口吻黑色，尾巴紧卷。",
+		"alaskan-malamute": "大而重的雪橇犬，蓬松的尾巴翻在背上，棕色眼睛，脸上有帽状或面罩花纹。比哈士奇大。",
+		"pharaoh-hound": "优雅的褐红色犬，大立耳，琥珀色眼睛；会“脸红”（鼻子和耳朵变成粉色）。",
+		"akita": "大型日本狐狸犬，通常为红色、芝麻色或白色，带白色“里白”花纹，眼睛小，卷尾。比美国秋田犬轻，更像狐狸。",
+		"shiba-inu": "像狐狸的小型日本狐狸犬，通常为红色带白色里白，卷尾。",
+		"hokkaido": "结实、被毛浓密的中型日本狐狸犬，常见红色、白色、黑褐色或虎斑，眼睛小。",
+		"japanese-spitz": "小型纯白狐狸犬，尖脸，浓密蓬起的被毛，羽状尾。",
+		"lundehund": "小型红白色狐狸犬，每只脚有六个脚趾，耳朵能闭合；为攀爬悬崖捕捉海鹦而生。",
+		"black-norwegian-elkhound": "更小、通体黑色的挪威猎鹿犬，尾巴紧卷。",
+		"siberian-husky": "中型雪橇犬，常有蓝眼睛或异色眼，脸上有面罩，尾巴像刷子。比阿拉斯加雪橇犬轻小。",
+		"canaan-dog": "中东的中型原始犬，楔形头部，立耳位置较低，尾巴像刷子，常见沙色或白色。",
+		"greenland-dog": "强壮的北极雪橇犬，被毛浓密，任何颜色都有，三角形小耳朵。",
+		"norrbottenspets": "小型瑞典狩猎狐狸犬，白色带黄色或红色斑块，立耳，卷尾。",
+		"lapponian-herder": "芬兰的牧驯鹿犬：比芬兰拉普猎犬毛少、腿长的狐狸犬，通常为黑褐色。",
+		"icelandic-sheepdog": "中型北欧狐狸犬，被毛浓密，有双狼爪，卷尾，常见褐色或巧克力色带白。",
+		"eurasier": "由松狮犬、荷兰毛狮犬和萨摩耶培育出的中型德国狐狸犬：黄褐色、狼灰色或红色，表情沉静。",
+		"russo-european-laika": "中型俄罗斯狩猎狐狸犬，通常为黑白色，立耳，卷尾。",
+		"east-siberian-laika": "大型西伯利亚狩猎狐狸犬，毛色多样，骨架比西西伯利亚莱卡犬粗壮。",
+		"west-siberian-laika": "像狼的西伯利亚狩猎狐狸犬，常见白色或白灰色，尖立耳，卷尾。",
+		"peruvian-hairless": "修长优雅的无毛犬，头上有一撮毛，有时皮肤深色；有三种体形。",
+		"kai-ken": "中型日本狐狸犬，总是虎斑色（黑虎、红虎或中虎），卷尾或镰刀尾。",
+		"kishu": "中型日本狐狸犬，通常为白色，小立耳，卷尾。",
+		"shikoku": "中型日本狐狸犬，通常为芝麻色（红色带黑色毛尖），脸像狼。",
+		"podenco-canario": "加那利群岛的精干褐白色犬，大立耳，体形介于伊维萨猎犬和法老王猎犬之间。",
+		"jindo": "中型韩国狐狸犬，通常为白色或黄色，卷尾或镰刀尾，立耳。",
+		"thai-ridgeback": "中型短毛犬，沿脊背有一道逆向生长的毛脊，常见蓝色、红色或黑色。",
+		"american-akita": "更重，头似熊，允许黑色面罩和任何毛色。美国养犬俱乐部（AKC）所说的秋田犬。",
+		"taiwan-dog": "精干的中型短毛猎犬，立耳，镰刀尾，常见黑色、虎斑或黄褐色。",
+		"thai-bangkaew": "中型泰国狐狸犬，白色带斑，颈部饰毛浓密，羽状尾。",
+		"kintamani": "巴厘岛的狐狸犬型犬，通常为白色，颈部饰毛浓密，卷尾。",
+		"yakutian-laika": "雅库特的狐狸犬型雪橇犬，通常为白色带黑色或棕色斑块，常有蓝眼睛。",
+		"american-eskimo": "白色蓬松的狐狸犬，黑色色素，狮子般的颈部饰毛，有玩具型、迷你型和标准型。",
+		"chinook": "美国雪橇犬，黄褐色（从蜜色到红金色），口吻和耳缘颜色较深；没有狐狸犬那样的卷尾。",
+		"alaskan-klee-kai": "像一只小号的西伯利亚哈士奇，同样的面罩，常有蓝眼睛，体形只有三分之一。",
+		"carolina-dog": "中型姜黄色犬，像澳洲野犬，大立耳，尾巴像鱼钩。",
+		"griffon-nivernais": "修长蓬乱的法国嗅觉猎犬，粗硬凌乱的狼灰色或灰黄褐色被毛，头部较长。",
+		"briquet-griffon-vendeen": "中型蓬松的旺代嗅觉猎犬，粗毛，长耳；体形介于大型格里芬和巴吉度之间。",
+		"ariegeois": "优雅的法国嗅觉猎犬，白色带黑色斑块和褐色斑纹，比加斯科涅圣通日猎犬更纤细轻巧。",
+		"gascon-saintongeois": "高大的法国群猎犬，白色带黑色斑块和黑色斑点，脸颊和眼睛上方有褐色。",
+		"grand-bleu-de-gascogne": "大而庄重的嗅觉猎犬，蓝色斑点被毛（白底黑点），黑色斑块，褐色眉毛，耳朵很长。",
+		"poitevin": "高大精干、速度快的法国嗅觉猎犬，黑鞍三色或橙白色，头部长而窄。",
+		"billy": "大型浅色法国嗅觉猎犬，白色或咖啡牛奶色带橙色或柠檬色斑块，运动能力很强。",
+		"artois-hound": "结实的中型三色法国嗅觉猎犬，黄褐色的“野兔色”头部，黑色披风花纹。",
+		"porcelaine": "像瓷器一样亮白的法国嗅觉猎犬，带圆形橙色小斑点，尤其是在耳朵上。",
+		"petit-bleu-de-gascogne": "小号的大型加斯科涅蓝犬：带黑色斑块的蓝色斑点被毛，褐色眉毛，长长的折耳。",
+		"griffon-bleu-de-gascogne": "粗毛的加斯科涅猎犬：蓝色斑点带黑色斑块，有胡须和浓眉。",
+		"gbgv": "身长腿短的蓬松嗅觉猎犬，像更大、腿更长的小型旺代巴吉度格里芬犬，长尾像军刀一样举起。",
+		"basset-artesien-normand": "身长腿短的短毛法国巴吉度，三色或黄褐白色，比巴吉度猎犬轻、皱纹少。",
+		"basset-bleu-de-gascogne": "身长腿短的嗅觉猎犬，有加斯科涅猎犬的蓝色斑点被毛和褐色眉毛。",
+		"basset-fauve": "布列塔尼的小型粗毛巴吉度，黄褐色或红色，比其他巴吉度更敏捷轻巧。",
+		"finnish-hound": "三色芬兰猎犬：黑色鞍斑，褐色头部和腿，白色的鼻梁线、胸部和脚。",
+		"polish-hound": "沉重的黑褐色波兰猎犬，嘴唇松弛，耳朵长，胸部深。",
+		"swiss-hound": "头部较长的瑞士猎犬，折耳很长；按州不同分为三色、黑褐色、蓝色斑点或白橙色。",
+		"small-swiss-hound": "短腿版的瑞士猎犬，同样的长耳和同样的四种毛色。",
+		"styrian-hound": "奥地利山地猎犬，粗硬的红色或黄褐色被毛，胡须扎手。",
+		"brandlbracke": "光滑的黑色奥地利猎犬，眼睛上方有褐色的“四眼”斑，腿为褐色。",
+		"griffon-fauve": "粗毛的黄褐色或红色布列塔尼猎犬：腿更长的布列塔尼黄褐色巴吉度犬。",
+		"pbgv": "小巧、身长腿短、毛发凌乱的嗅觉猎犬，白色带柠檬色、橙色或三色斑纹，有胡须和长眉毛。",
+		"tyrolean-hound": "奥地利猎犬，红色或黑褐色，常有白色项圈或鼻梁线，被毛浓密。",
+		"bloodhound": "大型嗅觉猎犬，皱纹深，长耳下垂，嘴唇和眼睑下垂，黑褐色、肝褐色或红色。",
+		"westphalian-dachsbracke": "短腿德国三色猎犬，白色鼻梁线、项圈和尾尖；腿比腊肠犬长。",
+		"smaland-hound": "紧凑的黑褐色瑞典猎犬，有时天生短尾。",
+		"drever": "短腿瑞典猎犬，任何毛色，脸、颈、脚和尾尖为白色。",
+		"schillerstovare": "黑鞍的黑褐色瑞典猎犬：比汉密尔顿猎犬更轻盈优雅。",
+		"hamiltonstovare": "瑞典三色犬：黑色鞍斑，深棕色头部和腿，白色的鼻梁线、胸部、脚和尾尖。",
+		"rhodesian-ridgeback": "大型小麦色犬，沿脊背有一道逆向生长的毛脊。",
+		"serbian-hound": "红色或黄褐色的巴尔干猎犬，黑色鞍斑一直延伸到头部。",
+		"istrian-shorthaired": "伊斯特拉的精干短毛白色猎犬，带橙色斑点，常在耳朵上。",
+		"istrian-coarsehaired": "粗毛白色猎犬，带橙色斑块，脸上毛发扎手。",
+		"dalmatian": "白色犬，布满黑色（或肝色）圆斑，光滑且运动能力强。",
+		"posavac": "克罗地亚猎犬，小麦红色，头部和胸部有白色斑纹。",
+		"barak": "粗毛的波斯尼亚猎犬，小麦色或红灰色带白色斑纹，脸上毛发扎手。",
+		"english-foxhound": "结实、骨架粗壮的群猎犬，通常为三色，腿直，脚圆。",
+		"beagle": "小巧紧凑的嗅觉猎犬，三色或柠檬白色，长而柔软的耳朵，白色尾尖。",
+		"basset-hound": "沉重、腿短、身长的猎犬，耳朵很长，眼睑下垂，皮肤松弛；比任何其他巴吉度都重。",
+		"segugio-italiano": "意大利猎犬，头长而窄，耳朵巨大扁平，黄褐色或黑褐色，粗毛或短毛。",
+		"dunker": "挪威猎犬，黑色或蓝陨石色带褐色和白色斑纹；常有蓝眼睛。",
+		"sabueso-espanol": "身长的西班牙猎犬，皮肤松弛，耳朵很长，白色带橙色或黑色斑块。",
+		"hanover-hound": "沉重的德国血迹追踪犬，红色虎斑，深色面罩，额头有皱纹。",
+		"hellenic-hound": "黑褐色希腊猎犬，短毛，头长。",
+		"bavarian-mountain-hound": "轻巧敏捷的血迹追踪犬，红色或黄褐色带深色面罩：更轻的汉诺威猎犬。",
+		"french-tricolour-hound": "大型法国群猎犬，三色，黑色鞍斑，褐色头部。",
+		"french-white-black-hound": "大型法国群猎犬，白色带黑色斑块和蓝色斑点，眼睛上方有褐色。",
+		"serbian-tricolour-hound": "塞尔维亚猎犬，红褐色带黑色鞍斑，脸、胸和脚为白色。",
+		"transylvanian-hound": "匈牙利猎犬，黑色带褐色斑纹，胸前有少许白色，腿长。",
+		"slovak-hound": "黑褐色斯洛伐克猎犬，短而密的被毛，褐色眉毛。",
+		"alpine-dachsbracke": "短腿奥地利猎犬，鹿红色或黑褐色，比腊肠犬结实。",
+		"hygen-hound": "紧凑的挪威猎犬，红棕色带黑色，常有白色斑纹。",
+		"halden-hound": "挪威猎犬，白色带褐色镶边的黑色斑块。",
+		"brazilian-tracker": "猎浣熊犬型的巴西追踪犬，蓝色斑点或三色被毛，长耳。",
+		"montenegrin-hound": "被毛浓密的黑褐色黑山猎犬。",
+		"grand-griffon-vendeen": "最大的旺代格里芬：高大蓬松，白色带橙色、灰色或三色斑纹。",
+		"beagle-harrier": "中型三色法国猎犬，体形介于比格犬和哈利犬之间。",
+		"otterhound": "大型蓬松的粗毛猎犬，脚有蹼，长耳上毛很多。",
+		"harrier": "中等体形的英国猎狐犬：三色或柠檬白色，比比格犬大。",
+		"german-hound": "三色德国猎犬，白色鼻梁线、项圈、胸部和腿。",
+		"black-and-tan-coonhound": "大型黑色猎犬，深褐色斑纹，耳朵很长，口吻长。",
+		"american-foxhound": "比英国猎狐犬更高更轻，腿更长，腰部微拱。",
+		"french-white-orange-hound": "大型法国群猎犬，白色带橙色或柠檬色斑块。",
+		"anglo-francais-tricolore": "有英国血统的大型法国群猎犬，三色，黑色鞍斑。",
+		"anglo-francais-blanc-noir": "大型群猎犬，白色带黑色斑块和褐色斑纹。",
+		"anglo-francais-blanc-orange": "大型群猎犬，白色带橙色斑块。",
+		"anglo-francais-petite-venerie": "猎小型猎物的中型法国群猎犬，三色或白橙色。",
+		"gonczy-polski": "较轻的黑褐色波兰猎犬，比波兰猎犬更优雅。",
+		"segugio-maremmano": "较小的意大利猎犬，黄褐色或黑褐色，短毛或粗毛。",
+		"estonian-hound": "像比格犬的三色爱沙尼亚猎犬，腿比比格犬稍长。",
+		"segugio-appennino": "亚平宁山脉最小的意大利猎犬，黄褐色或黑褐色。",
+		"sabueso-fino-colombiano": "哥伦比亚猎犬，黑褐色或红色，耳长，身形精干。",
+		"american-english-coonhound": "带斑点（“ticked”）被毛的猎浣熊犬，常见白色带红斑或蓝斑。",
+		"bluetick-coonhound": "猎浣熊犬，深蓝色密集斑点被毛，褐色斑纹和黑色斑块。",
+		"redbone-coonhound": "纯深红色的猎浣熊犬，耳长。",
+		"treeing-walker": "像大型猎狐犬的三色猎浣熊犬，白色带黑色和褐色。",
+		"plott-hound": "肌肉发达的虎斑猎犬（常见黑虎斑），为猎熊和野猪而培育。",
+		"pointer": "鼻梁凹陷、精干光滑的指示犬，通常为白色带肝色、黑色、橙色或柠檬色斑块。",
+		"english-setter": "优雅的赛特犬，白色被毛上有蓝、橙、柠檬或肝色斑点（“belton”），饰毛很长。",
+		"gordon-setter": "最重的赛特犬：亮黑色带红木色褐斑，饰毛很长。",
+		"vizsla": "精干光滑的金锈色匈牙利指示犬，鼻子是相配的红色，眼睛浅色。",
+		"burgos-pointer": "沉重的西班牙指示犬，肝色杂毛带肝色斑块，嘴唇松弛，耳长。",
+		"brittany": "紧凑、腿长的捕鸟犬，橙白色或肝白色，常天生短尾。",
+		"german-wirehaired-pointer": "肝白色或肝色杂毛的指示犬，被毛硬而粗，有胡须和眉毛。",
+		"weimaraner": "光滑的银灰色指示犬，浅琥珀色或蓝灰色眼睛，耳长。",
+		"small-munsterlander": "中型德国指示犬，长而带波浪的棕白色或棕色杂毛被毛，耳朵有饰毛。",
+		"blue-picardy-spaniel": "赛特型法国斯班尼犬，灰黑色斑点（蓝杂色）被毛，黑色斑块。",
+		"wirehaired-pointing-griffon": "朴实的指示犬，被毛硬而凌乱，灰棕色，有胡须和浓眉。",
+		"picardy-spaniel": "法国指示斯班尼犬，灰色斑点带棕色斑块，头和腿上有褐色。",
+		"pont-audemer-spaniel": "法国斯班尼犬，棕色或棕色杂毛的卷毛，脸毛短，头顶一撮卷毛。",
+		"braque-saint-germain": "法国指示犬，白色带橙色斑块，粉色鼻子。",
+		"german-longhaired-pointer": "德国指示犬，长而带波浪的肝色或肝色杂毛被毛，像一只大型赛特犬。",
+		"large-munsterlander": "长毛德国指示犬，白黑色或黑色杂毛，头部黑色。",
+		"german-shorthaired-pointer": "运动型短毛指示犬，肝色或肝白色（常带斑点），断尾。",
+		"irish-setter": "高大、亮泽的纯红木红色赛特犬，有长而丝滑的饰毛。",
+		"braque-francais": "法国指示犬，白色带棕色（肝色）斑块和斑点，耳长，嘴唇松弛。",
+		"spinone": "大型粗毛意大利指示犬，白色或橙/棕色杂毛，有胡须，表情和善。",
+		"french-spaniel": "大型法国指示斯班尼犬，白色带肝色斑块，耳朵和腿上有饰毛。",
+		"ariege-pointer": "大而重的法国指示犬，白色带橙色或肝色斑点和斑块。",
+		"braque-bourbonnais": "法国指示犬，布满细密的肝色或黄褐色斑点（“桃花色”被毛），常无尾。",
+		"braque-auvergne": "法国指示犬，白色带浓密黑色斑点和黑色斑块，头部黑色。",
+		"portuguese-pointer": "方正的葡萄牙指示犬，黄色或棕色带白，头宽，三角形耳朵。",
+		"bracco-italiano": "大型意大利指示犬，皮肤松弛，耳长，头长，白色带橙色或棕色。",
+		"pudelpointer": "德国的贵宾犬与指示犬杂交：粗硬的肝色或棕色被毛，有胡须和眉毛。",
+		"stabyhoun": "荷兰指示犬，黑色、棕色或橙色带白，被毛长而光滑，背部略带波浪。",
+		"drentsche-patrijshond": "荷兰指示斯班尼犬，白色带棕色或橙色斑块，尾巴有饰毛。",
+		"german-roughhaired-pointer": "德国指示犬，刚硬的棕色杂毛被毛和胡须，没有德国刚毛指示犬那么硬。",
+		"wirehaired-vizsla": "穿着粗硬金锈色被毛的维兹拉犬，有胡须和眉毛。",
+		"cesky-fousek": "捷克粗毛指示犬，棕色或棕色杂毛，有胡须。",
+		"old-danish-pointer": "沉重的丹麦指示犬，白色带肝色斑块和斑点，皮肤松弛。",
+		"slovak-roughhaired-pointer": "粗毛指示犬，灰色杂毛带棕色斑块，有胡须，琥珀色眼睛。",
+		"irish-red-white-setter": "白色被毛上带清晰红色斑块的赛特犬，比爱尔兰赛特犬重。",
+		"english-cocker": "快乐的长耳斯班尼犬，口吻和腿比美国可卡犬长，被毛较少。",
+		"portuguese-water-dog": "中型水犬，卷曲或波浪状的黑色、棕色或白色被毛，常修剪成狮子造型。",
+		"german-spaniel": "德国搜索犬，长而带波浪的棕色或棕色杂毛被毛，耳朵有饰毛。",
+		"barbet": "法国水犬，覆盖浓密的羊毛状卷毛，有胡须（barbe），耳长。",
+		"clumber-spaniel": "最重的斯班尼犬：身长腿短，白色，头上有柠檬色或橙色斑纹。",
+		"curly-coated-retriever": "高大的寻回犬，身上覆盖紧密的小卷毛（黑色或肝色），脸部光滑。",
+		"golden-retriever": "金色到奶油色的寻回犬，被毛浓密带波浪，有饰毛，表情和善。",
+		"flat-coated-retriever": "黑色或肝色的寻回犬，被毛长、平而有光泽，头长，比金毛寻回犬轻。",
+		"labrador": "纯黑、黄色或巧克力色的寻回犬，短而密的被毛，头宽，水獭尾。",
+		"field-spaniel": "身长腿短的斯班尼犬，通常为纯黑或肝色，身体比可卡犬长。",
+		"irish-water-spaniel": "高大的肝色斯班尼犬，紧密的卷毛，头顶有卷毛，尾巴光滑像老鼠尾巴。",
+		"english-springer": "中型斯班尼犬，肝白色或黑白色（常带斑点），比可卡犬高。",
+		"welsh-springer": "像红白色的史宾格犬，耳朵较小，体形稍小。",
+		"sussex-spaniel": "矮而重的斯班尼犬，深金肝色，表情像在皱眉。",
+		"american-cocker": "头部圆拱、口吻短的小型斯班尼犬，丰厚的被毛覆盖四肢。",
+		"wetterhoun": "结实的弗里斯兰水犬，黑色或肝色，卷毛，卷尾。",
+		"chesapeake": "强壮的寻回犬，被毛波浪状且油润，棕色、莎草色或枯草色，黄色眼睛。",
+		"lagotto": "意大利寻找松露的水犬，浓密的卷毛为米白色、棕色或橙色，头部圆。",
+		"american-water-spaniel": "中型棕色斯班尼犬，卷毛或波浪毛，比爱尔兰水猎犬小，尾巴有饰毛。",
+		"toller": "最小的寻回犬：红色或橙色，脸、胸、脚和尾尖为白色。",
+		"kooikerhondje": "小型荷兰斯班尼犬，橙红色和白色，耳尖黑色（“耳环”）。",
+		"spanish-water-dog": "中型水犬，羊毛状被毛长长后结成绳状，黑色、棕色、白色或米色。",
+		"boykin": "中型纯肝棕色斯班尼犬，被毛带波浪，来自南卡罗来纳州。",
+		"maltese": "玩具犬，又直又丝滑的白色长毛拖到地面，眼睛深色。",
+		"papillon": "玩具斯班尼犬，耳朵大而有饰毛，像蝴蝶翅膀（垂耳的品种叫垂耳蝴蝶犬）。",
+		"brussels-griffon": "小巧的红色粗毛犬，脸很短，几乎像人，长着胡须。",
+		"griffon-belge": "布鲁塞尔格里芬犬的黑色或黑褐色版本，粗毛，有胡须。",
+		"petit-brabancon": "比利时格里芬犬的短毛版本，同样扁平的脸和大眼睛。",
+		"french-bulldog": "小巧紧凑的斗牛犬，大大的蝙蝠耳，扁脸，短毛。",
+		"king-charles-spaniel": "玩具斯班尼犬，头部圆拱，脸扁而上翘；骑士查理王小猎犬口吻更长，头顶平。",
+		"cavalier": "小型斯班尼犬，长耳有饰毛，大眼睛，有布伦海姆色、三色、宝石红色或黑褐色。",
+		"boston-terrier": "小巧紧凑的黑白色犬，“燕尾服”花纹，短脸，立耳。",
+		"poodle": "紧密的单色卷毛，常修剪造型；有玩具型、迷你型、中型和标准型。",
+		"kromfohrlander": "小型德国伴侣犬，白色，头部有褐色斑块，短毛或粗毛。",
+		"bolognese": "小型白色比熊类犬，毛蓬松成簇，不修剪、蓬松开散，与比熊犬不同。",
+		"japanese-chin": "小巧高贵的犬，扁脸，两眼间距宽，耳朵有饰毛，通常为黑白色。",
+		"pekingese": "小而矮、像狮子的犬，鬃毛浓密，扁脸，腿短而弯。",
+		"shih-tzu": "被毛长而飘逸的小型犬，口吻短而方，鼻梁上的毛向上生长。",
+		"tibetan-terrier": "中型蓬松犬，长毛遮眼，脚大而扁像雪鞋；并不是真正的梗犬。",
+		"bichon-frise": "小型白色犬，蓬松的卷毛像粉扑，修剪成圆形，眼睛深色。",
+		"chihuahua": "最小的犬种：苹果形圆头，巨大的立耳，大眼睛，短毛或长毛。",
+		"lhasa-apso": "结实的小型西藏犬，被毛丰厚、长而直，口吻比西施犬长。",
+		"tibetan-spaniel": "头部略圆的小型犬，口吻短，颈部有鬃毛，羽状尾。",
+		"lowchen": "传统上被修剪成狮子造型的小型犬：前半身留长鬃毛，后半身剃短。",
+		"havanese": "结实的小型比熊类犬，被毛长而丝滑带波浪，毛色多样。",
+		"pug": "方正的小型犬，扁平多皱的黑色脸，卷尾，黄褐色或黑色被毛。",
+		"coton-de-tulear": "小巧结实的身体上是棉花般的白色长毛，表情快乐。",
+		"chinese-crested": "无毛，只在头、脚和尾巴上有丝滑的毛（也有全身有毛的“粉扑”型）。",
+		"russian-toy": "小巧、腿长的犬，大耳朵（长毛型有饰毛），比吉娃娃更纤细。",
+		"prague-ratter": "小巧的捷克捕鼠犬，通常为黑褐色，像头更圆的迷你宾莎犬的缩小版。",
+		"bolonka": "小型俄罗斯伴侣犬，柔软波浪状的被毛，除白色外任何颜色都有。",
+		"greyhound": "高大精干的赛跑型视觉猎犬，胸深，腰腹收紧，短毛，毛色多样。",
+		"irish-wolfhound": "最高的犬种：巨型粗毛视觉猎犬，通常为灰色。",
+		"whippet": "中型的灵缇：同样精干、深胸的体形，体形约为一半。",
+		"deerhound": "非常高大的粗毛蓝灰色视觉猎犬；比爱尔兰猎狼犬更精干，更像灵缇。",
+		"sloughi": "光滑的北非视觉猎犬，沙色到红色带深色面罩；耳朵和尾巴没有饰毛。",
+		"borzoi": "高大丝毛的俄罗斯视觉猎犬，鼻子长而窄、呈罗马鼻，背部弯曲。",
+		"italian-greyhound": "最小的视觉猎犬：玩具体形的灵缇，骨架纤细娇弱。",
+		"afghan-hound": "高大的视觉猎犬，被毛长而丝滑，头顶有毛冠，脸部短毛，尾巴呈环状。",
+		"magyar-agar": "匈牙利视觉猎犬，比英国灵缇更结实，骨架更粗。",
+		"saluki": "优雅的中东视觉猎犬，耳朵和尾巴有长饰毛（也有光滑型）。",
+		"galgo": "西班牙视觉猎犬，头部比灵缇更长更细，肌肉更扁平。",
+		"azawakh": "非常高、非常瘦的西非视觉猎犬，腿长，短毛，脚上有白色“袜子”。",
+		"polish-greyhound": "大而强壮的波兰视觉猎犬，口吻有力，短毛。",
+		"kazakh-tazy": "中亚视觉猎犬，耳朵和尾巴有饰毛，外观介于萨路基猎犬和苏俄猎狼犬之间。",
+		"anatolian-shepherd": "大型土耳其护羊犬，毛色多样，常见黄褐色带黑色面罩。FCI所认定的坎高犬是它的一种。",
+		"boerboel": "大型南非獒犬，黄褐色、红色或虎斑带黑色面罩，头部方正，短毛。",
+		"american-bulldog": "大型运动型斗牛犬，以白色为主带斑块，腿和口吻都比英国斗牛犬长。",
+		"catahoula": "大型工作犬，醒目的陨石色“豹纹”被毛，常有玻璃般的蓝眼睛或异色眼。"
+	},
+	"tells": {
+		"alaskan-malamute,siberian-husky,alaskan-klee-kai": "阿拉斯加雪橇犬是大的那个：更重，棕色眼睛，蓬松的尾巴翻在背上。哈士奇是中型，更轻，常有蓝眼睛，尾巴像刷子。克利凯犬是小号的哈士奇。",
+		"golden-retriever,labrador,flat-coated-retriever,toller": "先看被毛：拉布拉多寻回犬短而密，水獭尾；金毛寻回犬长而带波浪，金色；平毛寻回犬长而平，黑色或肝色。新斯科舍猎鸭寻回犬小得多，红色，脸、胸和脚为白色。",
+		"labrador,chesapeake,curly-coated-retriever": "拉布拉多的被毛短而光滑；切萨皮克湾寻回犬的被毛带波浪、油润，眼睛黄色；卷毛寻回犬除脸部外全身覆盖紧密的卷毛。",
+		"german-shepherd,malinois,dutch-shepherd,tervuren": "德国牧羊犬身体更长更深，背线倾斜，有鞍状斑。马林诺斯犬更轻更方正，黄褐色带黑色面罩。荷兰牧羊犬体形同马林诺斯犬，但总是虎斑。特伏丹犬是长毛黄褐色的比利时牧羊犬。",
+		"groenendael,tervuren,malinois,laekenois": "四种比利时牧羊犬身体相同：长毛黑色是格罗安达犬，长毛黄褐色是特伏丹犬，短毛黄褐色是马林诺斯犬，刚毛黄褐色是拉坎诺斯犬。",
+		"german-shepherd,white-swiss-shepherd,czechoslovakian-wolfdog,saarloos-wolfdog": "德国牧羊犬体形的白色犬是瑞士白色牧羊犬。狼犬更精干，狼灰色，眼睛浅色：捷克狼犬有浅色面罩和短耳，萨卢斯猎狼犬更高、更瘦长。",
+		"rough-collie,shetland-sheepdog,smooth-collie": "喜乐蒂像一只小号的粗毛柯利：肩高约35厘米，柯利约60厘米。短毛柯利就是短毛的粗毛柯利。",
+		"border-collie,australian-shepherd,mini-american-shepherd,australian-kelpie": "边境牧羊犬尾巴长，通常为黑白色。澳大利亚牧羊犬常为陨石色，带铜色斑纹，尾巴短。迷你美国牧羊犬是小号的澳大利亚牧羊犬。卡尔比犬精干，狐狸脸，短毛。",
+		"pembroke-corgi,cardigan-corgi,swedish-vallhund,lancashire-heeler": "彭布罗克没有尾巴，耳朵尖；卡迪根有狐狸般的长尾，耳朵更圆。瓦汉德犬是狼灰色。兰开夏赫勒犬是黑褐色。",
+		"australian-cattle-dog,stumpy-tail-cattle-dog": "两者都是蓝色或红色斑点。短尾牧牛犬腿更长，天生短尾；澳大利亚牧牛犬尾巴完整。",
+		"bulldog,french-bulldog,boston-terrier,continental-bulldog": "英国斗牛犬大、矮、宽，玫瑰耳。法国斗牛犬小，蝙蝠耳。波士顿梗更精干，黑白色燕尾服花纹。大陆斗牛犬的口吻和腿更长。",
+		"american-bulldog,dogo-argentino,boxer": "阿根廷杜高犬纯白光滑。美国斗牛犬以白色为主带斑块，头更宽。拳师犬是黄褐色或虎斑，黑色面罩，下颚突出。",
+		"staffordshire-bull-terrier,american-staffordshire,pit-bull,american-bully": "看体形：斯塔福郡斗牛梗最小最紧凑；美国斯塔福郡梗更高更重；比特犬更精干、腿更长；美国恶霸犬最宽最矮，头部巨大。",
+		"bull-terrier,miniature-bull-terrier": "同样的蛋形头部，只有大小不同。",
+		"dobermann,german-pinscher,miniature-pinscher,manchester-terrier,english-toy-terrier,prague-ratter": "都是光滑的黑褐色。杜宾犬是大型，德国宾莎犬是中型，迷你宾莎犬小巧、步态高抬。曼彻斯特梗的楔形头部更长；英国玩具梗是迷你版的曼彻斯特梗；布拉格捕鼠犬很小，头圆。",
+		"miniature-schnauzer,standard-schnauzer,giant-schnauzer": "三种雪纳瑞只是大小不同：小、中、大。",
+		"akita,american-akita,shiba-inu": "秋田犬像狐狸，红色、芝麻色或白色，没有黑色面罩。美国秋田犬更重，头似熊，常有黑色面罩。柴犬体形小。",
+		"shiba-inu,jindo,finnish-spitz,kishu,shikoku,kai-ken,hokkaido": "芬兰狐狸犬全身狐红色，长长的蓬松尾巴。柴犬小，有白色里白。珍岛犬和纪州犬更大，常为白色。四国犬是芝麻色，甲斐犬总是虎斑，北海道犬最结实。",
+		"samoyed,american-eskimo,japanese-spitz,german-spitz,volpino,kishu": "白色狐狸犬：萨摩耶最大，带着微笑。美国爱斯基摩犬嘴唇和鼻子是黑色，有狮子般的颈部饰毛。日本狐狸犬小，脸尖。意大利狐狸犬来自意大利，更小。德国狐狸犬蓬松圆润。",
+		"pomeranian,german-spitz,keeshond,volpino": "博美犬是最小的那个。德国狐狸犬更大，白色、黑色或橙色。荷兰毛狮犬是灰色，有深色眼镜。意大利狐狸犬小，通常为白色。",
+		"keeshond,norwegian-elkhound,eurasier,swedish-vallhund": "荷兰毛狮犬有眼镜和浓密的鬃毛。挪威猎鹿犬是灰色，口吻黑，尾巴紧卷。欧亚大陆犬表情更沉静，毛色多样。瓦汉德犬像柯基一样矮。",
+		"jamthund,norwegian-elkhound,black-norwegian-elkhound,karelian-bear-dog": "耶姆特猎犬更高，脸颊和喉部是奶油色。灰色挪威猎鹿犬的鞍状斑更深；黑色挪威猎鹿犬全身黑色。卡累利阿熊犬是黑色带白色斑纹。",
+		"east-siberian-laika,west-siberian-laika,russo-european-laika,yakutian-laika": "西西伯利亚莱卡犬像狼，常为白色或灰色。东西伯利亚莱卡犬更大更重。俄欧莱卡犬是黑白色。雅库特莱卡犬是带斑块的白色雪橇犬，常有蓝眼睛。",
+		"maltese,bichon-frise,bolognese,coton-de-tulear,havanese": "小型白色犬看被毛区分：马尔济斯犬直而丝滑，拖到地面；比熊犬卷毛修剪成圆形；博洛尼亚犬蓬松开散；棉花面纱犬柔软如棉。哈瓦那犬丝滑带波浪，毛色多样。",
+		"shih-tzu,lhasa-apso,tibetan-terrier,pekingese": "西施犬口吻短而方；拉萨犬口吻更长，被毛更硬。西藏梗更大更蓬松。北京犬矮，扁脸，有鬃毛。",
+		"yorkshire-terrier,australian-silky,biewer,australian-terrier": "约克夏的被毛长而丝滑，钢蓝色和褐色；丝毛梗的更短，不拖地；比沃梗加上了白色。澳大利亚梗更结实，有颈部饰毛和硬毛。",
+		"cavalier,king-charles-spaniel,papillon,japanese-chin": "骑士查理王小猎犬头顶平，口吻短；查理王小猎犬头部圆拱，脸扁而上翘。蝴蝶犬有大大的蝴蝶耳。日本狆脸扁，两眼间距宽。",
+		"english-cocker,american-cocker,english-springer,welsh-springer,field-spaniel,sussex-spaniel": "美国可卡犬最小，头部圆拱，被毛丰厚。英国可卡犬口吻更长。英国史宾格犬更高，肝色或黑色带白；威尔士史宾格犬是红白色。田野猎鹬犬身长腿短；苏塞克斯猎鹬犬矮而重，金肝色。",
+		"greyhound,whippet,italian-greyhound,galgo,magyar-agar": "先看大小：灵缇大，惠比特犬中，意大利灵缇是玩具型。西班牙灵缇的头更长更细；匈牙利灵缇更结实。",
+		"irish-wolfhound,deerhound": "两者都高大、粗毛。爱尔兰猎狼犬更重更强壮；苏格兰猎鹿犬更精干，更像灵缇，通常为蓝灰色。",
+		"saluki,afghan-hound,borzoi,sloughi,azawakh,kazakh-tazy": "阿富汗猎犬披着长丝毛，头顶有毛冠。苏俄猎狼犬有长长的罗马鼻和丝滑被毛。萨路基猎犬光滑，耳朵和尾巴有饰毛；北非猎犬和阿札瓦克犬没有饰毛，阿札瓦克犬非常高瘦。塔兹犬耳朵有饰毛，尾巴呈环状。",
+		"pharaoh-hound,ibizan-hound,cirneco,podenco-canario": "四者都有大立耳。伊维萨猎犬最高，红白色；法老王猎犬是纯褐红色，琥珀色眼睛；埃特纳猎犬是小号的法老王猎犬；加那利波登可犬体形居中。",
+		"beagle,harrier,english-foxhound,american-foxhound,estonian-hound,beagle-harrier": "花色相同，大小不同：比格犬小，哈利犬中，猎狐犬大（美国猎狐犬比英国猎狐犬更高更轻）。",
+		"basset-hound,basset-artesien-normand,basset-bleu-de-gascogne,drever,westphalian-dachsbracke": "巴吉度猎犬最重，皮肤松弛，眼睑下垂。阿图瓦诺曼巴吉度犬更轻，三色或黄褐色。加斯科涅蓝色巴吉度犬是蓝色斑点。德瑞弗犬和威斯特法伦达克斯布雷克犬腿更长，有白色鼻梁线。",
+		"pbgv,gbgv,basset-fauve,griffon-fauve,briquet-griffon-vendeen,grand-griffon-vendeen": "旺代格里芬犬随着名字变大：小型巴吉度格里芬最小，大型巴吉度格里芬腿更长，布里凯是中型，大型格里芬犬很高。布列塔尼的两种是黄褐色：黄褐色巴吉度矮，黄褐色格里芬腿长。",
+		"bloodhound,black-and-tan-coonhound,hanover-hound": "寻血猎犬皱纹深，眼睑下垂。黑褐猎浣熊犬更光滑，耳朵长。汉诺威猎犬是红色虎斑，有面罩。",
+		"bluetick-coonhound,american-english-coonhound,treeing-walker,redbone-coonhound,plott-hound": "蓝斑猎浣熊犬是深蓝色斑点。美国英国猎浣熊犬是白底带斑点。树丛沃克猎浣熊犬是白色带黑和褐。红骨猎浣熊犬是纯红色；普罗特猎犬是虎斑。",
+		"vizsla,wirehaired-vizsla,rhodesian-ridgeback,redbone-coonhound": "维兹拉犬精干，金锈色，鼻子红色。刚毛维兹拉犬有胡须。罗得西亚脊背犬更大，小麦色，有毛脊。红骨猎浣熊犬有猎犬的长耳。",
+		"weimaraner,german-shorthaired-pointer,pointer,braque-francais": "魏玛犬全身银灰色。德国短毛指示犬是肝色或肝色斑点。英国指示犬鼻梁凹陷，白底带斑块。法国指示犬有肝色斑点，耳朵更长。",
+		"irish-setter,irish-red-white-setter,english-setter,gordon-setter": "赛特犬看毛色区分：纯红色是爱尔兰赛特犬，红白色是爱尔兰红白赛特犬，斑点是英国赛特犬，黑褐色是戈登赛特犬。",
+		"german-wirehaired-pointer,wirehaired-pointing-griffon,spinone,cesky-fousek,slovak-roughhaired-pointer,german-roughhaired-pointer": "粗毛指示犬：德国刚毛指示犬是肝色杂毛带胡须；科萨尔格里芬更蓬乱，灰棕色；史毕诺犬体形大，表情和善，白色或杂色；福斯克犬是捷克的棕色杂毛；斯洛伐克粗毛指示犬是灰色杂毛，琥珀色眼睛。",
+		"large-munsterlander,small-munsterlander,german-longhaired-pointer": "大型明斯特兰德犬是白黑色；小型的是棕白色且更小；德国长毛指示犬是肝色。",
+		"smooth-fox-terrier,wire-fox-terrier,jack-russell,parson-russell,rat-terrier,toy-fox-terrier": "猎狐梗方正，腿更长；有短毛和刚毛。杰克罗素梗身长大于身高；帕尔森罗塞尔梗是腿长的罗素梗。捕鼠梗耳朵大，花色被毛；玩具猎狐梗很小。",
+		"rat-terrier,teddy-roosevelt-terrier,american-hairless-terrier": "泰迪罗斯福梗是短腿的捕鼠梗；美国无毛梗没有被毛。",
+		"airedale,welsh-terrier,lakeland-terrier,irish-terrier": "万能梗是大的那个；威尔士梗是小号的万能梗；湖畔梗更小，毛色更多。爱尔兰梗全身红色。",
+		"norwich-terrier,norfolk-terrier,cairn-terrier,border-terrier": "罗威士梗是立耳，诺福克梗是折耳。凯恩梗更蓬松，狐狸脸。边境梗头似水獭。",
+		"west-highland,cairn-terrier,scottish-terrier,sealyham": "西高地白梗是白色，头圆。白色的凯恩梗脸更像狐狸。苏格兰梗头长，通常为黑色。西里汉梗是白色，折耳，长胡须。",
+		"bernese,greater-swiss,entlebucher,appenzeller": "伯恩山犬是长毛的那个。大瑞士山地犬体形大、短毛；阿彭策尔山犬中型、卷尾；恩特雷布赫山犬最小，常为短尾。",
+		"mastiff,bullmastiff,dogue-de-bordeaux,cane-corso,neapolitan-mastiff,boerboel": "英国獒犬巨大，有黑色面罩。斗牛獒更小更紧凑。波尔多犬是红色，头部巨大，没有黑色面罩。卡斯罗犬运动型，常为黑色或灰色。那不勒斯獒裹在褶皱里。南非獒犬方正、肌肉发达。",
+		"pyrenean-mountain-dog,maremma,kuvasz,slovak-cuvac,tatra-shepherd": "白色山地犬：大白熊犬有双狼爪，头上常有灰色斑。马雷马牧羊犬粗毛，头似熊。库瓦兹犬毛带波浪。楚维卡犬和塔特拉牧羊犬更轻，塔特拉有浓密的鬃毛。",
+		"pyrenean-mastiff,spanish-mastiff": "比利牛斯獒犬是白色带清晰斑块，被毛更长；西班牙獒犬通常为黄褐色或虎斑，松皮更重。",
+		"newfoundland,landseer": "纽芬兰犬通常为黑色；兰西尔犬是白色带黑色斑块，更高。",
+		"kangal,anatolian-shepherd,central-asian-shepherd,caucasian-shepherd": "坎高犬是浅黄褐色带黑色面罩。安纳托利亚牧羊犬毛色更多。中亚牧羊犬魁梧、短毛；高加索牧羊犬有熊一样浓密的被毛。",
+		"mioritic-shepherd,carpathian-shepherd,bucovina-shepherd,romanian-raven-shepherd": "米奥利蒂克牧羊犬蓬松，白色或浅灰色；喀尔巴阡牧羊犬是狼色；布科维纳牧羊犬是白色带斑块；渡鸦牧羊犬是黑色。",
+		"komondor,puli,bergamasco,spanish-water-dog": "绳状被毛：可蒙犬巨大，白色；波利犬中型，通常为黑色；贝加马斯卡牧羊犬灰色，结成扁平毡片；西班牙水犬毛如羊毛，体形更小。",
+		"poodle,portuguese-water-dog,lagotto,barbet,spanish-water-dog": "卷毛水犬：贵宾犬修剪得优雅；葡萄牙水犬更结实，常修剪成狮子造型；罗曼娜水犬头部圆，卷毛浓密；巴贝犬有长胡须和羊毛般的被毛。",
+		"old-english-sheepdog,bearded-collie,polish-lowland-sheepdog,briard,tibetan-terrier": "蓬松犬：英国古代牧羊犬魁梧，灰白色，没有尾巴。长须柯利犬精干，被毛中分。波兰低地牧羊犬紧凑，更小。伯瑞犬体形大，有双狼爪。西藏梗的脚像雪鞋。",
+		"chihuahua,russian-toy,prague-ratter,miniature-pinscher": "吉娃娃有苹果形的圆头。俄罗斯玩具犬腿更长，耳朵大（常有饰毛）。布拉格捕鼠犬是小巧的黑褐色，头更圆。迷你宾莎犬光滑，步态高抬。",
+		"brussels-griffon,griffon-belge,petit-brabancon,affenpinscher": "比利时格里芬犬的脸都一样：红色粗毛是布鲁塞尔格里芬犬，黑色粗毛是比利时格里芬犬，短毛是小布拉班松犬。猴面宾莎犬是黑色，更蓬乱，脸像猴子。",
+		"grand-bleu-de-gascogne,petit-bleu-de-gascogne,griffon-bleu-de-gascogne,basset-bleu-de-gascogne": "加斯科涅的蓝色猎犬看大小和被毛区分：大型的大，小型的较小，格里芬是粗毛，巴吉度矮。",
+		"anglo-francais-tricolore,anglo-francais-blanc-noir,anglo-francais-blanc-orange,french-tricolour-hound,french-white-black-hound,french-white-orange-hound": "法国大型群猎犬看毛色认：三色、黑白或白橙。英法猎犬更结实，有英国血统。",
+		"swiss-hound,small-swiss-hound": "同样的四种毛色：小型瑞士猎犬是短腿的那个。",
+		"hanover-hound,bavarian-mountain-hound": "两者都是红色带深色面罩。汉诺威猎犬更重、皱纹更多；巴伐利亚山地猎犬更轻、更敏捷。",
+		"istrian-shorthaired,istrian-coarsehaired": "两者都是白色带橙色：区别在短毛还是粗毛。",
+		"hamiltonstovare,finnish-hound,schillerstovare,smaland-hound": "汉密尔顿猎犬和芬兰猎犬是三色，黑色鞍斑，白色鼻梁线。席勒猎犬是没有白色的黑褐色。斯莫兰猎犬是黑褐色，体形紧凑。",
+		"czechoslovakian-wolfdog,saarloos-wolfdog,siberian-husky": "狼犬比哈士奇更高更精干，眼睛琥珀色；哈士奇有面罩，常有蓝眼睛。",
+		"pointer,dalmatian": "带斑点的白色短毛犬：斑点狗布满小圆斑；英国指示犬的斑块更大，鼻梁凹陷。"
+	}
+}
