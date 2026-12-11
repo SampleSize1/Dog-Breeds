@@ -8,6 +8,7 @@
  *   createReview() bringing a missed breed back a few questions later
  *   crossChoices() the four pairs of parents to pick from for a designer cross
  */
+import { BACK_SOON, BACK_LATER } from '../../shell/spacing.js';   // (the gaps every tool keeps)
 
 export const SETS = ['popular', 'akc', 'every', 'crosses'];
 // a breed counts as learned after this many right answers in a row in practice (or one right in a test)
@@ -104,7 +105,7 @@ export const learnedIn = (poolBreeds, known) => poolBreeds.filter((b) => (known[
 
 /* Bringing missed breeds back during practice. Miss one and it returns a few questions later; get it right then and it
  * returns once more, further on; get that right too and it's done. Miss it again and it starts over. */
-export function createReview({ soon = 3, later = 9 } = {}) {
+export function createReview({ soon = BACK_SOON, later = BACK_LATER } = {}) {   // (the gaps every tool keeps, shell/spacing.js)
 	const queue = []; // { id, due, step }
 	let answered = 0;
 	return {
